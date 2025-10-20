@@ -1,0 +1,460 @@
+fileFormatVersion: 2
+guid: 84634e087433960428a38fd5756ed5a3
+ModelImporter:
+  serializedVersion: 21202
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 3td_Africa_Grass01
+    second: {fileID: 2100000, guid: fe36ebc3e1f30f34194a8c1746847cdc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DryWeeds-CC0
+    second: {fileID: 2100000, guid: 8f0d728d1c6027e48b7d73f1fe9afdcf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Leaves0119_14_S
+    second: {fileID: 2100000, guid: a7a666a8b9c917847ab8e82c4c2917e4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: TexturesCom_Leaves0119_1_alphamasked_S
+    second: {fileID: 2100000, guid: 14eb1f23888bda349977ecb248c1805d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: TexturesCom_Leaves0119_2_alphamasked_S
+    second: {fileID: 2100000, guid: c29e32cfde63a434cba6975d8aaaf619, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: arbre-feuille
+    second: {fileID: 2100000, guid: 476bbdccace7f0f45a26e00ef3531423, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: arbre-feuille-variante
+    second: {fileID: 2100000, guid: d7876cd622ca6fd4e819624b4cfc9f7e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: arbre-feuille-variante2
+    second: {fileID: 2100000, guid: b5b1f880d6cf2764380ad066ca6006f3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: arbre-tronc
+    second: {fileID: 2100000, guid: 34da4e4a0a48d8d4da88edc05b72c004, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat1-fenetres
+    second: {fileID: 2100000, guid: b00c05001dd317b4fbbaac74cd959132, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat1-structure
+    second: {fileID: 2100000, guid: 34adba938f8c30f4898de7678db13759, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat1-toiture
+    second: {fileID: 2100000, guid: 59cc37c5bb67f754f87e3a3a0872dcd3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat10-fenetres
+    second: {fileID: 2100000, guid: 423f845bc8bc14d4eae1fe0460385c84, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat10-moulure
+    second: {fileID: 2100000, guid: 9f8f60b744ed83c40bbdec61a9937fe0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat10-structure
+    second: {fileID: 2100000, guid: 2c9ec2e58e648ee4698c4321ae4f8642, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat10-toiture_
+    second: {fileID: 2100000, guid: 7d10046f08338194e882a8147ea499c1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat11-fenetres
+    second: {fileID: 2100000, guid: 90ca9d1a86a74bb43b5a6cfa8edd5250, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat11-moulure
+    second: {fileID: 2100000, guid: abb86e3d6643bb241b60dfabb3a9bc8f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat11-structure
+    second: {fileID: 2100000, guid: ad016bc2fe945e3409108c196e3929c8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat11-toiture
+    second: {fileID: 2100000, guid: b6f1d5a1d02cc07458ba2e1607788b44, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat12-fenetres
+    second: {fileID: 2100000, guid: 0ea94f6aa9f93f242ab45574c3850236, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat12-moulure
+    second: {fileID: 2100000, guid: 8c99d9f86e0b2264297a42535fa98369, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat12-structure
+    second: {fileID: 2100000, guid: c2ce7533fcc30654197d841661df1b66, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat12-toiture
+    second: {fileID: 2100000, guid: 3e1d3c50f61ba06488e5ade8377099bc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat2-fenetres
+    second: {fileID: 2100000, guid: 2c462909f762d2c4ba4d1cdc85774be8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat2-moulure
+    second: {fileID: 2100000, guid: ca5e78b339b61b94f8882f8286e6e38a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat2-structure
+    second: {fileID: 2100000, guid: 50b7768c4853ff1468f80da657497921, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat2-toiture
+    second: {fileID: 2100000, guid: 028c1ebb5642d3e4c8d305387979d8d3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat3-fenetres
+    second: {fileID: 2100000, guid: fc1f27190bdbfb54ab4e5869d7b58eb7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat3-rembarde
+    second: {fileID: 2100000, guid: 042fef25d9737814480d760cdcdcc1d1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat3-structure
+    second: {fileID: 2100000, guid: 3eb8eb9b667cc8748b86422a174a6e57, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat3-toiture
+    second: {fileID: 2100000, guid: 1005f826c87e54a4e93231a15b22e718, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat4-fenetres
+    second: {fileID: 2100000, guid: d9e086ae9a474184db62eedd6abe9f05, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat4-structure
+    second: {fileID: 2100000, guid: 62b9578898b2c5745a50f7169071cfe0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat4-toiture
+    second: {fileID: 2100000, guid: 924dd45c8ed8e4d4f8bda66ddc8a4a07, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat5-fenetres
+    second: {fileID: 2100000, guid: 3939aa7868044e44cadf2578992ff2af, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat5-rembarde
+    second: {fileID: 2100000, guid: db48e432347b4c9458aed2700bc39a71, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat5-structure
+    second: {fileID: 2100000, guid: 524c4372544208143924cc2c714b765a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat5-toiture
+    second: {fileID: 2100000, guid: d867e4d4eb201814980a37c7200df685, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat6-fenetres
+    second: {fileID: 2100000, guid: 5381b32124684e749a8f8e0e8e79f7d2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat6-moulure
+    second: {fileID: 2100000, guid: 225ea1dc4cb04124188e68dc4125d229, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat6-structure
+    second: {fileID: 2100000, guid: 431bc89b8153b524b951445c1a3c2001, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat6-toiture
+    second: {fileID: 2100000, guid: be385c7c634b2154f8dbfa98f119f790, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat7-fenetres
+    second: {fileID: 2100000, guid: e018c3d0f5ca8234e871998d2bb6866d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat7-moulure
+    second: {fileID: 2100000, guid: af36276b834842b4f870e15c6417ab47, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat7-structure
+    second: {fileID: 2100000, guid: 681e4050a6bfbc64ea9c71e1e15423fb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat7-toiture
+    second: {fileID: 2100000, guid: fdb252629510a2c4b9c649cda43b2667, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat8-fenetres
+    second: {fileID: 2100000, guid: 90e00db416f8dcc43ac88519731f7d5c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat8-moulure
+    second: {fileID: 2100000, guid: 0c9a45caff76cd6449e7d414bc00041a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat8-structure
+    second: {fileID: 2100000, guid: 8a3dca1e17c94bf42b41b2509570dd3f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat8-toiture
+    second: {fileID: 2100000, guid: b26b4636bb247354ea3c985deb15ca6b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat9-fenetres
+    second: {fileID: 2100000, guid: 83a3b98ab6fcf5c439e31fff93287931, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat9-moulure
+    second: {fileID: 2100000, guid: 45816d1571605e94eb8f66e319d07c93, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat9-structure
+    second: {fileID: 2100000, guid: c2e47d431da865f4b8206e49f2f86dcd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bat9-toiture
+    second: {fileID: 2100000, guid: 8c6dc94997e64254bb708cefdca9d375, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: caisse
+    second: {fileID: 2100000, guid: f465f910a11a9634e8bc603038862014, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cerclage
+    second: {fileID: 2100000, guid: 007fb89dfd82cc744a040339fa710c27, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: fence-classic
+    second: {fileID: 2100000, guid: 235ae5d67a7756243ac737038c111525, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: fence-emit
+    second: {fileID: 2100000, guid: 0691f9240114e1a4a96632b6bf5ce3ef, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: fence-or-classic
+    second: {fileID: 2100000, guid: 9f46d44b038570342821a064c66c428a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: fgrass1_v2_256
+    second: {fileID: 2100000, guid: 85c659073995bf649a9af35cb4f7017f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ground1
+    second: {fileID: 2100000, guid: 078a26693115a6e42b999d707f55057a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ground2
+    second: {fileID: 2100000, guid: 8351f370201691045b40b0505b98406f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ground3
+    second: {fileID: 2100000, guid: 1174291506179ab43a420795ca0cac8f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lampadaire
+    second: {fileID: 2100000, guid: 9706bd0344435754480703c0bc19e27e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lampadaire-verre
+    second: {fileID: 2100000, guid: f6f5915116fbd1b4187b438b874436e0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: planche
+    second: {fileID: 2100000, guid: 9c34e7bb5d7d31a4abd647e9e66f6186, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: terre
+    second: {fileID: 2100000, guid: 54f59919797881f429bfec6935de03da, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tonneau
+    second: {fileID: 2100000, guid: 1638b18accdb17c4f9195ae9064bf666, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: trottoir
+    second: {fileID: 2100000, guid: 671ac2df940c04a4ca97195c6e757493, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: zeppelin
+    second: {fileID: 2100000, guid: 7667907e24b778f4296443b71447633e, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 1
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

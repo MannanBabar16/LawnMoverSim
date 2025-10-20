@@ -1,0 +1,15807 @@
+﻿#include "pch-cpp.hpp"
+
+#ifndef _MSC_VER
+# include <alloca.h>
+#else
+# include <malloc.h>
+#endif
+
+
+#include <limits>
+#include <stdint.h>
+
+
+template <typename T1, typename T2>
+struct VirtualActionInvoker2
+{
+	typedef void (*Action)(void*, T1, T2, const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeObject* obj, T1 p1, T2 p2)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		((Action)invokeData.methodPtr)(obj, p1, p2, invokeData.method);
+	}
+};
+template <typename R>
+struct VirtualFuncInvoker0
+{
+	typedef R (*Func)(void*, const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		return ((Func)invokeData.methodPtr)(obj, invokeData.method);
+	}
+};
+template <typename R, typename T1>
+struct VirtualFuncInvoker1
+{
+	typedef R (*Func)(void*, T1, const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeObject* obj, T1 p1)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		return ((Func)invokeData.methodPtr)(obj, p1, invokeData.method);
+	}
+};
+struct InterfaceActionInvoker0
+{
+	typedef void (*Action)(void*, const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		((Action)invokeData.methodPtr)(obj, invokeData.method);
+	}
+};
+template <typename R>
+struct InterfaceFuncInvoker0
+{
+	typedef R (*Func)(void*, const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		return ((Func)invokeData.methodPtr)(obj, invokeData.method);
+	}
+};
+template <typename R, typename T1>
+struct InterfaceFuncInvoker1
+{
+	typedef R (*Func)(void*, T1, const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj, T1 p1)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		return ((Func)invokeData.methodPtr)(obj, p1, invokeData.method);
+	}
+};
+
+// System.Runtime.CompilerServices.ConditionalWeakTable`2<System.Object,System.Runtime.Serialization.SerializationInfo>
+struct ConditionalWeakTable_2_t381B9D0186C0FCC3F83C0696C28C5001468A7858;
+// System.Collections.Generic.Dictionary`2<System.Int32,System.Globalization.CultureInfo>
+struct Dictionary_2_t9FA6D82CAFC18769F7515BB51D1C56DAE09381C3;
+// System.Collections.Generic.Dictionary`2<System.Object,System.Object>
+struct Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA;
+// System.Collections.Generic.Dictionary`2<System.String,System.Globalization.CultureInfo>
+struct Dictionary_2_tE1603CE612C16451D1E56FF4D4859D4FE4087C28;
+// System.Collections.Generic.Dictionary`2<System.String,System.Object>
+struct Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710;
+// System.EventHandler`1<System.Boolean>
+struct EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E;
+// System.Collections.Generic.IDictionary`2<System.String,System.Object>
+struct IDictionary_2_t79D4ADB15B238AC117DF72982FEA3C42EF5AFA19;
+// System.Collections.Generic.IEqualityComparer`1<System.String>
+struct IEqualityComparer_1_tAE94C8F24AD5B94D4EE85CA9FC59E3409D41CAF7;
+// System.Collections.Generic.Dictionary`2/KeyCollection<System.String,System.Object>
+struct KeyCollection_tE66790F09E854C19C7F612BEAD203AE626E90A36;
+// System.Collections.Generic.List`1<System.Boolean>
+struct List_1_t01207CE5982A7640E56B1F9F672A06F96B09367A;
+// System.Collections.Generic.List`1<GameAnalyticsSDK.Setup.Game>
+struct List_1_t236CD51C67B96829C8661327A5AA18A4510E7447;
+// System.Collections.Generic.List`1<System.Int32>
+struct List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73;
+// System.Collections.Generic.List`1<System.Int32Enum>
+struct List_1_tDA4D291C60B1EFA9EA50BBA3367C657CC9410576;
+// System.Collections.Generic.List`1<System.Object>
+struct List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D;
+// System.Collections.Generic.List`1<GameAnalyticsSDK.Setup.Organization>
+struct List_1_tF5045C1C195225F5E884CC23437237F226791A82;
+// System.Collections.Generic.List`1<UnityEngine.RuntimePlatform>
+struct List_1_tD25B27535A2152F2A5071985C3699F183881E0EA;
+// System.Collections.Generic.List`1<System.String>
+struct List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD;
+// System.Collections.Generic.List`1<GameAnalyticsSDK.Setup.Studio>
+struct List_1_t55FDEA27B2D30A0DAB3BA210E607EDC5851528EC;
+// System.Collections.Generic.List`1<GameAnalyticsSDK.Setup.Settings/HelpTypes>
+struct List_1_tDC389D125411552AD2123B0E5B47D1FD5360FF30;
+// System.Collections.Generic.Dictionary`2/ValueCollection<System.String,System.Object>
+struct ValueCollection_tC9D91E8A3198E40EA339059703AB10DFC9F5CC2E;
+// System.Collections.Generic.Dictionary`2/Entry<System.String,System.Object>[]
+struct EntryU5BU5D_t233BB24ED01E2D8D65B0651D54B8E3AD125CAF96;
+// System.Boolean[]
+struct BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4;
+// System.Byte[]
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031;
+// System.Char[]
+struct CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB;
+// System.Delegate[]
+struct DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771;
+// System.Int32[]
+struct Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C;
+// System.Int32Enum[]
+struct Int32EnumU5BU5D_t87B7DB802810C38016332669039EF42C487A081F;
+// System.IntPtr[]
+struct IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832;
+// System.Object[]
+struct ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918;
+// UnityEngine.RuntimePlatform[]
+struct RuntimePlatformU5BU5D_t10C1DFF9151DB36AFB3F413BB55D41FC65355ADA;
+// System.Diagnostics.StackTrace[]
+struct StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF;
+// System.String[]
+struct StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248;
+// System.Type[]
+struct TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB;
+// System.Collections.Hashtable/bucket[]
+struct bucketU5BU5D_t59F1C7BC4EBFE874CA0B3F391EA65717E3C8D587;
+// GameAnalyticsSDK.Setup.Settings/HelpTypes[]
+struct HelpTypesU5BU5D_t176DABA348189FF04CD7D5660E22FB7426BEB5E2;
+// System.Action
+struct Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07;
+// UnityEngine.AndroidJavaClass
+struct AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03;
+// UnityEngine.AndroidJavaObject
+struct AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0;
+// System.Collections.ArrayList
+struct ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A;
+// System.Reflection.Binder
+struct Binder_t91BFCE95A7057FADF4D8A1A342AFE52872246235;
+// System.Globalization.Calendar
+struct Calendar_t0A117CC7532A54C17188C2EFEA1F79DB20DF3A3B;
+// System.Globalization.CompareInfo
+struct CompareInfo_t1B1A6AC3486B570C76ABA52149C9BD4CD82F9E57;
+// UnityEngine.Component
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3;
+// UnityEngine.Coroutine
+struct Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B;
+// System.Globalization.CultureData
+struct CultureData_tEEFDCF4ECA1BBF6C0C8C94EB3541657245598F9D;
+// System.Globalization.CultureInfo
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0;
+// System.Globalization.DateTimeFormatInfo
+struct DateTimeFormatInfo_t0457520F9FA7B5C8EAAEB3AD50413B6AEEB7458A;
+// System.Delegate
+struct Delegate_t;
+// System.DelegateData
+struct DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E;
+// System.Enum
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2;
+// GameAnalyticsSDK.Events.GA_SpecialEvents
+struct GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC;
+// UnityEngine.GUIStyle
+struct GUIStyle_t20BA2F9F3FE9D13AAA607EEEBE5547835A6F6580;
+// GameAnalyticsSDK.GameAnalytics
+struct GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1;
+// UnityEngine.GameObject
+struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F;
+// UnityEngine.GlobalJavaObjectRef
+struct GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8;
+// System.Collections.Hashtable
+struct Hashtable_tEFC3B6496E6747787D8BB761B51F2AE3A8CFFE2D;
+// System.Collections.ICollection
+struct ICollection_t37E7B9DC5B4EF41D190D607F92835BF1171C0E8E;
+// System.Collections.IDictionary
+struct IDictionary_t6D03155AF1FA9083817AA5B6AD7DEEACC26AB220;
+// System.Collections.IEnumerator
+struct IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA;
+// System.Collections.IEqualityComparer
+struct IEqualityComparer_tEF8F1EC76B9C8E76695BE848D41E6B147928D1C1;
+// System.IFormatProvider
+struct IFormatProvider_tC202922D43BFF3525109ABF3FB79625F5646AB52;
+// System.Collections.IList
+struct IList_t1C522956D79B7DC92B5B01053DF1AC058C8B598D;
+// Es.InkPainter.InkCanvas
+struct InkCanvas_t4FD69ABA9D864703D8B7258E4FD1BC689712A88C;
+// UnityEngine.Material
+struct Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3;
+// System.Reflection.MemberFilter
+struct MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553;
+// System.Reflection.MethodInfo
+struct MethodInfo_t;
+// UnityEngine.MonoBehaviour
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71;
+// System.NotSupportedException
+struct NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A;
+// System.Globalization.NumberFormatInfo
+struct NumberFormatInfo_t8E26808B202927FEBF9064FCFEEA4D6E076E6472;
+// UnityEngine.Object
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C;
+// UnityEngine.RenderTexture
+struct RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27;
+// System.Runtime.Serialization.SafeSerializationManager
+struct SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6;
+// UnityEngine.ScriptableObject
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A;
+// GameAnalyticsSDK.Setup.Settings
+struct Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865;
+// System.String
+struct String_t;
+// System.Text.StringBuilder
+struct StringBuilder_t;
+// System.IO.StringReader
+struct StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8;
+// System.Globalization.TextInfo
+struct TextInfo_tD3BAFCFD77418851E7D5CB8D2588F47019E414B4;
+// System.IO.TextReader
+struct TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7;
+// UnityEngine.Texture
+struct Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700;
+// UnityEngine.Texture2D
+struct Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4;
+// Es.InkPainter.Sample.TextureRecovery
+struct TextureRecovery_tE1CBE81B86F304906DE911259C8283C25EC80A66;
+// System.Type
+struct Type_t;
+// System.Void
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915;
+// UnityEngine.WaitForSeconds
+struct WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3;
+// UnityEngine.WaitForSecondsRealtime
+struct WaitForSecondsRealtime_tA8CE0AAB4B0C872B843E7973637037D17682BA01;
+// UnityEngine.Application/LogCallback
+struct LogCallback_tCFFF3C009186124A6A83A1E6BB7E360C5674C413;
+// GameAnalyticsSDK.Utilities.GA_MiniJSON/Parser
+struct Parser_t8121E82FFE96A684ED83D367BB60DF41CA6D4F0C;
+// GameAnalyticsSDK.Utilities.GA_MiniJSON/Serializer
+struct Serializer_tEEB218DE75A3C00E79EA88B554C82F10A727676D;
+// GameAnalyticsSDK.Events.GA_SpecialEvents/<CheckCriticalFPSRoutine>d__12
+struct U3CCheckCriticalFPSRoutineU3Ed__12_t603B768E10436F0D4152C735213DE9E80C50DB4C;
+// GameAnalyticsSDK.Events.GA_SpecialEvents/<SubmitFPSRoutine>d__11
+struct U3CSubmitFPSRoutineU3Ed__11_tF09126CEB492AC2BF6896AF0A006CFB6CB186503;
+// Es.InkPainter.Sample.TextureRecovery/<TextureLerp>d__14
+struct U3CTextureLerpU3Ed__14_t4D43B1EA00BD02582AEC6FF27C283E2BC099E97C;
+
+IL2CPP_EXTERN_C RuntimeClass* Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Exception_t_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* GAState_tCA0CD4F58C1BCD555866F12629F6A26D0CDC0CED_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* GA_Debug_tEAA37E6011E450FF397FBBA8A5D6E76B6DD79765_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Hashtable_tEFC3B6496E6747787D8BB761B51F2AE3A8CFFE2D_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IDictionary_t6D03155AF1FA9083817AA5B6AD7DEEACC26AB220_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IEnumerable_1_t1F32F711C91AEBCFA4770668CA067447D2A4F665_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IEnumerable_1_tF95C9E01A913DD50575531C8305932628663D9E9_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IEnumerable_t6331596D5DD37C462B1B8D49CF6B319B00AB7131_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IEnumerator_1_t43D2E4BA9246755F293DFA74F001FB1A70A648FD_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IEnumerator_1_t913F242211877D391217C9D75152235266FDAF10_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IList_1_t6EE90D273EFCF5E7E4C37FAB712E70BB6F1B4BFF_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IList_t1C522956D79B7DC92B5B01053DF1AC058C8B598D_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Int16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_t01207CE5982A7640E56B1F9F672A06F96B09367A_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_tD25B27535A2152F2A5071985C3699F183881E0EA_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_tDC389D125411552AD2123B0E5B47D1FD5360FF30_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* LogCallback_tCFFF3C009186124A6A83A1E6BB7E360C5674C413_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Parser_t8121E82FFE96A684ED83D367BB60DF41CA6D4F0C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Regex_tE773142C2BE45C5D362B0F815AFF831707A51772_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* RuntimePlatformU5BU5D_t10C1DFF9151DB36AFB3F413BB55D41FC65355ADA_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* RuntimePlatform_t9A8AAF204603076FCAAECCCC05DA386AEE7BF66E_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SByte_tFEFFEF5D2FEBF5207950AE6FAC150FC53B668DB5_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Serializer_tEEB218DE75A3C00E79EA88B554C82F10A727676D_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* StringBuilder_t_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* String_t_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Type_t_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CCheckCriticalFPSRoutineU3Ed__12_t603B768E10436F0D4152C735213DE9E80C50DB4C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CSubmitFPSRoutineU3Ed__11_tF09126CEB492AC2BF6896AF0A006CFB6CB186503_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* UInt16_tF4C148C876015C212FD72652D0B6ED8CC247A455_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* UInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* UInt64_t8F12534CC8FC4B5860F2A2CD1EE79D322E7A41AF_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* WaitForSecondsRealtime_tA8CE0AAB4B0C872B843E7973637037D17682BA01_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____067EAF3F727B985767F95E6014895724A51BEC050B158CBF78429570BF08F888_0_FieldInfo_var;
+IL2CPP_EXTERN_C String_t* _stringLiteral015CCB2CD38BBF6E6E56CFDDBBB340EF2654C4BB;
+IL2CPP_EXTERN_C String_t* _stringLiteral02B4E2501F93BE4E04E1772DF693AC404C40FD2C;
+IL2CPP_EXTERN_C String_t* _stringLiteral03BA346A51342448BFF67D8F97468F7B22F3051C;
+IL2CPP_EXTERN_C String_t* _stringLiteral08388D377C0BD04E3F1B2F96CE9C31E779E49DD9;
+IL2CPP_EXTERN_C String_t* _stringLiteral095F13F3979C8A30C7BB3E17024E6F23F0AED0C1;
+IL2CPP_EXTERN_C String_t* _stringLiteral0A462C10575E94A91AEA6C0FC865628D08695C64;
+IL2CPP_EXTERN_C String_t* _stringLiteral0CCAB8D96E917E6FCCCF0E752332F0BC0B9205F5;
+IL2CPP_EXTERN_C String_t* _stringLiteral10A0F5DFA3E846ECABECD683BEA957DE1CF520AE;
+IL2CPP_EXTERN_C String_t* _stringLiteral173E9F027A568C97C840160C0E87D77E29898D5C;
+IL2CPP_EXTERN_C String_t* _stringLiteral1B27A9ECD18C9941158F6F9DF02F3D3D74038208;
+IL2CPP_EXTERN_C String_t* _stringLiteral1C560281800BCE83D6F5E9A389F2695EFB2B9C7B;
+IL2CPP_EXTERN_C String_t* _stringLiteral2386E77CF610F786B06A91AF2C1B3FD2282D2745;
+IL2CPP_EXTERN_C String_t* _stringLiteral27E957AADF1C70CC51E628168C425AAB88D16126;
+IL2CPP_EXTERN_C String_t* _stringLiteral2A2F3A3E9B45C8B761739706BA96D2C5F9CC4D2B;
+IL2CPP_EXTERN_C String_t* _stringLiteral2B23B138A3154846E1B588AF964F5A7270A455D9;
+IL2CPP_EXTERN_C String_t* _stringLiteral2C3D4826D5236B3C9A914C5CE2E3D8CEA48AC7CE;
+IL2CPP_EXTERN_C String_t* _stringLiteral2E0449FA707BC9768E10EA50D55BE65D7AF8EAB8;
+IL2CPP_EXTERN_C String_t* _stringLiteral2F0805122321B2D0FF90F5321EEDD94C9397A1DD;
+IL2CPP_EXTERN_C String_t* _stringLiteral31285D195F16DD74005A6E7B4C0B6AF34A0832EE;
+IL2CPP_EXTERN_C String_t* _stringLiteral329F7057D30E1B8D7873CC3B0198F7FFA9C1E9DD;
+IL2CPP_EXTERN_C String_t* _stringLiteral40EE8299533C00FE39CCF4DEC9D0BA5A6A0ECA98;
+IL2CPP_EXTERN_C String_t* _stringLiteral41FCCEB611A169A16922575DCC014AA0A2CB6FAD;
+IL2CPP_EXTERN_C String_t* _stringLiteral4820E8CDC32B30E1D130C11A2BF25A3E31B6997F;
+IL2CPP_EXTERN_C String_t* _stringLiteral48A071A3185CBE7021C6C1D4B5CFC96A0B2D22C1;
+IL2CPP_EXTERN_C String_t* _stringLiteral493C60DDF25CCF1E830E07FC2385034EE70D02A5;
+IL2CPP_EXTERN_C String_t* _stringLiteral4B45CA1576D910692CC3B5D14C08CBCDFAD7B89E;
+IL2CPP_EXTERN_C String_t* _stringLiteral4D613657609485AE586A3379BA0E3FC13C1E1078;
+IL2CPP_EXTERN_C String_t* _stringLiteral4E53329DE4E527EDC303CC21D56534B896B2F9EE;
+IL2CPP_EXTERN_C String_t* _stringLiteral54DFB7A229A94B36CC4908A532079DC3CF58AEEC;
+IL2CPP_EXTERN_C String_t* _stringLiteral55527D281E62168E19E8090603EE97C14378C471;
+IL2CPP_EXTERN_C String_t* _stringLiteral561624F4A931DFB5D14D0557DD6FC62825C4A383;
+IL2CPP_EXTERN_C String_t* _stringLiteral58453B8785945D0C5B22E9D06CA47DE4FCDAD91D;
+IL2CPP_EXTERN_C String_t* _stringLiteral5962E944D7340CE47999BF097B4AFD70C1501FB9;
+IL2CPP_EXTERN_C String_t* _stringLiteral5AD5C47DD0F328ECFB5AFAFD43623FCCD0251101;
+IL2CPP_EXTERN_C String_t* _stringLiteral5B657089844EDD4894860EBA37B0F270728607A7;
+IL2CPP_EXTERN_C String_t* _stringLiteral5BEFD8CC60A79699B5BB00E37BAC5B62D371E174;
+IL2CPP_EXTERN_C String_t* _stringLiteral5E4D1382EAD688B952BCFB761718AF27C69D8E1D;
+IL2CPP_EXTERN_C String_t* _stringLiteral65FAF8D90B5CCEF5B5CCCF01ACF17925A1A582C7;
+IL2CPP_EXTERN_C String_t* _stringLiteral66665E2BEFC686BD3D1F687AAD015E67612E9FD8;
+IL2CPP_EXTERN_C String_t* _stringLiteral695D3FC29EE18524EF9601C1642FDD7756259963;
+IL2CPP_EXTERN_C String_t* _stringLiteral74E445839FFCDFEE33DEDBE87463DE4E6E5DF4DF;
+IL2CPP_EXTERN_C String_t* _stringLiteral77D38C0623F92B292B925F6E72CF5CF99A20D4EB;
+IL2CPP_EXTERN_C String_t* _stringLiteral785F17F45C331C415D0A7458E6AAC36966399C51;
+IL2CPP_EXTERN_C String_t* _stringLiteral79CB71CEF575489D26140DB7BB4D3F77FF65EA19;
+IL2CPP_EXTERN_C String_t* _stringLiteral7DCB984224C8A742997A907401A7F14F883B8DAB;
+IL2CPP_EXTERN_C String_t* _stringLiteral7ECAD1D48B0772028633E9CBEC73902F9D699DB8;
+IL2CPP_EXTERN_C String_t* _stringLiteral7F3238CD8C342B06FB9AB185C610175C84625462;
+IL2CPP_EXTERN_C String_t* _stringLiteral8056BE3C3CE15CE6A4170179539B588F4E93424B;
+IL2CPP_EXTERN_C String_t* _stringLiteral8192BA353E75D1C96DE22C6C9EEE485653C2B688;
+IL2CPP_EXTERN_C String_t* _stringLiteral8441CEC71F290BBCA8EC14A87537F8ADF3304911;
+IL2CPP_EXTERN_C String_t* _stringLiteral848E5ED630B3142F565DD995C6E8D30187ED33CD;
+IL2CPP_EXTERN_C String_t* _stringLiteral84C1E07F84B6E7BDCC02A904AFEC3BBD2CAE6EAA;
+IL2CPP_EXTERN_C String_t* _stringLiteral87AECDD73E8B4F538E29442EB0EEBA18BEB6E5B5;
+IL2CPP_EXTERN_C String_t* _stringLiteral8B8BBCF14A08DBF85F0A8A038EEAADF769162543;
+IL2CPP_EXTERN_C String_t* _stringLiteral8D337DD50CE8E825EB1CF1DB1E10E09C30167C63;
+IL2CPP_EXTERN_C String_t* _stringLiteral93790A7F3C4154C2E3BBE6FD0B6DD1C63AEEAD13;
+IL2CPP_EXTERN_C String_t* _stringLiteral96B02F84FA5F6E8DBB2F4D0A1F00394CF983A0F6;
+IL2CPP_EXTERN_C String_t* _stringLiteral9F664AE78A9B4FEFE4CF96252F02E532313E7AC5;
+IL2CPP_EXTERN_C String_t* _stringLiteralA13289DFB71B385F47602CC834DCEB0F74D6F474;
+IL2CPP_EXTERN_C String_t* _stringLiteralA7C3FCA8C63E127B542B38A5CA5E3FEEDDD1B122;
+IL2CPP_EXTERN_C String_t* _stringLiteralAB67F9C199D48C32FA24767A9FEE727A002DF641;
+IL2CPP_EXTERN_C String_t* _stringLiteralAB6F2E0DB1FB0C1AFD8616720A485A4C069DF70F;
+IL2CPP_EXTERN_C String_t* _stringLiteralAEF9F42AC59409659E6F4E5A1DEF7FFD18141DAC;
+IL2CPP_EXTERN_C String_t* _stringLiteralAF791AA29DF7AD583B2956FD7FDEC091E1544F38;
+IL2CPP_EXTERN_C String_t* _stringLiteralB2E926D8345A2FAA8BC7B2269613B8A1F36632E8;
+IL2CPP_EXTERN_C String_t* _stringLiteralB78F235D4291950A7D101307609C259F3E1F033F;
+IL2CPP_EXTERN_C String_t* _stringLiteralB7C45DD316C68ABF3429C20058C2981C652192F2;
+IL2CPP_EXTERN_C String_t* _stringLiteralB872283DB5BC74476350F69055D469307483ED7D;
+IL2CPP_EXTERN_C String_t* _stringLiteralB9694D53AB0B2B205E2F78263F893E138E008828;
+IL2CPP_EXTERN_C String_t* _stringLiteralBD0A5952E9A808D8C1A76A00930110136B22CA64;
+IL2CPP_EXTERN_C String_t* _stringLiteralBE4A68F7BF8B7C3B522C4360EE2E9F422FB531D1;
+IL2CPP_EXTERN_C String_t* _stringLiteralBEDAD582733560845F58E8F0B84EE9617798F42F;
+IL2CPP_EXTERN_C String_t* _stringLiteralC1DC38208D139FFC746ECB0EB6841C56946B2C4B;
+IL2CPP_EXTERN_C String_t* _stringLiteralC3CA1105B0687AB04E8DB2CE95902C75EC2B661A;
+IL2CPP_EXTERN_C String_t* _stringLiteralC4D54753A909546453B1B7891EBB0653041BBB09;
+IL2CPP_EXTERN_C String_t* _stringLiteralC562BC0F448C07691CFBDE22EAD87A873701634C;
+IL2CPP_EXTERN_C String_t* _stringLiteralD289A15F06D391673864A3B5CEDBFF42865743C1;
+IL2CPP_EXTERN_C String_t* _stringLiteralD65752316C699F245DF688CFE74146D9BEC98B5F;
+IL2CPP_EXTERN_C String_t* _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+IL2CPP_EXTERN_C String_t* _stringLiteralDA666908BB15F4E1D2649752EC5DCBD0D5C64699;
+IL2CPP_EXTERN_C String_t* _stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8;
+IL2CPP_EXTERN_C String_t* _stringLiteralE3E98306058A4C35C53FF1F4C1AF07E9DDA6D257;
+IL2CPP_EXTERN_C String_t* _stringLiteralE727BF366E3CC855B808D806440542BF7152AF19;
+IL2CPP_EXTERN_C String_t* _stringLiteralE7F211C3757E2B8B6F852C2DD6A4B8631EB058F5;
+IL2CPP_EXTERN_C String_t* _stringLiteralE8057BED861804A96698D5C9A8368431A87A2BD9;
+IL2CPP_EXTERN_C String_t* _stringLiteralE94D874FD37A697F10914D313F46F3F3000D49E6;
+IL2CPP_EXTERN_C String_t* _stringLiteralE9BC1A3D21351F39B3E432D0B658756E48615E11;
+IL2CPP_EXTERN_C String_t* _stringLiteralF15EF878E01CA04ACE5F6380226D7B7A2968446C;
+IL2CPP_EXTERN_C String_t* _stringLiteralF18840F490E42D3CE48CDCBF47229C1C240F8ABE;
+IL2CPP_EXTERN_C String_t* _stringLiteralF2953CA0E62385162E3A664B9CE361C31C7DEB0A;
+IL2CPP_EXTERN_C String_t* _stringLiteralF2E34F6A095A3F7D2E6D8BE30EBA6980544BE57C;
+IL2CPP_EXTERN_C String_t* _stringLiteralF3E84B722399601AD7E281754E917478AA9AD48D;
+IL2CPP_EXTERN_C String_t* _stringLiteralFB4AE4F77150C3A8E8E4F8B23E734E0C7277B7D9;
+IL2CPP_EXTERN_C String_t* _stringLiteralFCC59019D73A67A24483CAF7E98A785E1BE6EE0C;
+IL2CPP_EXTERN_C const RuntimeMethod* AndroidJavaObject_CallStatic_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mE956BC9A30BEC746DE593C53C1B8DB6A685185A6_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* AndroidJavaObject_CallStatic_TisInt64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_m2FC8ACAFE956D789EAA03558DC9E281FA48D6243_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* AndroidJavaObject_CallStatic_TisString_t_mB5DC41208BD7C326A089C20F4F1C2B8B2444ACC3_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* AndroidJavaObject_GetStatic_TisAndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_mD7D192A35EB2B2DA3775FAB081958B72088251DD_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Array_Empty_TisRuntimeObject_m55011E8360A8199FB239A5787BA8631CDD6116FC_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2__ctor_mC4F3DF292BAD88F4BF193C49CD689FAEBC4570A9_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_set_Item_m7CCA97075B48AFB2B97E5A072B94BC7679374341_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GA_Debug_HandleLog_m98FAC53ADA918F9C969A2DF8F90CDAADAC853632_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* KeyValuePair_2_get_Key_mA64FF29A08423140758B0276333D1A89C71B793A_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* KeyValuePair_2_get_Value_m2052BF44A3FDE623D98B0E6B6E227B2900034235_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Add_m5AAB6DCB6C30EB5769B4E8DB8170E50319F0A9ED_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Add_m8D3A001B04748E316D277F1F7195E4A759B6261B_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Contains_mCC1DF00335ECC0520B9FD7A9E551F6CE8D8CD02F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_IndexOf_m81A921518F53F703EC47F2B3BFFB266E506A61ED_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_RemoveAt_m031D3A21689276A872FCA7566C8F2F79F9581F0D_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_RemoveAt_m76C4CDACF47BA529BAFADFC8D5E13DB9587F4004_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_RemoveAt_mC0AFA3933492105E22A6F0D4A781BC4BD6C5A9F8_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_RemoveAt_mF67E14548D2EBEC72CAFF483D66E50C79DC4E074_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_ToArray_m2C402D882AA60FC1D5C7C09A129BE7779F833B4A_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_m23E8E13F33278C79EA56443792890F7731A0FDC3_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_m28B0FD0F2221E9A428AC7053440E7DCCED821913_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_m87539832B82A3453971F3BCC702C7346E8D3F953_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_get_Count_m7EBA68835A29E1BD52A0CD20FD87A06DB0904AE5_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_get_Count_mB63183A9151F4345A9DD444A7CBE0D6E03F77C7C_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_get_Item_m3C7D8CF2CA8023512F7E90C34D8F03DAD9131967_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_set_Item_m6A72B7648178616800F05C13DB492E4EDB866B7C_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1__ctor_m141FA88563AC0B5179132FB929EABD02C47FF703_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1__ctor_mF3D65C30ACED71826A2F8078A5D10F3CC827E420_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1_get_HasValue_mC149B1C717AF506BBE8932F2C1DC86C378D17EA8_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1_get_HasValue_mCF2FD8B3055FA87FC9C504F2122B3B0FAEDE3EC9_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1_get_Value_m0DF3B826A745419D26A168689AEB4BE6F8698ECA_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1_get_Value_mE3B978271FFA8D9DEE17BFB34320A3C67BE148EA_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CCheckCriticalFPSRoutineU3Ed__12_System_Collections_IEnumerator_Reset_m4A4EE276A60CD9D5B0262942F9BF84FD54BBB92F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CSubmitFPSRoutineU3Ed__11_System_Collections_IEnumerator_Reset_m234C72BCA08F599DC46690550B3620ADD1804B9A_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CTextureLerpU3Ed__14_System_Collections_IEnumerator_Reset_mD14123BC93B90A1D98E65F2DAFDA200FA7AB87CC_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeType* GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* String_t_0_0_0_var;
+struct CultureData_tEEFDCF4ECA1BBF6C0C8C94EB3541657245598F9D_marshaled_com;
+struct CultureData_tEEFDCF4ECA1BBF6C0C8C94EB3541657245598F9D_marshaled_pinvoke;
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_marshaled_com;
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_marshaled_pinvoke;
+struct Delegate_t_marshaled_com;
+struct Delegate_t_marshaled_pinvoke;
+struct Exception_t_marshaled_com;
+struct Exception_t_marshaled_pinvoke;
+
+struct BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4;
+struct CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB;
+struct Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C;
+struct Int32EnumU5BU5D_t87B7DB802810C38016332669039EF42C487A081F;
+struct ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918;
+struct RuntimePlatformU5BU5D_t10C1DFF9151DB36AFB3F413BB55D41FC65355ADA;
+struct StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248;
+
+IL2CPP_EXTERN_C_BEGIN
+IL2CPP_EXTERN_C_END
+
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+
+// System.Collections.Generic.Dictionary`2<System.String,System.Object>
+struct Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710  : public RuntimeObject
+{
+	// System.Int32[] System.Collections.Generic.Dictionary`2::_buckets
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ____buckets_0;
+	// System.Collections.Generic.Dictionary`2/Entry<TKey,TValue>[] System.Collections.Generic.Dictionary`2::_entries
+	EntryU5BU5D_t233BB24ED01E2D8D65B0651D54B8E3AD125CAF96* ____entries_1;
+	// System.Int32 System.Collections.Generic.Dictionary`2::_count
+	int32_t ____count_2;
+	// System.Int32 System.Collections.Generic.Dictionary`2::_freeList
+	int32_t ____freeList_3;
+	// System.Int32 System.Collections.Generic.Dictionary`2::_freeCount
+	int32_t ____freeCount_4;
+	// System.Int32 System.Collections.Generic.Dictionary`2::_version
+	int32_t ____version_5;
+	// System.Collections.Generic.IEqualityComparer`1<TKey> System.Collections.Generic.Dictionary`2::_comparer
+	RuntimeObject* ____comparer_6;
+	// System.Collections.Generic.Dictionary`2/KeyCollection<TKey,TValue> System.Collections.Generic.Dictionary`2::_keys
+	KeyCollection_tE66790F09E854C19C7F612BEAD203AE626E90A36* ____keys_7;
+	// System.Collections.Generic.Dictionary`2/ValueCollection<TKey,TValue> System.Collections.Generic.Dictionary`2::_values
+	ValueCollection_tC9D91E8A3198E40EA339059703AB10DFC9F5CC2E* ____values_8;
+	// System.Object System.Collections.Generic.Dictionary`2::_syncRoot
+	RuntimeObject* ____syncRoot_9;
+};
+
+// System.EmptyArray`1<System.Object>
+struct EmptyArray_1_tDF0DD7256B115243AA6BD5558417387A734240EE  : public RuntimeObject
+{
+};
+
+struct EmptyArray_1_tDF0DD7256B115243AA6BD5558417387A734240EE_StaticFields
+{
+	// T[] System.EmptyArray`1::Value
+	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___Value_0;
+};
+
+// System.Collections.Generic.List`1<System.Boolean>
+struct List_1_t01207CE5982A7640E56B1F9F672A06F96B09367A  : public RuntimeObject
+{
+	// T[] System.Collections.Generic.List`1::_items
+	BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* ____items_1;
+	// System.Int32 System.Collections.Generic.List`1::_size
+	int32_t ____size_2;
+	// System.Int32 System.Collections.Generic.List`1::_version
+	int32_t ____version_3;
+	// System.Object System.Collections.Generic.List`1::_syncRoot
+	RuntimeObject* ____syncRoot_4;
+};
+
+struct List_1_t01207CE5982A7640E56B1F9F672A06F96B09367A_StaticFields
+{
+	// T[] System.Collections.Generic.List`1::s_emptyArray
+	BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* ___s_emptyArray_5;
+};
+
+// System.Collections.Generic.List`1<System.Int32>
+struct List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73  : public RuntimeObject
+{
+	// T[] System.Collections.Generic.List`1::_items
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ____items_1;
+	// System.Int32 System.Collections.Generic.List`1::_size
+	int32_t ____size_2;
+	// System.Int32 System.Collections.Generic.List`1::_version
+	int32_t ____version_3;
+	// System.Object System.Collections.Generic.List`1::_syncRoot
+	RuntimeObject* ____syncRoot_4;
+};
+
+struct List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73_StaticFields
+{
+	// T[] System.Collections.Generic.List`1::s_emptyArray
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___s_emptyArray_5;
+};
+
+// System.Collections.Generic.List`1<System.Int32Enum>
+struct List_1_tDA4D291C60B1EFA9EA50BBA3367C657CC9410576  : public RuntimeObject
+{
+	// T[] System.Collections.Generic.List`1::_items
+	Int32EnumU5BU5D_t87B7DB802810C38016332669039EF42C487A081F* ____items_1;
+	// System.Int32 System.Collections.Generic.List`1::_size
+	int32_t ____size_2;
+	// System.Int32 System.Collections.Generic.List`1::_version
+	int32_t ____version_3;
+	// System.Object System.Collections.Generic.List`1::_syncRoot
+	RuntimeObject* ____syncRoot_4;
+};
+
+struct List_1_tDA4D291C60B1EFA9EA50BBA3367C657CC9410576_StaticFields
+{
+	// T[] System.Collections.Generic.List`1::s_emptyArray
+	Int32EnumU5BU5D_t87B7DB802810C38016332669039EF42C487A081F* ___s_emptyArray_5;
+};
+
+// System.Collections.Generic.List`1<System.Object>
+struct List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D  : public RuntimeObject
+{
+	// T[] System.Collections.Generic.List`1::_items
+	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ____items_1;
+	// System.Int32 System.Collections.Generic.List`1::_size
+	int32_t ____size_2;
+	// System.Int32 System.Collections.Generic.List`1::_version
+	int32_t ____version_3;
+	// System.Object System.Collections.Generic.List`1::_syncRoot
+	RuntimeObject* ____syncRoot_4;
+};
+
+struct List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D_StaticFields
+{
+	// T[] System.Collections.Generic.List`1::s_emptyArray
+	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___s_emptyArray_5;
+};
+
+// System.Collections.Generic.List`1<UnityEngine.RuntimePlatform>
+struct List_1_tD25B27535A2152F2A5071985C3699F183881E0EA  : public RuntimeObject
+{
+	// T[] System.Collections.Generic.List`1::_items
+	RuntimePlatformU5BU5D_t10C1DFF9151DB36AFB3F413BB55D41FC65355ADA* ____items_1;
+	// System.Int32 System.Collections.Generic.List`1::_size
+	int32_t ____size_2;
+	// System.Int32 System.Collections.Generic.List`1::_version
+	int32_t ____version_3;
+	// System.Object System.Collections.Generic.List`1::_syncRoot
+	RuntimeObject* ____syncRoot_4;
+};
+
+struct List_1_tD25B27535A2152F2A5071985C3699F183881E0EA_StaticFields
+{
+	// T[] System.Collections.Generic.List`1::s_emptyArray
+	RuntimePlatformU5BU5D_t10C1DFF9151DB36AFB3F413BB55D41FC65355ADA* ___s_emptyArray_5;
+};
+
+// System.Collections.Generic.List`1<System.String>
+struct List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD  : public RuntimeObject
+{
+	// T[] System.Collections.Generic.List`1::_items
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ____items_1;
+	// System.Int32 System.Collections.Generic.List`1::_size
+	int32_t ____size_2;
+	// System.Int32 System.Collections.Generic.List`1::_version
+	int32_t ____version_3;
+	// System.Object System.Collections.Generic.List`1::_syncRoot
+	RuntimeObject* ____syncRoot_4;
+};
+
+struct List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_StaticFields
+{
+	// T[] System.Collections.Generic.List`1::s_emptyArray
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___s_emptyArray_5;
+};
+
+// System.Collections.Generic.List`1<GameAnalyticsSDK.Setup.Settings/HelpTypes>
+struct List_1_tDC389D125411552AD2123B0E5B47D1FD5360FF30  : public RuntimeObject
+{
+	// T[] System.Collections.Generic.List`1::_items
+	HelpTypesU5BU5D_t176DABA348189FF04CD7D5660E22FB7426BEB5E2* ____items_1;
+	// System.Int32 System.Collections.Generic.List`1::_size
+	int32_t ____size_2;
+	// System.Int32 System.Collections.Generic.List`1::_version
+	int32_t ____version_3;
+	// System.Object System.Collections.Generic.List`1::_syncRoot
+	RuntimeObject* ____syncRoot_4;
+};
+
+struct List_1_tDC389D125411552AD2123B0E5B47D1FD5360FF30_StaticFields
+{
+	// T[] System.Collections.Generic.List`1::s_emptyArray
+	HelpTypesU5BU5D_t176DABA348189FF04CD7D5660E22FB7426BEB5E2* ___s_emptyArray_5;
+};
+
+// UnityEngine.AndroidJavaObject
+struct AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0  : public RuntimeObject
+{
+	// UnityEngine.GlobalJavaObjectRef UnityEngine.AndroidJavaObject::m_jobject
+	GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* ___m_jobject_1;
+	// UnityEngine.GlobalJavaObjectRef UnityEngine.AndroidJavaObject::m_jclass
+	GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* ___m_jclass_2;
+};
+
+struct AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_StaticFields
+{
+	// System.Boolean UnityEngine.AndroidJavaObject::enableDebugPrints
+	bool ___enableDebugPrints_0;
+};
+struct Il2CppArrayBounds;
+
+// System.Collections.ArrayList
+struct ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A  : public RuntimeObject
+{
+	// System.Object[] System.Collections.ArrayList::_items
+	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ____items_0;
+	// System.Int32 System.Collections.ArrayList::_size
+	int32_t ____size_1;
+	// System.Int32 System.Collections.ArrayList::_version
+	int32_t ____version_2;
+	// System.Object System.Collections.ArrayList::_syncRoot
+	RuntimeObject* ____syncRoot_3;
+};
+
+// System.Globalization.CultureInfo
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0  : public RuntimeObject
+{
+	// System.Boolean System.Globalization.CultureInfo::m_isReadOnly
+	bool ___m_isReadOnly_3;
+	// System.Int32 System.Globalization.CultureInfo::cultureID
+	int32_t ___cultureID_4;
+	// System.Int32 System.Globalization.CultureInfo::parent_lcid
+	int32_t ___parent_lcid_5;
+	// System.Int32 System.Globalization.CultureInfo::datetime_index
+	int32_t ___datetime_index_6;
+	// System.Int32 System.Globalization.CultureInfo::number_index
+	int32_t ___number_index_7;
+	// System.Int32 System.Globalization.CultureInfo::default_calendar_type
+	int32_t ___default_calendar_type_8;
+	// System.Boolean System.Globalization.CultureInfo::m_useUserOverride
+	bool ___m_useUserOverride_9;
+	// System.Globalization.NumberFormatInfo modreq(System.Runtime.CompilerServices.IsVolatile) System.Globalization.CultureInfo::numInfo
+	NumberFormatInfo_t8E26808B202927FEBF9064FCFEEA4D6E076E6472* ___numInfo_10;
+	// System.Globalization.DateTimeFormatInfo modreq(System.Runtime.CompilerServices.IsVolatile) System.Globalization.CultureInfo::dateTimeInfo
+	DateTimeFormatInfo_t0457520F9FA7B5C8EAAEB3AD50413B6AEEB7458A* ___dateTimeInfo_11;
+	// System.Globalization.TextInfo modreq(System.Runtime.CompilerServices.IsVolatile) System.Globalization.CultureInfo::textInfo
+	TextInfo_tD3BAFCFD77418851E7D5CB8D2588F47019E414B4* ___textInfo_12;
+	// System.String System.Globalization.CultureInfo::m_name
+	String_t* ___m_name_13;
+	// System.String System.Globalization.CultureInfo::englishname
+	String_t* ___englishname_14;
+	// System.String System.Globalization.CultureInfo::nativename
+	String_t* ___nativename_15;
+	// System.String System.Globalization.CultureInfo::iso3lang
+	String_t* ___iso3lang_16;
+	// System.String System.Globalization.CultureInfo::iso2lang
+	String_t* ___iso2lang_17;
+	// System.String System.Globalization.CultureInfo::win3lang
+	String_t* ___win3lang_18;
+	// System.String System.Globalization.CultureInfo::territory
+	String_t* ___territory_19;
+	// System.String[] System.Globalization.CultureInfo::native_calendar_names
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___native_calendar_names_20;
+	// System.Globalization.CompareInfo modreq(System.Runtime.CompilerServices.IsVolatile) System.Globalization.CultureInfo::compareInfo
+	CompareInfo_t1B1A6AC3486B570C76ABA52149C9BD4CD82F9E57* ___compareInfo_21;
+	// System.Void* System.Globalization.CultureInfo::textinfo_data
+	void* ___textinfo_data_22;
+	// System.Int32 System.Globalization.CultureInfo::m_dataItem
+	int32_t ___m_dataItem_23;
+	// System.Globalization.Calendar System.Globalization.CultureInfo::calendar
+	Calendar_t0A117CC7532A54C17188C2EFEA1F79DB20DF3A3B* ___calendar_24;
+	// System.Globalization.CultureInfo System.Globalization.CultureInfo::parent_culture
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* ___parent_culture_25;
+	// System.Boolean System.Globalization.CultureInfo::constructed
+	bool ___constructed_26;
+	// System.Byte[] System.Globalization.CultureInfo::cached_serialized_form
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___cached_serialized_form_27;
+	// System.Globalization.CultureData System.Globalization.CultureInfo::m_cultureData
+	CultureData_tEEFDCF4ECA1BBF6C0C8C94EB3541657245598F9D* ___m_cultureData_28;
+	// System.Boolean System.Globalization.CultureInfo::m_isInherited
+	bool ___m_isInherited_29;
+};
+
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticFields
+{
+	// System.Globalization.CultureInfo modreq(System.Runtime.CompilerServices.IsVolatile) System.Globalization.CultureInfo::invariant_culture_info
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* ___invariant_culture_info_0;
+	// System.Object System.Globalization.CultureInfo::shared_table_lock
+	RuntimeObject* ___shared_table_lock_1;
+	// System.Globalization.CultureInfo System.Globalization.CultureInfo::default_current_culture
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* ___default_current_culture_2;
+	// System.Globalization.CultureInfo modreq(System.Runtime.CompilerServices.IsVolatile) System.Globalization.CultureInfo::s_DefaultThreadCurrentUICulture
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* ___s_DefaultThreadCurrentUICulture_34;
+	// System.Globalization.CultureInfo modreq(System.Runtime.CompilerServices.IsVolatile) System.Globalization.CultureInfo::s_DefaultThreadCurrentCulture
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* ___s_DefaultThreadCurrentCulture_35;
+	// System.Collections.Generic.Dictionary`2<System.Int32,System.Globalization.CultureInfo> System.Globalization.CultureInfo::shared_by_number
+	Dictionary_2_t9FA6D82CAFC18769F7515BB51D1C56DAE09381C3* ___shared_by_number_36;
+	// System.Collections.Generic.Dictionary`2<System.String,System.Globalization.CultureInfo> System.Globalization.CultureInfo::shared_by_name
+	Dictionary_2_tE1603CE612C16451D1E56FF4D4859D4FE4087C28* ___shared_by_name_37;
+	// System.Globalization.CultureInfo System.Globalization.CultureInfo::s_UserPreferredCultureInfoInAppX
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* ___s_UserPreferredCultureInfoInAppX_38;
+	// System.Boolean System.Globalization.CultureInfo::IsTaiwanSku
+	bool ___IsTaiwanSku_39;
+};
+// Native definition for P/Invoke marshalling of System.Globalization.CultureInfo
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_marshaled_pinvoke
+{
+	int32_t ___m_isReadOnly_3;
+	int32_t ___cultureID_4;
+	int32_t ___parent_lcid_5;
+	int32_t ___datetime_index_6;
+	int32_t ___number_index_7;
+	int32_t ___default_calendar_type_8;
+	int32_t ___m_useUserOverride_9;
+	NumberFormatInfo_t8E26808B202927FEBF9064FCFEEA4D6E076E6472* ___numInfo_10;
+	DateTimeFormatInfo_t0457520F9FA7B5C8EAAEB3AD50413B6AEEB7458A* ___dateTimeInfo_11;
+	TextInfo_tD3BAFCFD77418851E7D5CB8D2588F47019E414B4* ___textInfo_12;
+	char* ___m_name_13;
+	char* ___englishname_14;
+	char* ___nativename_15;
+	char* ___iso3lang_16;
+	char* ___iso2lang_17;
+	char* ___win3lang_18;
+	char* ___territory_19;
+	char** ___native_calendar_names_20;
+	CompareInfo_t1B1A6AC3486B570C76ABA52149C9BD4CD82F9E57* ___compareInfo_21;
+	void* ___textinfo_data_22;
+	int32_t ___m_dataItem_23;
+	Calendar_t0A117CC7532A54C17188C2EFEA1F79DB20DF3A3B* ___calendar_24;
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_marshaled_pinvoke* ___parent_culture_25;
+	int32_t ___constructed_26;
+	Il2CppSafeArray/*NONE*/* ___cached_serialized_form_27;
+	CultureData_tEEFDCF4ECA1BBF6C0C8C94EB3541657245598F9D_marshaled_pinvoke* ___m_cultureData_28;
+	int32_t ___m_isInherited_29;
+};
+// Native definition for COM marshalling of System.Globalization.CultureInfo
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_marshaled_com
+{
+	int32_t ___m_isReadOnly_3;
+	int32_t ___cultureID_4;
+	int32_t ___parent_lcid_5;
+	int32_t ___datetime_index_6;
+	int32_t ___number_index_7;
+	int32_t ___default_calendar_type_8;
+	int32_t ___m_useUserOverride_9;
+	NumberFormatInfo_t8E26808B202927FEBF9064FCFEEA4D6E076E6472* ___numInfo_10;
+	DateTimeFormatInfo_t0457520F9FA7B5C8EAAEB3AD50413B6AEEB7458A* ___dateTimeInfo_11;
+	TextInfo_tD3BAFCFD77418851E7D5CB8D2588F47019E414B4* ___textInfo_12;
+	Il2CppChar* ___m_name_13;
+	Il2CppChar* ___englishname_14;
+	Il2CppChar* ___nativename_15;
+	Il2CppChar* ___iso3lang_16;
+	Il2CppChar* ___iso2lang_17;
+	Il2CppChar* ___win3lang_18;
+	Il2CppChar* ___territory_19;
+	Il2CppChar** ___native_calendar_names_20;
+	CompareInfo_t1B1A6AC3486B570C76ABA52149C9BD4CD82F9E57* ___compareInfo_21;
+	void* ___textinfo_data_22;
+	int32_t ___m_dataItem_23;
+	Calendar_t0A117CC7532A54C17188C2EFEA1F79DB20DF3A3B* ___calendar_24;
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_marshaled_com* ___parent_culture_25;
+	int32_t ___constructed_26;
+	Il2CppSafeArray/*NONE*/* ___cached_serialized_form_27;
+	CultureData_tEEFDCF4ECA1BBF6C0C8C94EB3541657245598F9D_marshaled_com* ___m_cultureData_28;
+	int32_t ___m_isInherited_29;
+};
+
+// UnityEngine.CustomYieldInstruction
+struct CustomYieldInstruction_t6B81A50D5D210C1ACAAE247FB53B65CDFFEB7617  : public RuntimeObject
+{
+};
+
+// GameAnalyticsSDK.State.GAState
+struct GAState_tCA0CD4F58C1BCD555866F12629F6A26D0CDC0CED  : public RuntimeObject
+{
+};
+
+struct GAState_tCA0CD4F58C1BCD555866F12629F6A26D0CDC0CED_StaticFields
+{
+	// GameAnalyticsSDK.Setup.Settings GameAnalyticsSDK.State.GAState::_settings
+	Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* ____settings_0;
+};
+
+// GameAnalyticsSDK.Validators.GAValidator
+struct GAValidator_tC0CA4BA33106162EDC6E0408040E1556A3BAB5AD  : public RuntimeObject
+{
+};
+
+// GameAnalyticsSDK.Events.GA_Ads
+struct GA_Ads_tB08EFABE513F0ADB6B3992FB6609EEBC09FE6ECF  : public RuntimeObject
+{
+};
+
+// GameAnalyticsSDK.Events.GA_Business
+struct GA_Business_tCAA04386AFBC27AE0729768EDB77144654B0BECF  : public RuntimeObject
+{
+};
+
+// GameAnalyticsSDK.Events.GA_Debug
+struct GA_Debug_tEAA37E6011E450FF397FBBA8A5D6E76B6DD79765  : public RuntimeObject
+{
+};
+
+struct GA_Debug_tEAA37E6011E450FF397FBBA8A5D6E76B6DD79765_StaticFields
+{
+	// System.Int32 GameAnalyticsSDK.Events.GA_Debug::MaxErrorCount
+	int32_t ___MaxErrorCount_0;
+	// System.Int32 GameAnalyticsSDK.Events.GA_Debug::_errorCount
+	int32_t ____errorCount_1;
+	// System.Boolean GameAnalyticsSDK.Events.GA_Debug::_showLogOnGUI
+	bool ____showLogOnGUI_2;
+	// System.Collections.Generic.List`1<System.String> GameAnalyticsSDK.Events.GA_Debug::Messages
+	List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* ___Messages_3;
+};
+
+// GameAnalyticsSDK.Events.GA_Design
+struct GA_Design_tD89C0B0DEBB84CF5300B55148B8B2104CB9A9133  : public RuntimeObject
+{
+};
+
+// GameAnalyticsSDK.Events.GA_Error
+struct GA_Error_t03C910F4C8981EA08ED76918DADA47BE26C35652  : public RuntimeObject
+{
+};
+
+// GameAnalyticsSDK.Utilities.GA_MiniJSON
+struct GA_MiniJSON_t26D57A3D2DC95EA5233A61326A26E372E3BC7B4E  : public RuntimeObject
+{
+};
+
+// GameAnalyticsSDK.Events.GA_Progression
+struct GA_Progression_tB94096E858FD53B9172C074065C47EB85E9F5E4F  : public RuntimeObject
+{
+};
+
+// GameAnalyticsSDK.Events.GA_Resource
+struct GA_Resource_t4DEEF5F0BBED8BD03753EA5392394A041E641CC8  : public RuntimeObject
+{
+};
+
+// GameAnalyticsSDK.Events.GA_Setup
+struct GA_Setup_t216838C77EE45C9D13765F6CB4E4ED980410FCA5  : public RuntimeObject
+{
+};
+
+// GameAnalyticsSDK.Wrapper.GA_Wrapper
+struct GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8  : public RuntimeObject
+{
+};
+
+struct GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields
+{
+	// UnityEngine.AndroidJavaClass GameAnalyticsSDK.Wrapper.GA_Wrapper::GA
+	AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* ___GA_0;
+	// UnityEngine.AndroidJavaClass GameAnalyticsSDK.Wrapper.GA_Wrapper::UNITY_GA
+	AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* ___UNITY_GA_1;
+};
+
+// GameAnalyticsSDK.Setup.Game
+struct Game_t1DF78D4B3ECDB8841DD20FE83C293360E0067C1E  : public RuntimeObject
+{
+	// System.String GameAnalyticsSDK.Setup.Game::<Name>k__BackingField
+	String_t* ___U3CNameU3Ek__BackingField_0;
+	// System.Int32 GameAnalyticsSDK.Setup.Game::<ID>k__BackingField
+	int32_t ___U3CIDU3Ek__BackingField_1;
+	// System.String GameAnalyticsSDK.Setup.Game::<GameKey>k__BackingField
+	String_t* ___U3CGameKeyU3Ek__BackingField_2;
+	// System.String GameAnalyticsSDK.Setup.Game::<SecretKey>k__BackingField
+	String_t* ___U3CSecretKeyU3Ek__BackingField_3;
+};
+
+// System.Collections.Hashtable
+struct Hashtable_tEFC3B6496E6747787D8BB761B51F2AE3A8CFFE2D  : public RuntimeObject
+{
+	// System.Collections.Hashtable/bucket[] System.Collections.Hashtable::_buckets
+	bucketU5BU5D_t59F1C7BC4EBFE874CA0B3F391EA65717E3C8D587* ____buckets_10;
+	// System.Int32 System.Collections.Hashtable::_count
+	int32_t ____count_11;
+	// System.Int32 System.Collections.Hashtable::_occupancy
+	int32_t ____occupancy_12;
+	// System.Int32 System.Collections.Hashtable::_loadsize
+	int32_t ____loadsize_13;
+	// System.Single System.Collections.Hashtable::_loadFactor
+	float ____loadFactor_14;
+	// System.Int32 modreq(System.Runtime.CompilerServices.IsVolatile) System.Collections.Hashtable::_version
+	int32_t ____version_15;
+	// System.Boolean modreq(System.Runtime.CompilerServices.IsVolatile) System.Collections.Hashtable::_isWriterInProgress
+	bool ____isWriterInProgress_16;
+	// System.Collections.ICollection System.Collections.Hashtable::_keys
+	RuntimeObject* ____keys_17;
+	// System.Collections.ICollection System.Collections.Hashtable::_values
+	RuntimeObject* ____values_18;
+	// System.Collections.IEqualityComparer System.Collections.Hashtable::_keycomparer
+	RuntimeObject* ____keycomparer_19;
+	// System.Object System.Collections.Hashtable::_syncRoot
+	RuntimeObject* ____syncRoot_20;
+};
+
+struct Hashtable_tEFC3B6496E6747787D8BB761B51F2AE3A8CFFE2D_StaticFields
+{
+	// System.Runtime.CompilerServices.ConditionalWeakTable`2<System.Object,System.Runtime.Serialization.SerializationInfo> System.Collections.Hashtable::s_serializationInfoTable
+	ConditionalWeakTable_2_t381B9D0186C0FCC3F83C0696C28C5001468A7858* ___s_serializationInfoTable_21;
+};
+
+// System.MarshalByRefObject
+struct MarshalByRefObject_t8C2F4C5854177FD60439EB1FCCFC1B3CFAFE8DCE  : public RuntimeObject
+{
+	// System.Object System.MarshalByRefObject::_identity
+	RuntimeObject* ____identity_0;
+};
+// Native definition for P/Invoke marshalling of System.MarshalByRefObject
+struct MarshalByRefObject_t8C2F4C5854177FD60439EB1FCCFC1B3CFAFE8DCE_marshaled_pinvoke
+{
+	Il2CppIUnknown* ____identity_0;
+};
+// Native definition for COM marshalling of System.MarshalByRefObject
+struct MarshalByRefObject_t8C2F4C5854177FD60439EB1FCCFC1B3CFAFE8DCE_marshaled_com
+{
+	Il2CppIUnknown* ____identity_0;
+};
+
+// System.Reflection.MemberInfo
+struct MemberInfo_t  : public RuntimeObject
+{
+};
+
+// GameAnalyticsSDK.Setup.Organization
+struct Organization_t66181E632748CD49B18DF9BD9C3D79468B31ABB2  : public RuntimeObject
+{
+	// System.String GameAnalyticsSDK.Setup.Organization::<Name>k__BackingField
+	String_t* ___U3CNameU3Ek__BackingField_0;
+	// System.String GameAnalyticsSDK.Setup.Organization::<ID>k__BackingField
+	String_t* ___U3CIDU3Ek__BackingField_1;
+	// System.Collections.Generic.List`1<GameAnalyticsSDK.Setup.Studio> GameAnalyticsSDK.Setup.Organization::<Studios>k__BackingField
+	List_1_t55FDEA27B2D30A0DAB3BA210E607EDC5851528EC* ___U3CStudiosU3Ek__BackingField_2;
+};
+
+// System.String
+struct String_t  : public RuntimeObject
+{
+	// System.Int32 System.String::_stringLength
+	int32_t ____stringLength_4;
+	// System.Char System.String::_firstChar
+	Il2CppChar ____firstChar_5;
+};
+
+struct String_t_StaticFields
+{
+	// System.String System.String::Empty
+	String_t* ___Empty_6;
+};
+
+// System.Text.StringBuilder
+struct StringBuilder_t  : public RuntimeObject
+{
+	// System.Char[] System.Text.StringBuilder::m_ChunkChars
+	CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* ___m_ChunkChars_0;
+	// System.Text.StringBuilder System.Text.StringBuilder::m_ChunkPrevious
+	StringBuilder_t* ___m_ChunkPrevious_1;
+	// System.Int32 System.Text.StringBuilder::m_ChunkLength
+	int32_t ___m_ChunkLength_2;
+	// System.Int32 System.Text.StringBuilder::m_ChunkOffset
+	int32_t ___m_ChunkOffset_3;
+	// System.Int32 System.Text.StringBuilder::m_MaxCapacity
+	int32_t ___m_MaxCapacity_4;
+};
+
+// GameAnalyticsSDK.Setup.Studio
+struct Studio_t564DEEEB2EA76FDF9BC52667CAC2279B2F4F9775  : public RuntimeObject
+{
+	// System.String GameAnalyticsSDK.Setup.Studio::<Name>k__BackingField
+	String_t* ___U3CNameU3Ek__BackingField_0;
+	// System.String GameAnalyticsSDK.Setup.Studio::<ID>k__BackingField
+	String_t* ___U3CIDU3Ek__BackingField_1;
+	// System.String GameAnalyticsSDK.Setup.Studio::<OrganizationID>k__BackingField
+	String_t* ___U3COrganizationIDU3Ek__BackingField_2;
+	// System.Collections.Generic.List`1<GameAnalyticsSDK.Setup.Game> GameAnalyticsSDK.Setup.Studio::<Games>k__BackingField
+	List_1_t236CD51C67B96829C8661327A5AA18A4510E7447* ___U3CGamesU3Ek__BackingField_3;
+};
+
+// System.ValueType
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F  : public RuntimeObject
+{
+};
+// Native definition for P/Invoke marshalling of System.ValueType
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_pinvoke
+{
+};
+// Native definition for COM marshalling of System.ValueType
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_com
+{
+};
+
+// UnityEngine.YieldInstruction
+struct YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D  : public RuntimeObject
+{
+};
+// Native definition for P/Invoke marshalling of UnityEngine.YieldInstruction
+struct YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D_marshaled_pinvoke
+{
+};
+// Native definition for COM marshalling of UnityEngine.YieldInstruction
+struct YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D_marshaled_com
+{
+};
+
+// GameAnalyticsSDK.Utilities.GA_MiniJSON/Parser
+struct Parser_t8121E82FFE96A684ED83D367BB60DF41CA6D4F0C  : public RuntimeObject
+{
+	// System.IO.StringReader GameAnalyticsSDK.Utilities.GA_MiniJSON/Parser::json
+	StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* ___json_0;
+};
+
+// GameAnalyticsSDK.Utilities.GA_MiniJSON/Serializer
+struct Serializer_tEEB218DE75A3C00E79EA88B554C82F10A727676D  : public RuntimeObject
+{
+	// System.Text.StringBuilder GameAnalyticsSDK.Utilities.GA_MiniJSON/Serializer::builder
+	StringBuilder_t* ___builder_0;
+};
+
+// GameAnalyticsSDK.Events.GA_SpecialEvents/<CheckCriticalFPSRoutine>d__12
+struct U3CCheckCriticalFPSRoutineU3Ed__12_t603B768E10436F0D4152C735213DE9E80C50DB4C  : public RuntimeObject
+{
+	// System.Int32 GameAnalyticsSDK.Events.GA_SpecialEvents/<CheckCriticalFPSRoutine>d__12::<>1__state
+	int32_t ___U3CU3E1__state_0;
+	// System.Object GameAnalyticsSDK.Events.GA_SpecialEvents/<CheckCriticalFPSRoutine>d__12::<>2__current
+	RuntimeObject* ___U3CU3E2__current_1;
+	// GameAnalyticsSDK.Events.GA_SpecialEvents GameAnalyticsSDK.Events.GA_SpecialEvents/<CheckCriticalFPSRoutine>d__12::<>4__this
+	GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC* ___U3CU3E4__this_2;
+};
+
+// GameAnalyticsSDK.Events.GA_SpecialEvents/<SubmitFPSRoutine>d__11
+struct U3CSubmitFPSRoutineU3Ed__11_tF09126CEB492AC2BF6896AF0A006CFB6CB186503  : public RuntimeObject
+{
+	// System.Int32 GameAnalyticsSDK.Events.GA_SpecialEvents/<SubmitFPSRoutine>d__11::<>1__state
+	int32_t ___U3CU3E1__state_0;
+	// System.Object GameAnalyticsSDK.Events.GA_SpecialEvents/<SubmitFPSRoutine>d__11::<>2__current
+	RuntimeObject* ___U3CU3E2__current_1;
+};
+
+// Es.InkPainter.Sample.TextureRecovery/<TextureLerp>d__14
+struct U3CTextureLerpU3Ed__14_t4D43B1EA00BD02582AEC6FF27C283E2BC099E97C  : public RuntimeObject
+{
+	// System.Int32 Es.InkPainter.Sample.TextureRecovery/<TextureLerp>d__14::<>1__state
+	int32_t ___U3CU3E1__state_0;
+	// System.Object Es.InkPainter.Sample.TextureRecovery/<TextureLerp>d__14::<>2__current
+	RuntimeObject* ___U3CU3E2__current_1;
+	// Es.InkPainter.Sample.TextureRecovery Es.InkPainter.Sample.TextureRecovery/<TextureLerp>d__14::<>4__this
+	TextureRecovery_tE1CBE81B86F304906DE911259C8283C25EC80A66* ___U3CU3E4__this_2;
+	// System.Int32 Es.InkPainter.Sample.TextureRecovery/<TextureLerp>d__14::<i>5__2
+	int32_t ___U3CiU3E5__2_3;
+};
+
+// System.Collections.Generic.KeyValuePair`2<System.Object,System.Object>
+struct KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230 
+{
+	// TKey System.Collections.Generic.KeyValuePair`2::key
+	RuntimeObject* ___key_0;
+	// TValue System.Collections.Generic.KeyValuePair`2::value
+	RuntimeObject* ___value_1;
+};
+
+// System.Collections.Generic.KeyValuePair`2<System.String,System.Object>
+struct KeyValuePair_2_tBEE55F2A4574C64393155C322376FD98C7BFC7B9 
+{
+	// TKey System.Collections.Generic.KeyValuePair`2::key
+	String_t* ___key_0;
+	// TValue System.Collections.Generic.KeyValuePair`2::value
+	RuntimeObject* ___value_1;
+};
+
+// System.Nullable`1<System.Int32>
+struct Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28 
+{
+	// System.Boolean System.Nullable`1::hasValue
+	bool ___hasValue_0;
+	// T System.Nullable`1::value
+	int32_t ___value_1;
+};
+
+// System.Nullable`1<System.Single>
+struct Nullable_1_t3D746CBB6123D4569FF4DEA60BC4240F32C6FE75 
+{
+	// System.Boolean System.Nullable`1::hasValue
+	bool ___hasValue_0;
+	// T System.Nullable`1::value
+	float ___value_1;
+};
+
+// UnityEngine.AndroidJavaClass
+struct AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03  : public AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0
+{
+};
+
+// System.Boolean
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22 
+{
+	// System.Boolean System.Boolean::m_value
+	bool ___m_value_0;
+};
+
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticFields
+{
+	// System.String System.Boolean::TrueString
+	String_t* ___TrueString_5;
+	// System.String System.Boolean::FalseString
+	String_t* ___FalseString_6;
+};
+
+// System.Byte
+struct Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3 
+{
+	// System.Byte System.Byte::m_value
+	uint8_t ___m_value_0;
+};
+
+// System.Char
+struct Char_t521A6F19B456D956AF452D926C32709DC03D6B17 
+{
+	// System.Char System.Char::m_value
+	Il2CppChar ___m_value_0;
+};
+
+struct Char_t521A6F19B456D956AF452D926C32709DC03D6B17_StaticFields
+{
+	// System.Byte[] System.Char::s_categoryForLatin1
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___s_categoryForLatin1_3;
+};
+
+// System.Decimal
+struct Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F 
+{
+	union
+	{
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			// System.Int32 System.Decimal::flags
+			int32_t ___flags_8;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			int32_t ___flags_8_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___hi_9_OffsetPadding[4];
+			// System.Int32 System.Decimal::hi
+			int32_t ___hi_9;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___hi_9_OffsetPadding_forAlignmentOnly[4];
+			int32_t ___hi_9_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___lo_10_OffsetPadding[8];
+			// System.Int32 System.Decimal::lo
+			int32_t ___lo_10;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___lo_10_OffsetPadding_forAlignmentOnly[8];
+			int32_t ___lo_10_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___mid_11_OffsetPadding[12];
+			// System.Int32 System.Decimal::mid
+			int32_t ___mid_11;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___mid_11_OffsetPadding_forAlignmentOnly[12];
+			int32_t ___mid_11_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___ulomidLE_12_OffsetPadding[8];
+			// System.UInt64 System.Decimal::ulomidLE
+			uint64_t ___ulomidLE_12;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___ulomidLE_12_OffsetPadding_forAlignmentOnly[8];
+			uint64_t ___ulomidLE_12_forAlignmentOnly;
+		};
+	};
+};
+
+struct Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F_StaticFields
+{
+	// System.Decimal System.Decimal::Zero
+	Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F ___Zero_3;
+	// System.Decimal System.Decimal::One
+	Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F ___One_4;
+	// System.Decimal System.Decimal::MinusOne
+	Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F ___MinusOne_5;
+	// System.Decimal System.Decimal::MaxValue
+	Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F ___MaxValue_6;
+	// System.Decimal System.Decimal::MinValue
+	Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F ___MinValue_7;
+};
+
+// System.Double
+struct Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F 
+{
+	// System.Double System.Double::m_value
+	double ___m_value_0;
+};
+
+// System.Enum
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2  : public ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F
+{
+};
+
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_StaticFields
+{
+	// System.Char[] System.Enum::enumSeperatorCharArray
+	CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* ___enumSeperatorCharArray_0;
+};
+// Native definition for P/Invoke marshalling of System.Enum
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_pinvoke
+{
+};
+// Native definition for COM marshalling of System.Enum
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_com
+{
+};
+
+// System.Int16
+struct Int16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175 
+{
+	// System.Int16 System.Int16::m_value
+	int16_t ___m_value_0;
+};
+
+// System.Int32
+struct Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C 
+{
+	// System.Int32 System.Int32::m_value
+	int32_t ___m_value_0;
+};
+
+// System.Int64
+struct Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3 
+{
+	// System.Int64 System.Int64::m_value
+	int64_t ___m_value_0;
+};
+
+// System.IntPtr
+struct IntPtr_t 
+{
+	// System.Void* System.IntPtr::m_value
+	void* ___m_value_0;
+};
+
+struct IntPtr_t_StaticFields
+{
+	// System.IntPtr System.IntPtr::Zero
+	intptr_t ___Zero_1;
+};
+
+// System.SByte
+struct SByte_tFEFFEF5D2FEBF5207950AE6FAC150FC53B668DB5 
+{
+	// System.SByte System.SByte::m_value
+	int8_t ___m_value_0;
+};
+
+// System.Single
+struct Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C 
+{
+	// System.Single System.Single::m_value
+	float ___m_value_0;
+};
+
+// System.IO.TextReader
+struct TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7  : public MarshalByRefObject_t8C2F4C5854177FD60439EB1FCCFC1B3CFAFE8DCE
+{
+};
+
+struct TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7_StaticFields
+{
+	// System.IO.TextReader System.IO.TextReader::Null
+	TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7* ___Null_1;
+};
+
+// System.UInt16
+struct UInt16_tF4C148C876015C212FD72652D0B6ED8CC247A455 
+{
+	// System.UInt16 System.UInt16::m_value
+	uint16_t ___m_value_0;
+};
+
+// System.UInt32
+struct UInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B 
+{
+	// System.UInt32 System.UInt32::m_value
+	uint32_t ___m_value_0;
+};
+
+// System.UInt64
+struct UInt64_t8F12534CC8FC4B5860F2A2CD1EE79D322E7A41AF 
+{
+	// System.UInt64 System.UInt64::m_value
+	uint64_t ___m_value_0;
+};
+
+// UnityEngine.Vector2
+struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 
+{
+	// System.Single UnityEngine.Vector2::x
+	float ___x_0;
+	// System.Single UnityEngine.Vector2::y
+	float ___y_1;
+};
+
+struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_StaticFields
+{
+	// UnityEngine.Vector2 UnityEngine.Vector2::zeroVector
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___zeroVector_2;
+	// UnityEngine.Vector2 UnityEngine.Vector2::oneVector
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___oneVector_3;
+	// UnityEngine.Vector2 UnityEngine.Vector2::upVector
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___upVector_4;
+	// UnityEngine.Vector2 UnityEngine.Vector2::downVector
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___downVector_5;
+	// UnityEngine.Vector2 UnityEngine.Vector2::leftVector
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___leftVector_6;
+	// UnityEngine.Vector2 UnityEngine.Vector2::rightVector
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___rightVector_7;
+	// UnityEngine.Vector2 UnityEngine.Vector2::positiveInfinityVector
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___positiveInfinityVector_8;
+	// UnityEngine.Vector2 UnityEngine.Vector2::negativeInfinityVector
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___negativeInfinityVector_9;
+};
+
+// System.Void
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t Void_t4861ACF8F4594C3437BB48B6E56783494B843915__padding[1];
+	};
+};
+
+// UnityEngine.WaitForSeconds
+struct WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3  : public YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D
+{
+	// System.Single UnityEngine.WaitForSeconds::m_Seconds
+	float ___m_Seconds_0;
+};
+// Native definition for P/Invoke marshalling of UnityEngine.WaitForSeconds
+struct WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_marshaled_pinvoke : public YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D_marshaled_pinvoke
+{
+	float ___m_Seconds_0;
+};
+// Native definition for COM marshalling of UnityEngine.WaitForSeconds
+struct WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_marshaled_com : public YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D_marshaled_com
+{
+	float ___m_Seconds_0;
+};
+
+// UnityEngine.WaitForSecondsRealtime
+struct WaitForSecondsRealtime_tA8CE0AAB4B0C872B843E7973637037D17682BA01  : public CustomYieldInstruction_t6B81A50D5D210C1ACAAE247FB53B65CDFFEB7617
+{
+	// System.Single UnityEngine.WaitForSecondsRealtime::<waitTime>k__BackingField
+	float ___U3CwaitTimeU3Ek__BackingField_0;
+	// System.Single UnityEngine.WaitForSecondsRealtime::m_WaitUntilTime
+	float ___m_WaitUntilTime_1;
+};
+
+// <PrivateImplementationDetails>/__StaticArrayInitTypeSize=32
+struct __StaticArrayInitTypeSizeU3D32_tC3894D25C1E879699FE1C9BAB1BBF2787B405069 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+			};
+		};
+		uint8_t __StaticArrayInitTypeSizeU3D32_tC3894D25C1E879699FE1C9BAB1BBF2787B405069__padding[32];
+	};
+};
+
+// <PrivateImplementationDetails>
+struct U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA  : public RuntimeObject
+{
+};
+
+struct U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA_StaticFields
+{
+	// <PrivateImplementationDetails>/__StaticArrayInitTypeSize=32 <PrivateImplementationDetails>::067EAF3F727B985767F95E6014895724A51BEC050B158CBF78429570BF08F888
+	__StaticArrayInitTypeSizeU3D32_tC3894D25C1E879699FE1C9BAB1BBF2787B405069 ___067EAF3F727B985767F95E6014895724A51BEC050B158CBF78429570BF08F888_0;
+};
+
+// UnityEngine.Coroutine
+struct Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B  : public YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D
+{
+	// System.IntPtr UnityEngine.Coroutine::m_Ptr
+	intptr_t ___m_Ptr_0;
+};
+// Native definition for P/Invoke marshalling of UnityEngine.Coroutine
+struct Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B_marshaled_pinvoke : public YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D_marshaled_pinvoke
+{
+	intptr_t ___m_Ptr_0;
+};
+// Native definition for COM marshalling of UnityEngine.Coroutine
+struct Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B_marshaled_com : public YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D_marshaled_com
+{
+	intptr_t ___m_Ptr_0;
+};
+
+// System.Delegate
+struct Delegate_t  : public RuntimeObject
+{
+	// System.IntPtr System.Delegate::method_ptr
+	Il2CppMethodPointer ___method_ptr_0;
+	// System.IntPtr System.Delegate::invoke_impl
+	intptr_t ___invoke_impl_1;
+	// System.Object System.Delegate::m_target
+	RuntimeObject* ___m_target_2;
+	// System.IntPtr System.Delegate::method
+	intptr_t ___method_3;
+	// System.IntPtr System.Delegate::delegate_trampoline
+	intptr_t ___delegate_trampoline_4;
+	// System.IntPtr System.Delegate::extra_arg
+	intptr_t ___extra_arg_5;
+	// System.IntPtr System.Delegate::method_code
+	intptr_t ___method_code_6;
+	// System.IntPtr System.Delegate::interp_method
+	intptr_t ___interp_method_7;
+	// System.IntPtr System.Delegate::interp_invoke_impl
+	intptr_t ___interp_invoke_impl_8;
+	// System.Reflection.MethodInfo System.Delegate::method_info
+	MethodInfo_t* ___method_info_9;
+	// System.Reflection.MethodInfo System.Delegate::original_method_info
+	MethodInfo_t* ___original_method_info_10;
+	// System.DelegateData System.Delegate::data
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data_11;
+	// System.Boolean System.Delegate::method_is_virtual
+	bool ___method_is_virtual_12;
+};
+// Native definition for P/Invoke marshalling of System.Delegate
+struct Delegate_t_marshaled_pinvoke
+{
+	intptr_t ___method_ptr_0;
+	intptr_t ___invoke_impl_1;
+	Il2CppIUnknown* ___m_target_2;
+	intptr_t ___method_3;
+	intptr_t ___delegate_trampoline_4;
+	intptr_t ___extra_arg_5;
+	intptr_t ___method_code_6;
+	intptr_t ___interp_method_7;
+	intptr_t ___interp_invoke_impl_8;
+	MethodInfo_t* ___method_info_9;
+	MethodInfo_t* ___original_method_info_10;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data_11;
+	int32_t ___method_is_virtual_12;
+};
+// Native definition for COM marshalling of System.Delegate
+struct Delegate_t_marshaled_com
+{
+	intptr_t ___method_ptr_0;
+	intptr_t ___invoke_impl_1;
+	Il2CppIUnknown* ___m_target_2;
+	intptr_t ___method_3;
+	intptr_t ___delegate_trampoline_4;
+	intptr_t ___extra_arg_5;
+	intptr_t ___method_code_6;
+	intptr_t ___interp_method_7;
+	intptr_t ___interp_invoke_impl_8;
+	MethodInfo_t* ___method_info_9;
+	MethodInfo_t* ___original_method_info_10;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data_11;
+	int32_t ___method_is_virtual_12;
+};
+
+// System.Exception
+struct Exception_t  : public RuntimeObject
+{
+	// System.String System.Exception::_className
+	String_t* ____className_1;
+	// System.String System.Exception::_message
+	String_t* ____message_2;
+	// System.Collections.IDictionary System.Exception::_data
+	RuntimeObject* ____data_3;
+	// System.Exception System.Exception::_innerException
+	Exception_t* ____innerException_4;
+	// System.String System.Exception::_helpURL
+	String_t* ____helpURL_5;
+	// System.Object System.Exception::_stackTrace
+	RuntimeObject* ____stackTrace_6;
+	// System.String System.Exception::_stackTraceString
+	String_t* ____stackTraceString_7;
+	// System.String System.Exception::_remoteStackTraceString
+	String_t* ____remoteStackTraceString_8;
+	// System.Int32 System.Exception::_remoteStackIndex
+	int32_t ____remoteStackIndex_9;
+	// System.Object System.Exception::_dynamicMethods
+	RuntimeObject* ____dynamicMethods_10;
+	// System.Int32 System.Exception::_HResult
+	int32_t ____HResult_11;
+	// System.String System.Exception::_source
+	String_t* ____source_12;
+	// System.Runtime.Serialization.SafeSerializationManager System.Exception::_safeSerializationManager
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager_13;
+	// System.Diagnostics.StackTrace[] System.Exception::captured_traces
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces_14;
+	// System.IntPtr[] System.Exception::native_trace_ips
+	IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* ___native_trace_ips_15;
+	// System.Int32 System.Exception::caught_in_unmanaged
+	int32_t ___caught_in_unmanaged_16;
+};
+
+struct Exception_t_StaticFields
+{
+	// System.Object System.Exception::s_EDILock
+	RuntimeObject* ___s_EDILock_0;
+};
+// Native definition for P/Invoke marshalling of System.Exception
+struct Exception_t_marshaled_pinvoke
+{
+	char* ____className_1;
+	char* ____message_2;
+	RuntimeObject* ____data_3;
+	Exception_t_marshaled_pinvoke* ____innerException_4;
+	char* ____helpURL_5;
+	Il2CppIUnknown* ____stackTrace_6;
+	char* ____stackTraceString_7;
+	char* ____remoteStackTraceString_8;
+	int32_t ____remoteStackIndex_9;
+	Il2CppIUnknown* ____dynamicMethods_10;
+	int32_t ____HResult_11;
+	char* ____source_12;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager_13;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces_14;
+	Il2CppSafeArray/*NONE*/* ___native_trace_ips_15;
+	int32_t ___caught_in_unmanaged_16;
+};
+// Native definition for COM marshalling of System.Exception
+struct Exception_t_marshaled_com
+{
+	Il2CppChar* ____className_1;
+	Il2CppChar* ____message_2;
+	RuntimeObject* ____data_3;
+	Exception_t_marshaled_com* ____innerException_4;
+	Il2CppChar* ____helpURL_5;
+	Il2CppIUnknown* ____stackTrace_6;
+	Il2CppChar* ____stackTraceString_7;
+	Il2CppChar* ____remoteStackTraceString_8;
+	int32_t ____remoteStackIndex_9;
+	Il2CppIUnknown* ____dynamicMethods_10;
+	int32_t ____HResult_11;
+	Il2CppChar* ____source_12;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager_13;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces_14;
+	Il2CppSafeArray/*NONE*/* ___native_trace_ips_15;
+	int32_t ___caught_in_unmanaged_16;
+};
+
+// System.Int32Enum
+struct Int32Enum_tCBAC8BA2BFF3A845FA599F303093BBBA374B6F0C 
+{
+	// System.Int32 System.Int32Enum::value__
+	int32_t ___value___2;
+};
+
+// UnityEngine.Object
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C  : public RuntimeObject
+{
+	// System.IntPtr UnityEngine.Object::m_CachedPtr
+	intptr_t ___m_CachedPtr_0;
+};
+
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticFields
+{
+	// System.Int32 UnityEngine.Object::OffsetOfInstanceIDInCPlusPlusObject
+	int32_t ___OffsetOfInstanceIDInCPlusPlusObject_1;
+};
+// Native definition for P/Invoke marshalling of UnityEngine.Object
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_pinvoke
+{
+	intptr_t ___m_CachedPtr_0;
+};
+// Native definition for COM marshalling of UnityEngine.Object
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
+{
+	intptr_t ___m_CachedPtr_0;
+};
+
+// System.RuntimeFieldHandle
+struct RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 
+{
+	// System.IntPtr System.RuntimeFieldHandle::value
+	intptr_t ___value_0;
+};
+
+// UnityEngine.RuntimePlatform
+struct RuntimePlatform_t9A8AAF204603076FCAAECCCC05DA386AEE7BF66E 
+{
+	// System.Int32 UnityEngine.RuntimePlatform::value__
+	int32_t ___value___2;
+};
+
+// System.RuntimeTypeHandle
+struct RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B 
+{
+	// System.IntPtr System.RuntimeTypeHandle::value
+	intptr_t ___value_0;
+};
+
+// System.IO.StringReader
+struct StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8  : public TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7
+{
+	// System.String System.IO.StringReader::_s
+	String_t* ____s_2;
+	// System.Int32 System.IO.StringReader::_pos
+	int32_t ____pos_3;
+	// System.Int32 System.IO.StringReader::_length
+	int32_t ____length_4;
+};
+
+// UnityEngine.Component
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+
+// UnityEngine.GameObject
+struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+
+// System.MulticastDelegate
+struct MulticastDelegate_t  : public Delegate_t
+{
+	// System.Delegate[] System.MulticastDelegate::delegates
+	DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* ___delegates_13;
+};
+// Native definition for P/Invoke marshalling of System.MulticastDelegate
+struct MulticastDelegate_t_marshaled_pinvoke : public Delegate_t_marshaled_pinvoke
+{
+	Delegate_t_marshaled_pinvoke** ___delegates_13;
+};
+// Native definition for COM marshalling of System.MulticastDelegate
+struct MulticastDelegate_t_marshaled_com : public Delegate_t_marshaled_com
+{
+	Delegate_t_marshaled_com** ___delegates_13;
+};
+
+// UnityEngine.ScriptableObject
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+// Native definition for P/Invoke marshalling of UnityEngine.ScriptableObject
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A_marshaled_pinvoke : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_pinvoke
+{
+};
+// Native definition for COM marshalling of UnityEngine.ScriptableObject
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A_marshaled_com : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
+{
+};
+
+// System.SystemException
+struct SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295  : public Exception_t
+{
+};
+
+// UnityEngine.Texture
+struct Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+
+struct Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700_StaticFields
+{
+	// System.Int32 UnityEngine.Texture::GenerateAllMips
+	int32_t ___GenerateAllMips_4;
+};
+
+// System.Type
+struct Type_t  : public MemberInfo_t
+{
+	// System.RuntimeTypeHandle System.Type::_impl
+	RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B ____impl_8;
+};
+
+struct Type_t_StaticFields
+{
+	// System.Reflection.Binder modreq(System.Runtime.CompilerServices.IsVolatile) System.Type::s_defaultBinder
+	Binder_t91BFCE95A7057FADF4D8A1A342AFE52872246235* ___s_defaultBinder_0;
+	// System.Char System.Type::Delimiter
+	Il2CppChar ___Delimiter_1;
+	// System.Type[] System.Type::EmptyTypes
+	TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* ___EmptyTypes_2;
+	// System.Object System.Type::Missing
+	RuntimeObject* ___Missing_3;
+	// System.Reflection.MemberFilter System.Type::FilterAttribute
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterAttribute_4;
+	// System.Reflection.MemberFilter System.Type::FilterName
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterName_5;
+	// System.Reflection.MemberFilter System.Type::FilterNameIgnoreCase
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterNameIgnoreCase_6;
+};
+
+// System.EventHandler`1<System.Boolean>
+struct EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E  : public MulticastDelegate_t
+{
+};
+
+// System.Action
+struct Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07  : public MulticastDelegate_t
+{
+};
+
+// UnityEngine.Behaviour
+struct Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+
+// System.NotSupportedException
+struct NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A  : public SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295
+{
+};
+
+// UnityEngine.RenderTexture
+struct RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27  : public Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700
+{
+};
+
+// GameAnalyticsSDK.Setup.Settings
+struct Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865  : public ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A
+{
+	// System.Int32 GameAnalyticsSDK.Setup.Settings::TotalMessagesSubmitted
+	int32_t ___TotalMessagesSubmitted_6;
+	// System.Int32 GameAnalyticsSDK.Setup.Settings::TotalMessagesFailed
+	int32_t ___TotalMessagesFailed_7;
+	// System.Int32 GameAnalyticsSDK.Setup.Settings::DesignMessagesSubmitted
+	int32_t ___DesignMessagesSubmitted_8;
+	// System.Int32 GameAnalyticsSDK.Setup.Settings::DesignMessagesFailed
+	int32_t ___DesignMessagesFailed_9;
+	// System.Int32 GameAnalyticsSDK.Setup.Settings::QualityMessagesSubmitted
+	int32_t ___QualityMessagesSubmitted_10;
+	// System.Int32 GameAnalyticsSDK.Setup.Settings::QualityMessagesFailed
+	int32_t ___QualityMessagesFailed_11;
+	// System.Int32 GameAnalyticsSDK.Setup.Settings::ErrorMessagesSubmitted
+	int32_t ___ErrorMessagesSubmitted_12;
+	// System.Int32 GameAnalyticsSDK.Setup.Settings::ErrorMessagesFailed
+	int32_t ___ErrorMessagesFailed_13;
+	// System.Int32 GameAnalyticsSDK.Setup.Settings::BusinessMessagesSubmitted
+	int32_t ___BusinessMessagesSubmitted_14;
+	// System.Int32 GameAnalyticsSDK.Setup.Settings::BusinessMessagesFailed
+	int32_t ___BusinessMessagesFailed_15;
+	// System.Int32 GameAnalyticsSDK.Setup.Settings::UserMessagesSubmitted
+	int32_t ___UserMessagesSubmitted_16;
+	// System.Int32 GameAnalyticsSDK.Setup.Settings::UserMessagesFailed
+	int32_t ___UserMessagesFailed_17;
+	// System.String GameAnalyticsSDK.Setup.Settings::CustomArea
+	String_t* ___CustomArea_18;
+	// System.Collections.Generic.List`1<System.String> GameAnalyticsSDK.Setup.Settings::gameKey
+	List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* ___gameKey_19;
+	// System.Collections.Generic.List`1<System.String> GameAnalyticsSDK.Setup.Settings::secretKey
+	List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* ___secretKey_20;
+	// System.Collections.Generic.List`1<System.String> GameAnalyticsSDK.Setup.Settings::Build
+	List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* ___Build_21;
+	// System.Collections.Generic.List`1<System.String> GameAnalyticsSDK.Setup.Settings::SelectedPlatformOrganization
+	List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* ___SelectedPlatformOrganization_22;
+	// System.Collections.Generic.List`1<System.String> GameAnalyticsSDK.Setup.Settings::SelectedPlatformStudio
+	List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* ___SelectedPlatformStudio_23;
+	// System.Collections.Generic.List`1<System.String> GameAnalyticsSDK.Setup.Settings::SelectedPlatformGame
+	List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* ___SelectedPlatformGame_24;
+	// System.Collections.Generic.List`1<System.Int32> GameAnalyticsSDK.Setup.Settings::SelectedPlatformGameID
+	List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* ___SelectedPlatformGameID_25;
+	// System.Collections.Generic.List`1<System.Int32> GameAnalyticsSDK.Setup.Settings::SelectedOrganization
+	List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* ___SelectedOrganization_26;
+	// System.Collections.Generic.List`1<System.Int32> GameAnalyticsSDK.Setup.Settings::SelectedStudio
+	List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* ___SelectedStudio_27;
+	// System.Collections.Generic.List`1<System.Int32> GameAnalyticsSDK.Setup.Settings::SelectedGame
+	List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* ___SelectedGame_28;
+	// System.String GameAnalyticsSDK.Setup.Settings::NewVersion
+	String_t* ___NewVersion_29;
+	// System.String GameAnalyticsSDK.Setup.Settings::Changes
+	String_t* ___Changes_30;
+	// System.Boolean GameAnalyticsSDK.Setup.Settings::SignUpOpen
+	bool ___SignUpOpen_31;
+	// System.String GameAnalyticsSDK.Setup.Settings::StudioName
+	String_t* ___StudioName_32;
+	// System.String GameAnalyticsSDK.Setup.Settings::GameName
+	String_t* ___GameName_33;
+	// System.String GameAnalyticsSDK.Setup.Settings::OrganizationName
+	String_t* ___OrganizationName_34;
+	// System.String GameAnalyticsSDK.Setup.Settings::OrganizationIdentifier
+	String_t* ___OrganizationIdentifier_35;
+	// System.String GameAnalyticsSDK.Setup.Settings::EmailGA
+	String_t* ___EmailGA_36;
+	// System.String GameAnalyticsSDK.Setup.Settings::PasswordGA
+	String_t* ___PasswordGA_37;
+	// System.String GameAnalyticsSDK.Setup.Settings::TokenGA
+	String_t* ___TokenGA_38;
+	// System.String GameAnalyticsSDK.Setup.Settings::ExpireTime
+	String_t* ___ExpireTime_39;
+	// System.String GameAnalyticsSDK.Setup.Settings::LoginStatus
+	String_t* ___LoginStatus_40;
+	// System.Boolean GameAnalyticsSDK.Setup.Settings::JustSignedUp
+	bool ___JustSignedUp_41;
+	// System.Boolean GameAnalyticsSDK.Setup.Settings::HideSignupWarning
+	bool ___HideSignupWarning_42;
+	// System.Boolean GameAnalyticsSDK.Setup.Settings::IntroScreen
+	bool ___IntroScreen_43;
+	// System.Collections.Generic.List`1<GameAnalyticsSDK.Setup.Organization> GameAnalyticsSDK.Setup.Settings::Organizations
+	List_1_tF5045C1C195225F5E884CC23437237F226791A82* ___Organizations_44;
+	// System.Boolean GameAnalyticsSDK.Setup.Settings::InfoLogEditor
+	bool ___InfoLogEditor_45;
+	// System.Boolean GameAnalyticsSDK.Setup.Settings::InfoLogBuild
+	bool ___InfoLogBuild_46;
+	// System.Boolean GameAnalyticsSDK.Setup.Settings::VerboseLogBuild
+	bool ___VerboseLogBuild_47;
+	// System.Boolean GameAnalyticsSDK.Setup.Settings::UseManualSessionHandling
+	bool ___UseManualSessionHandling_48;
+	// System.Boolean GameAnalyticsSDK.Setup.Settings::SendExampleGameDataToMyGame
+	bool ___SendExampleGameDataToMyGame_49;
+	// System.Boolean GameAnalyticsSDK.Setup.Settings::EnableSDKInitEvent
+	bool ___EnableSDKInitEvent_50;
+	// System.Boolean GameAnalyticsSDK.Setup.Settings::EnableHealthEvent
+	bool ___EnableHealthEvent_51;
+	// System.Boolean GameAnalyticsSDK.Setup.Settings::EnableHardwareTracking
+	bool ___EnableHardwareTracking_52;
+	// System.Boolean GameAnalyticsSDK.Setup.Settings::EnableMemoryTracking
+	bool ___EnableMemoryTracking_53;
+	// System.Boolean GameAnalyticsSDK.Setup.Settings::EnableFPSHistogram
+	bool ___EnableFPSHistogram_54;
+	// System.Boolean GameAnalyticsSDK.Setup.Settings::EnableMemoryHistogram
+	bool ___EnableMemoryHistogram_55;
+	// System.Boolean GameAnalyticsSDK.Setup.Settings::EnableAppBootTimeTracking
+	bool ___EnableAppBootTimeTracking_56;
+	// System.Boolean GameAnalyticsSDK.Setup.Settings::InternetConnectivity
+	bool ___InternetConnectivity_57;
+	// System.Collections.Generic.List`1<System.String> GameAnalyticsSDK.Setup.Settings::CustomDimensions01
+	List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* ___CustomDimensions01_58;
+	// System.Collections.Generic.List`1<System.String> GameAnalyticsSDK.Setup.Settings::CustomDimensions02
+	List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* ___CustomDimensions02_59;
+	// System.Collections.Generic.List`1<System.String> GameAnalyticsSDK.Setup.Settings::CustomDimensions03
+	List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* ___CustomDimensions03_60;
+	// System.Collections.Generic.List`1<System.String> GameAnalyticsSDK.Setup.Settings::ResourceItemTypes
+	List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* ___ResourceItemTypes_61;
+	// System.Collections.Generic.List`1<System.String> GameAnalyticsSDK.Setup.Settings::ResourceCurrencies
+	List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* ___ResourceCurrencies_62;
+	// UnityEngine.RuntimePlatform GameAnalyticsSDK.Setup.Settings::LastCreatedGamePlatform
+	int32_t ___LastCreatedGamePlatform_63;
+	// System.Collections.Generic.List`1<UnityEngine.RuntimePlatform> GameAnalyticsSDK.Setup.Settings::Platforms
+	List_1_tD25B27535A2152F2A5071985C3699F183881E0EA* ___Platforms_64;
+	// GameAnalyticsSDK.Setup.Settings/InspectorStates GameAnalyticsSDK.Setup.Settings::CurrentInspectorState
+	int32_t ___CurrentInspectorState_65;
+	// System.Collections.Generic.List`1<GameAnalyticsSDK.Setup.Settings/HelpTypes> GameAnalyticsSDK.Setup.Settings::ClosedHints
+	List_1_tDC389D125411552AD2123B0E5B47D1FD5360FF30* ___ClosedHints_66;
+	// System.Boolean GameAnalyticsSDK.Setup.Settings::DisplayHints
+	bool ___DisplayHints_67;
+	// UnityEngine.Vector2 GameAnalyticsSDK.Setup.Settings::DisplayHintsScrollState
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___DisplayHintsScrollState_68;
+	// UnityEngine.Texture2D GameAnalyticsSDK.Setup.Settings::Logo
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___Logo_69;
+	// UnityEngine.Texture2D GameAnalyticsSDK.Setup.Settings::UpdateIcon
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___UpdateIcon_70;
+	// UnityEngine.Texture2D GameAnalyticsSDK.Setup.Settings::InfoIcon
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___InfoIcon_71;
+	// UnityEngine.Texture2D GameAnalyticsSDK.Setup.Settings::DeleteIcon
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___DeleteIcon_72;
+	// UnityEngine.Texture2D GameAnalyticsSDK.Setup.Settings::GameIcon
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___GameIcon_73;
+	// UnityEngine.Texture2D GameAnalyticsSDK.Setup.Settings::HomeIcon
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___HomeIcon_74;
+	// UnityEngine.Texture2D GameAnalyticsSDK.Setup.Settings::InstrumentIcon
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___InstrumentIcon_75;
+	// UnityEngine.Texture2D GameAnalyticsSDK.Setup.Settings::QuestionIcon
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___QuestionIcon_76;
+	// UnityEngine.Texture2D GameAnalyticsSDK.Setup.Settings::UserIcon
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___UserIcon_77;
+	// UnityEngine.Texture2D GameAnalyticsSDK.Setup.Settings::AmazonIcon
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___AmazonIcon_78;
+	// UnityEngine.Texture2D GameAnalyticsSDK.Setup.Settings::GooglePlayIcon
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___GooglePlayIcon_79;
+	// UnityEngine.Texture2D GameAnalyticsSDK.Setup.Settings::iosIcon
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___iosIcon_80;
+	// UnityEngine.Texture2D GameAnalyticsSDK.Setup.Settings::macIcon
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___macIcon_81;
+	// UnityEngine.Texture2D GameAnalyticsSDK.Setup.Settings::windowsPhoneIcon
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___windowsPhoneIcon_82;
+	// UnityEngine.GUIStyle GameAnalyticsSDK.Setup.Settings::SignupButton
+	GUIStyle_t20BA2F9F3FE9D13AAA607EEEBE5547835A6F6580* ___SignupButton_83;
+	// System.Boolean GameAnalyticsSDK.Setup.Settings::UsePlayerSettingsBuildNumber
+	bool ___UsePlayerSettingsBuildNumber_84;
+	// System.Boolean GameAnalyticsSDK.Setup.Settings::SubmitErrors
+	bool ___SubmitErrors_85;
+	// System.Boolean GameAnalyticsSDK.Setup.Settings::NativeErrorReporting
+	bool ___NativeErrorReporting_86;
+	// System.Int32 GameAnalyticsSDK.Setup.Settings::MaxErrorCount
+	int32_t ___MaxErrorCount_87;
+	// System.Boolean GameAnalyticsSDK.Setup.Settings::SubmitFpsAverage
+	bool ___SubmitFpsAverage_88;
+	// System.Boolean GameAnalyticsSDK.Setup.Settings::SubmitFpsCritical
+	bool ___SubmitFpsCritical_89;
+	// System.Boolean GameAnalyticsSDK.Setup.Settings::IncludeGooglePlay
+	bool ___IncludeGooglePlay_90;
+	// System.Int32 GameAnalyticsSDK.Setup.Settings::FpsCriticalThreshold
+	int32_t ___FpsCriticalThreshold_91;
+	// System.Int32 GameAnalyticsSDK.Setup.Settings::FpsCirticalSubmitInterval
+	int32_t ___FpsCirticalSubmitInterval_92;
+	// System.Collections.Generic.List`1<System.Boolean> GameAnalyticsSDK.Setup.Settings::PlatformFoldOut
+	List_1_t01207CE5982A7640E56B1F9F672A06F96B09367A* ___PlatformFoldOut_93;
+	// System.Boolean GameAnalyticsSDK.Setup.Settings::CustomDimensions01FoldOut
+	bool ___CustomDimensions01FoldOut_94;
+	// System.Boolean GameAnalyticsSDK.Setup.Settings::CustomDimensions02FoldOut
+	bool ___CustomDimensions02FoldOut_95;
+	// System.Boolean GameAnalyticsSDK.Setup.Settings::CustomDimensions03FoldOut
+	bool ___CustomDimensions03FoldOut_96;
+	// System.Boolean GameAnalyticsSDK.Setup.Settings::ResourceItemTypesFoldOut
+	bool ___ResourceItemTypesFoldOut_97;
+	// System.Boolean GameAnalyticsSDK.Setup.Settings::ResourceCurrenciesFoldOut
+	bool ___ResourceCurrenciesFoldOut_98;
+};
+
+struct Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865_StaticFields
+{
+	// System.String GameAnalyticsSDK.Setup.Settings::VERSION
+	String_t* ___VERSION_4;
+	// System.Boolean GameAnalyticsSDK.Setup.Settings::CheckingForUpdates
+	bool ___CheckingForUpdates_5;
+	// UnityEngine.RuntimePlatform[] GameAnalyticsSDK.Setup.Settings::AvailablePlatforms
+	RuntimePlatformU5BU5D_t10C1DFF9151DB36AFB3F413BB55D41FC65355ADA* ___AvailablePlatforms_99;
+};
+
+// UnityEngine.Application/LogCallback
+struct LogCallback_tCFFF3C009186124A6A83A1E6BB7E360C5674C413  : public MulticastDelegate_t
+{
+};
+
+// UnityEngine.MonoBehaviour
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+};
+
+// GameAnalyticsSDK.Events.GA_SpecialEvents
+struct GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	// System.Int32 GameAnalyticsSDK.Events.GA_SpecialEvents::_frameCountCrit
+	int32_t ____frameCountCrit_6;
+	// System.Single GameAnalyticsSDK.Events.GA_SpecialEvents::_lastUpdateCrit
+	float ____lastUpdateCrit_7;
+};
+
+struct GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_StaticFields
+{
+	// System.Int32 GameAnalyticsSDK.Events.GA_SpecialEvents::_frameCountAvg
+	int32_t ____frameCountAvg_4;
+	// System.Single GameAnalyticsSDK.Events.GA_SpecialEvents::_lastUpdateAvg
+	float ____lastUpdateAvg_5;
+	// System.Int32 GameAnalyticsSDK.Events.GA_SpecialEvents::_criticalFpsCount
+	int32_t ____criticalFpsCount_8;
+	// System.Int32 GameAnalyticsSDK.Events.GA_SpecialEvents::_fpsWaitTimeMultiplier
+	int32_t ____fpsWaitTimeMultiplier_9;
+	// System.Single GameAnalyticsSDK.Events.GA_SpecialEvents::_lastPauseStartTime
+	float ____lastPauseStartTime_10;
+	// System.Single GameAnalyticsSDK.Events.GA_SpecialEvents::_pauseDurationAvg
+	float ____pauseDurationAvg_11;
+	// System.Single GameAnalyticsSDK.Events.GA_SpecialEvents::_pauseDurationCrit
+	float ____pauseDurationCrit_12;
+};
+
+// GameAnalyticsSDK.GameAnalytics
+struct GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+};
+
+struct GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields
+{
+	// GameAnalyticsSDK.Setup.Settings GameAnalyticsSDK.GameAnalytics::_settings
+	Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* ____settings_4;
+	// GameAnalyticsSDK.GameAnalytics GameAnalyticsSDK.GameAnalytics::_instance
+	GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1* ____instance_5;
+	// System.Boolean GameAnalyticsSDK.GameAnalytics::_hasInitializeBeenCalled
+	bool ____hasInitializeBeenCalled_6;
+	// System.EventHandler`1<System.Boolean> GameAnalyticsSDK.GameAnalytics::onInitialize
+	EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* ___onInitialize_7;
+	// System.Action GameAnalyticsSDK.GameAnalytics::OnRemoteConfigsUpdatedEvent
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___OnRemoteConfigsUpdatedEvent_8;
+};
+
+// Es.InkPainter.Sample.TextureRecovery
+struct TextureRecovery_tE1CBE81B86F304906DE911259C8283C25EC80A66  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	// System.Single Es.InkPainter.Sample.TextureRecovery::lerpCoefficient
+	float ___lerpCoefficient_4;
+	// System.Single Es.InkPainter.Sample.TextureRecovery::callTimer
+	float ___callTimer_5;
+	// System.Boolean Es.InkPainter.Sample.TextureRecovery::fixed
+	bool ___fixed_6;
+	// UnityEngine.Material Es.InkPainter.Sample.TextureRecovery::material
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___material_7;
+	// Es.InkPainter.InkCanvas Es.InkPainter.Sample.TextureRecovery::canvas
+	InkCanvas_t4FD69ABA9D864703D8B7258E4FD1BC689712A88C* ___canvas_8;
+	// UnityEngine.Texture Es.InkPainter.Sample.TextureRecovery::defaultMainTexture
+	Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* ___defaultMainTexture_9;
+	// UnityEngine.RenderTexture Es.InkPainter.Sample.TextureRecovery::paintMainTexture
+	RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* ___paintMainTexture_10;
+	// UnityEngine.Texture Es.InkPainter.Sample.TextureRecovery::defaultNormalMap
+	Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* ___defaultNormalMap_11;
+	// UnityEngine.RenderTexture Es.InkPainter.Sample.TextureRecovery::paintNormalMap
+	RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* ___paintNormalMap_12;
+	// UnityEngine.Texture Es.InkPainter.Sample.TextureRecovery::defaultHeightMap
+	Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* ___defaultHeightMap_13;
+	// UnityEngine.RenderTexture Es.InkPainter.Sample.TextureRecovery::paintHeightMap
+	RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* ___paintHeightMap_14;
+};
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+// System.String[]
+struct StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248  : public RuntimeArray
+{
+	ALIGN_FIELD (8) String_t* m_Items[1];
+
+	inline String_t* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline String_t** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, String_t* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline String_t* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline String_t** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, String_t* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+// System.Object[]
+struct ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918  : public RuntimeArray
+{
+	ALIGN_FIELD (8) RuntimeObject* m_Items[1];
+
+	inline RuntimeObject* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline RuntimeObject** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, RuntimeObject* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline RuntimeObject* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline RuntimeObject** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, RuntimeObject* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+// System.Char[]
+struct CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB  : public RuntimeArray
+{
+	ALIGN_FIELD (8) Il2CppChar m_Items[1];
+
+	inline Il2CppChar GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline Il2CppChar* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, Il2CppChar value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline Il2CppChar GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline Il2CppChar* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, Il2CppChar value)
+	{
+		m_Items[index] = value;
+	}
+};
+// UnityEngine.RuntimePlatform[]
+struct RuntimePlatformU5BU5D_t10C1DFF9151DB36AFB3F413BB55D41FC65355ADA  : public RuntimeArray
+{
+	ALIGN_FIELD (8) int32_t m_Items[1];
+
+	inline int32_t GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline int32_t* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, int32_t value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline int32_t GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline int32_t* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, int32_t value)
+	{
+		m_Items[index] = value;
+	}
+};
+// System.Int32[]
+struct Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C  : public RuntimeArray
+{
+	ALIGN_FIELD (8) int32_t m_Items[1];
+
+	inline int32_t GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline int32_t* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, int32_t value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline int32_t GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline int32_t* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, int32_t value)
+	{
+		m_Items[index] = value;
+	}
+};
+// System.Boolean[]
+struct BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4  : public RuntimeArray
+{
+	ALIGN_FIELD (8) bool m_Items[1];
+
+	inline bool GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline bool* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, bool value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline bool GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline bool* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, bool value)
+	{
+		m_Items[index] = value;
+	}
+};
+// System.Int32Enum[]
+struct Int32EnumU5BU5D_t87B7DB802810C38016332669039EF42C487A081F  : public RuntimeArray
+{
+	ALIGN_FIELD (8) int32_t m_Items[1];
+
+	inline int32_t GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline int32_t* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, int32_t value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline int32_t GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline int32_t* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, int32_t value)
+	{
+		m_Items[index] = value;
+	}
+};
+
+
+// T System.Collections.Generic.List`1<System.Int32Enum>::get_Item(System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Item_mDE2F02C693FD9EAA8F93873E407BC46C47ACFC7A_gshared (List_1_tDA4D291C60B1EFA9EA50BBA3367C657CC9410576* __this, int32_t ___index0, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.List`1<System.Object>::set_Item(System.Int32,T)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_set_Item_m3C58DBC69A321AF2826595584FF3E9F43C07EA56_gshared (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, int32_t ___index0, RuntimeObject* ___value1, const RuntimeMethod* method) ;
+// System.Int32 System.Collections.Generic.List`1<System.Int32Enum>::get_Count()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m9080410FAF175EB3313FCE9515BA3A9D8E11718F_gshared_inline (List_1_tDA4D291C60B1EFA9EA50BBA3367C657CC9410576* __this, const RuntimeMethod* method) ;
+// T System.Collections.Generic.List`1<System.Object>::get_Item(System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_get_Item_m33561245D64798C2AB07584C0EC4F240E4839A38_gshared (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, int32_t ___index0, const RuntimeMethod* method) ;
+// System.Int32 System.Collections.Generic.List`1<System.Object>::get_Count()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) ;
+// System.Void System.EventHandler`1<System.Boolean>::Invoke(System.Object,TEventArgs)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EventHandler_1_Invoke_m680AF98DA8F16DD6E710334925D78952FEF469BA_gshared_inline (EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* __this, RuntimeObject* ___sender0, bool ___e1, const RuntimeMethod* method) ;
+// System.Boolean System.Collections.Generic.List`1<System.Int32Enum>::Contains(T)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Contains_mF78C4E1EE072C25D5CDEB5057184058E94DF8634_gshared (List_1_tDA4D291C60B1EFA9EA50BBA3367C657CC9410576* __this, int32_t ___item0, const RuntimeMethod* method) ;
+// System.Int32 System.Collections.Generic.List`1<System.Int32Enum>::IndexOf(T)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_IndexOf_m4803410520A110B163A6B92857AEFA8FEE015752_gshared (List_1_tDA4D291C60B1EFA9EA50BBA3367C657CC9410576* __this, int32_t ___item0, const RuntimeMethod* method) ;
+// T[] System.Array::Empty<System.Object>()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* Array_Empty_TisRuntimeObject_m55011E8360A8199FB239A5787BA8631CDD6116FC_gshared_inline (const RuntimeMethod* method) ;
+// FieldType UnityEngine.AndroidJavaObject::GetStatic<System.Object>(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* AndroidJavaObject_GetStatic_TisRuntimeObject_m4EF4E4761A0A6E99E0A298F653E8129B1494E4C9_gshared (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, String_t* ___fieldName0, const RuntimeMethod* method) ;
+// ReturnType UnityEngine.AndroidJavaObject::CallStatic<System.Object>(System.String,System.Object[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* AndroidJavaObject_CallStatic_TisRuntimeObject_mCAFE27630F6092C4910E14592B050DACFCBE146F_gshared (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, String_t* ___methodName0, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___args1, const RuntimeMethod* method) ;
+// ReturnType UnityEngine.AndroidJavaObject::CallStatic<System.Boolean>(System.String,System.Object[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJavaObject_CallStatic_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mE956BC9A30BEC746DE593C53C1B8DB6A685185A6_gshared (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, String_t* ___methodName0, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___args1, const RuntimeMethod* method) ;
+// ReturnType UnityEngine.AndroidJavaObject::CallStatic<System.Int64>(System.String,System.Object[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t AndroidJavaObject_CallStatic_TisInt64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_m2FC8ACAFE956D789EAA03558DC9E281FA48D6243_gshared (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, String_t* ___methodName0, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___args1, const RuntimeMethod* method) ;
+// TKey System.Collections.Generic.KeyValuePair`2<System.Object,System.Object>::get_Key()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* KeyValuePair_2_get_Key_mBD8EA7557C27E6956F2AF29DA3F7499B2F51A282_gshared_inline (KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230* __this, const RuntimeMethod* method) ;
+// TValue System.Collections.Generic.KeyValuePair`2<System.Object,System.Object>::get_Value()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* KeyValuePair_2_get_Value_mC6BD8075F9C9DDEF7B4D731E5C38EC19103988E7_gshared_inline (KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230* __this, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.Dictionary`2<System.Object,System.Object>::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2__ctor_m5B32FBC624618211EB461D59CFBB10E987FD1329_gshared (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* __this, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.Dictionary`2<System.Object,System.Object>::set_Item(TKey,TValue)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2_set_Item_m1A840355E8EDAECEA9D0C6F5E51B248FAA449CBD_gshared (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* __this, RuntimeObject* ___key0, RuntimeObject* ___value1, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.List`1<System.Object>::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690_gshared (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.List`1<System.Object>::Add(T)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___item0, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.List`1<System.Object>::RemoveAt(System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_RemoveAt_m54F62297ADEE4D4FDA697F49ED807BF901201B54_gshared (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, int32_t ___index0, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.List`1<System.Int32>::RemoveAt(System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_RemoveAt_m76C4CDACF47BA529BAFADFC8D5E13DB9587F4004_gshared (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* __this, int32_t ___index0, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.List`1<System.Boolean>::RemoveAt(System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_RemoveAt_mC0AFA3933492105E22A6F0D4A781BC4BD6C5A9F8_gshared (List_1_t01207CE5982A7640E56B1F9F672A06F96B09367A* __this, int32_t ___index0, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.List`1<System.Int32Enum>::RemoveAt(System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_RemoveAt_mA0D34DB4A9D4C8FECCD3278530CEEB3147A19D54_gshared (List_1_tDA4D291C60B1EFA9EA50BBA3367C657CC9410576* __this, int32_t ___index0, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.List`1<System.Int32>::Add(T)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_gshared_inline (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* __this, int32_t ___item0, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.List`1<System.Boolean>::Add(T)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m5AAB6DCB6C30EB5769B4E8DB8170E50319F0A9ED_gshared_inline (List_1_t01207CE5982A7640E56B1F9F672A06F96B09367A* __this, bool ___item0, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.List`1<System.Int32Enum>::Add(T)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m809450298141D527D3A4FFAF77AE69D9B08CC17F_gshared_inline (List_1_tDA4D291C60B1EFA9EA50BBA3367C657CC9410576* __this, int32_t ___item0, const RuntimeMethod* method) ;
+// T[] System.Collections.Generic.List`1<System.Object>::ToArray()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* List_1_ToArray_mD7E4F8E7C11C3C67CB5739FCC0A6E86106A6291F_gshared (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.List`1<System.Int32>::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8_gshared (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* __this, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.List`1<System.Int32Enum>::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m7C3D0A1FD36704AFBBE4FD4E69204B809D3FC90E_gshared (List_1_tDA4D291C60B1EFA9EA50BBA3367C657CC9410576* __this, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.List`1<System.Boolean>::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m87539832B82A3453971F3BCC702C7346E8D3F953_gshared (List_1_t01207CE5982A7640E56B1F9F672A06F96B09367A* __this, const RuntimeMethod* method) ;
+// System.Void System.Nullable`1<System.Single>::.ctor(T)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Nullable_1__ctor_mF3D65C30ACED71826A2F8078A5D10F3CC827E420_gshared (Nullable_1_t3D746CBB6123D4569FF4DEA60BC4240F32C6FE75* __this, float ___value0, const RuntimeMethod* method) ;
+// System.Boolean System.Nullable`1<System.Single>::get_HasValue()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_mC149B1C717AF506BBE8932F2C1DC86C378D17EA8_gshared_inline (Nullable_1_t3D746CBB6123D4569FF4DEA60BC4240F32C6FE75* __this, const RuntimeMethod* method) ;
+// T System.Nullable`1<System.Single>::get_Value()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Nullable_1_get_Value_mE3B978271FFA8D9DEE17BFB34320A3C67BE148EA_gshared (Nullable_1_t3D746CBB6123D4569FF4DEA60BC4240F32C6FE75* __this, const RuntimeMethod* method) ;
+// System.Void System.Nullable`1<System.Int32>::.ctor(T)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Nullable_1__ctor_m141FA88563AC0B5179132FB929EABD02C47FF703_gshared (Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28* __this, int32_t ___value0, const RuntimeMethod* method) ;
+// System.Boolean System.Nullable`1<System.Int32>::get_HasValue()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_mCF2FD8B3055FA87FC9C504F2122B3B0FAEDE3EC9_gshared_inline (Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28* __this, const RuntimeMethod* method) ;
+// T System.Nullable`1<System.Int32>::get_Value()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Nullable_1_get_Value_m0DF3B826A745419D26A168689AEB4BE6F8698ECA_gshared (Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28* __this, const RuntimeMethod* method) ;
+
+// System.Void System.Object::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2 (RuntimeObject* __this, const RuntimeMethod* method) ;
+// System.Void UnityEngine.WaitForSeconds::.ctor(System.Single)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* __this, float ___seconds0, const RuntimeMethod* method) ;
+// System.Boolean UnityEngine.Object::op_Inequality(UnityEngine.Object,UnityEngine.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Inequality_m4D656395C27694A7F33F5AA8DE80A7AAF9E20BA7 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___x0, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___y1, const RuntimeMethod* method) ;
+// System.Void Es.InkPainter.Effective.TextureMorphing::Lerp(UnityEngine.Texture,UnityEngine.RenderTexture,System.Single)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextureMorphing_Lerp_m6FD3BC891A675D4E70FD0CBF45CD86BDC4D2461B (Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* ___src0, RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* ___dst1, float ___lerpCoef2, const RuntimeMethod* method) ;
+// System.Void System.NotSupportedException::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotSupportedException__ctor_m1398D0CDE19B36AA3DE9392879738C1EA2439CDF (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* __this, const RuntimeMethod* method) ;
+// System.Boolean UnityEngine.Object::op_Equality(UnityEngine.Object,UnityEngine.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Equality_mD3DB0D72CE0250C84033DC2A90AEF9D59896E536 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___x0, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___y1, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.GameAnalytics::InitAPI()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_InitAPI_m740BF9F81EBFA741A4D44DD9AE5D80E0D17DD228 (const RuntimeMethod* method) ;
+// System.Delegate System.Delegate::Combine(System.Delegate,System.Delegate)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Delegate_t* Delegate_Combine_m8B9D24CED35033C7FC56501DFE650F5CB7FF012C (Delegate_t* ___a0, Delegate_t* ___b1, const RuntimeMethod* method) ;
+// System.Delegate System.Delegate::Remove(System.Delegate,System.Delegate)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Delegate_t* Delegate_Remove_m40506877934EC1AD4ADAE57F5E97AF0BC0F96116 (Delegate_t* ___source0, Delegate_t* ___value1, const RuntimeMethod* method) ;
+// System.Void UnityEngine.Application/LogCallback::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LogCallback__ctor_m327A4C69691F8A4B01D405858E48B8A7D9D2A79D (LogCallback_tCFFF3C009186124A6A83A1E6BB7E360C5674C413* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) ;
+// System.Void UnityEngine.Application::add_logMessageReceived(UnityEngine.Application/LogCallback)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Application_add_logMessageReceived_m9185431F0B315A8CE2AA6D7B8DA764BDA350918B (LogCallback_tCFFF3C009186124A6A83A1E6BB7E360C5674C413* ___value0, const RuntimeMethod* method) ;
+// System.Void UnityEngine.Application::remove_logMessageReceived(UnityEngine.Application/LogCallback)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Application_remove_logMessageReceived_m44CDFD932D3A105FD92D6DEC0592F1E5285631C6 (LogCallback_tCFFF3C009186124A6A83A1E6BB7E360C5674C413* ___value0, const RuntimeMethod* method) ;
+// System.Boolean UnityEngine.Application::get_isPlaying()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Application_get_isPlaying_m0B3B501E1093739F8887A0DAC5F61D9CB49CC337 (const RuntimeMethod* method) ;
+// System.Void UnityEngine.Debug::LogWarning(System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_LogWarning_mEF15C6B17CE4E1FA7E379CDB82CE40FCD89A3F28 (RuntimeObject* ___message0, const RuntimeMethod* method) ;
+// UnityEngine.GameObject UnityEngine.Component::get_gameObject()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+// System.Void UnityEngine.Object::Destroy(UnityEngine.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object_Destroy_mFCDAE6333522488F60597AF019EA90BB1207A5AA (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___obj0, const RuntimeMethod* method) ;
+// System.Void UnityEngine.Object::DontDestroyOnLoad(UnityEngine.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object_DontDestroyOnLoad_m303AA1C4DC810349F285B4809E426CBBA8F834F9 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___target0, const RuntimeMethod* method) ;
+// System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Type_GetTypeFromHandle_m2570A2A5B32A5E9D9F0F38B37459DA18736C823E (RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B ___handle0, const RuntimeMethod* method) ;
+// UnityEngine.Object UnityEngine.Resources::Load(System.String,System.Type)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* Resources_Load_mDCC8EBD3196F1CE1B86E74416AD90CF86320C401 (String_t* ___path0, Type_t* ___systemTypeInstance1, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.State.GAState::Init()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GAState_Init_mC1FFC24825C3A32C49D77EAD58FF30BB240CCA93 (const RuntimeMethod* method) ;
+// System.String System.String::Concat(System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_mAF2CE02CC0CB7460753D0A1A91CCF2B1E9804C5D (String_t* ___str00, String_t* ___str11, const RuntimeMethod* method) ;
+// System.Void UnityEngine.Debug::Log(System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_Log_m86567BCF22BBE7809747817453CACA0E41E68219 (RuntimeObject* ___message0, const RuntimeMethod* method) ;
+// GameAnalyticsSDK.Setup.Settings GameAnalyticsSDK.GameAnalytics::get_SettingsGA()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA (const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Events.GA_Setup::SetInfoLog(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Setup_SetInfoLog_mF24CDC3F39C5D0256278FF9E9C4DE9E4F9527497 (bool ___enabled0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Events.GA_Setup::SetVerboseLog(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Setup_SetVerboseLog_m4BB646AAEEFAEB33A521EAD42638D3623EA232A2 (bool ___enabled0, const RuntimeMethod* method) ;
+// System.Int32 GameAnalyticsSDK.GameAnalytics::GetPlatformIndex()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GameAnalytics_GetPlatformIndex_m70BF020DFA32B16EC570D94A1C4B4CA329126112 (const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetUnitySdkVersion(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetUnitySdkVersion_m7DAE400363175129CAF706E57BDE992A4928E568 (String_t* ___unitySdkVersion0, const RuntimeMethod* method) ;
+// System.String GameAnalyticsSDK.GameAnalytics::GetUnityVersion()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GameAnalytics_GetUnityVersion_m5A5F559C5F8E46C795824D6EA38BCECD48F58004 (const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetUnityEngineVersion(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetUnityEngineVersion_m06EEA206DEB727F9088ABF7896D1D79DC30C42E7 (String_t* ___unityEngineVersion0, const RuntimeMethod* method) ;
+// T System.Collections.Generic.List`1<UnityEngine.RuntimePlatform>::get_Item(System.Int32)
+inline int32_t List_1_get_Item_m3C7D8CF2CA8023512F7E90C34D8F03DAD9131967 (List_1_tD25B27535A2152F2A5071985C3699F183881E0EA* __this, int32_t ___index0, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (List_1_tD25B27535A2152F2A5071985C3699F183881E0EA*, int32_t, const RuntimeMethod*))List_1_get_Item_mDE2F02C693FD9EAA8F93873E407BC46C47ACFC7A_gshared)(__this, ___index0, method);
+}
+// System.String UnityEngine.Application::get_version()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Application_get_version_mD6AC9813ABCAD4D2A1F764F99E26068CA5B830F2 (const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.List`1<System.String>::set_Item(System.Int32,T)
+inline void List_1_set_Item_m6A72B7648178616800F05C13DB492E4EDB866B7C (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* __this, int32_t ___index0, String_t* ___value1, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*, int32_t, String_t*, const RuntimeMethod*))List_1_set_Item_m3C58DBC69A321AF2826595584FF3E9F43C07EA56_gshared)(__this, ___index0, ___value1, method);
+}
+// System.Int32 System.Collections.Generic.List`1<UnityEngine.RuntimePlatform>::get_Count()
+inline int32_t List_1_get_Count_m7EBA68835A29E1BD52A0CD20FD87A06DB0904AE5_inline (List_1_tD25B27535A2152F2A5071985C3699F183881E0EA* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (List_1_tD25B27535A2152F2A5071985C3699F183881E0EA*, const RuntimeMethod*))List_1_get_Count_m9080410FAF175EB3313FCE9515BA3A9D8E11718F_gshared_inline)(__this, method);
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetAutoDetectAppVersion(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetAutoDetectAppVersion_mCB44FF2BD8F9F0A43DF7F1C844ABCEE83FAA7B06 (bool ___flag0, const RuntimeMethod* method) ;
+// T System.Collections.Generic.List`1<System.String>::get_Item(System.Int32)
+inline String_t* List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8 (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* __this, int32_t ___index0, const RuntimeMethod* method)
+{
+	return ((  String_t* (*) (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*, int32_t, const RuntimeMethod*))List_1_get_Item_m33561245D64798C2AB07584C0EC4F240E4839A38_gshared)(__this, ___index0, method);
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetBuild(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetBuild_mB3C649A6F93C39A8205CBFECF78706167F1A429B (String_t* ___build0, const RuntimeMethod* method) ;
+// System.Int32 System.Collections.Generic.List`1<System.String>::get_Count()
+inline int32_t List_1_get_Count_mB63183A9151F4345A9DD444A7CBE0D6E03F77C7C_inline (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*, const RuntimeMethod*))List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline)(__this, method);
+}
+// System.Void GameAnalyticsSDK.Events.GA_Setup::SetAvailableCustomDimensions01(System.Collections.Generic.List`1<System.String>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Setup_SetAvailableCustomDimensions01_m8D79A52D6BD37D804C7D40184E662DCD106C9EDD (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* ___customDimensions0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Events.GA_Setup::SetAvailableCustomDimensions02(System.Collections.Generic.List`1<System.String>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Setup_SetAvailableCustomDimensions02_mCBEE994E4321273EB2689027F2C0025C811DD181 (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* ___customDimensions0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Events.GA_Setup::SetAvailableCustomDimensions03(System.Collections.Generic.List`1<System.String>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Setup_SetAvailableCustomDimensions03_mF8A3983345E1B69D0302BBBBB3CAEB3B69E5CB7F (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* ___customDimensions0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Events.GA_Setup::SetAvailableResourceItemTypes(System.Collections.Generic.List`1<System.String>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Setup_SetAvailableResourceItemTypes_mD322B78F31694A6FDDD7A3D4DD275C3D36327C05 (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* ___resourceItemTypes0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Events.GA_Setup::SetAvailableResourceCurrencies(System.Collections.Generic.List`1<System.String>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Setup_SetAvailableResourceCurrencies_m2C6C9CF7AF4A6CF6029787A0BB849CC575AC9418 (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* ___resourceCurrencies0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.GameAnalytics::SetEnabledManualSessionHandling(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_SetEnabledManualSessionHandling_mFEC606F51130A9FF475AAF9744CB0DC932BFECAA (bool ___enabled0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.GameAnalytics::InternalInitialize()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_InternalInitialize_m64553926683017D4131B77A3548C6DE7D3DB367E (const RuntimeMethod* method) ;
+// System.String GameAnalyticsSDK.Setup.Settings::GetGameKey(System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Settings_GetGameKey_m44F8716E038EC882CC7B2CF44121071A3E61D6B2 (Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* __this, int32_t ___index0, const RuntimeMethod* method) ;
+// System.String GameAnalyticsSDK.Setup.Settings::GetSecretKey(System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Settings_GetSecretKey_m166001BA509BE52B2B7C48B6CA3CC8C3F63F7B94 (Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* __this, int32_t ___index0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::Initialize(System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_Initialize_mB24C51151B599B8290D6BB7363A7CEB40D391CF4 (String_t* ___gamekey0, String_t* ___gamesecret1, const RuntimeMethod* method) ;
+// System.Void System.EventHandler`1<System.Boolean>::Invoke(System.Object,TEventArgs)
+inline void EventHandler_1_Invoke_m680AF98DA8F16DD6E710334925D78952FEF469BA_inline (EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* __this, RuntimeObject* ___sender0, bool ___e1, const RuntimeMethod* method)
+{
+	((  void (*) (EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E*, RuntimeObject*, bool, const RuntimeMethod*))EventHandler_1_Invoke_m680AF98DA8F16DD6E710334925D78952FEF469BA_gshared_inline)(__this, ___sender0, ___e1, method);
+}
+// UnityEngine.RuntimePlatform UnityEngine.Application::get_platform()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Application_get_platform_m1AB34E71D9885B120F6021EB2B11DCB28CD6008D (const RuntimeMethod* method) ;
+// System.String System.Enum::ToString()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Enum_ToString_m946B0B83C4470457D0FF555D862022C72BB55741 (RuntimeObject* __this, const RuntimeMethod* method) ;
+// System.Void UnityEngine.Debug::LogError(System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_LogError_m059825802BB6AF7EA9693FEBEEB0D85F59A3E38E (RuntimeObject* ___message0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Events.GA_Business::NewEvent(System.String,System.Int32,System.String,System.String,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Business_NewEvent_m17EBA335543795E528B0E370C5F973DF8769FBC3 (String_t* ___currency0, int32_t ___amount1, String_t* ___itemType2, String_t* ___itemId3, String_t* ___cartType4, RuntimeObject* ___fields5, bool ___mergeFields6, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Events.GA_Business::NewEventGooglePlay(System.String,System.Int32,System.String,System.String,System.String,System.String,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Business_NewEventGooglePlay_m7380EC72317BE8961A577321AD4641A20A3A023C (String_t* ___currency0, int32_t ___amount1, String_t* ___itemType2, String_t* ___itemId3, String_t* ___cartType4, String_t* ___receipt5, String_t* ___signature6, RuntimeObject* ___fields7, bool ___mergeFields8, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Events.GA_Design::NewEvent(System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Design_NewEvent_m68CF4001CCBFB75E66A72002F037309EE1B54353 (String_t* ___eventName0, RuntimeObject* ___fields1, bool ___mergeFields2, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Events.GA_Design::NewEvent(System.String,System.Single,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Design_NewEvent_mB8BC77008BA62892ACBDDD1586D7611366BCDC95 (String_t* ___eventName0, float ___eventValue1, RuntimeObject* ___fields2, bool ___mergeFields3, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Events.GA_Progression::NewEvent(GameAnalyticsSDK.GAProgressionStatus,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Progression_NewEvent_m05222480830500E489615CC8805A86E39CB9A16A (int32_t ___progressionStatus0, String_t* ___progression011, RuntimeObject* ___fields2, bool ___mergeFields3, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Events.GA_Progression::NewEvent(GameAnalyticsSDK.GAProgressionStatus,System.String,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Progression_NewEvent_m677BDA66DA0A2F552A445AB1B7175348508C11DF (int32_t ___progressionStatus0, String_t* ___progression011, String_t* ___progression022, RuntimeObject* ___fields3, bool ___mergeFields4, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Events.GA_Progression::NewEvent(GameAnalyticsSDK.GAProgressionStatus,System.String,System.String,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Progression_NewEvent_m34454CC19E3CD8CD66A30FF3554FB48F29190CEA (int32_t ___progressionStatus0, String_t* ___progression011, String_t* ___progression022, String_t* ___progression033, RuntimeObject* ___fields4, bool ___mergeFields5, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Events.GA_Progression::NewEvent(GameAnalyticsSDK.GAProgressionStatus,System.String,System.Int32,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Progression_NewEvent_m42EE44E39EDE3EF6252E3FF2DB39717B192D5177 (int32_t ___progressionStatus0, String_t* ___progression011, int32_t ___score2, RuntimeObject* ___fields3, bool ___mergeFields4, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Events.GA_Progression::NewEvent(GameAnalyticsSDK.GAProgressionStatus,System.String,System.String,System.Int32,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Progression_NewEvent_mBCF992E77D428E5ABB3031C3611C24C10048982B (int32_t ___progressionStatus0, String_t* ___progression011, String_t* ___progression022, int32_t ___score3, RuntimeObject* ___fields4, bool ___mergeFields5, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Events.GA_Progression::NewEvent(GameAnalyticsSDK.GAProgressionStatus,System.String,System.String,System.String,System.Int32,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Progression_NewEvent_mBC0B43D5AF81D541EAA19D98140E188CFBD2D7A1 (int32_t ___progressionStatus0, String_t* ___progression011, String_t* ___progression022, String_t* ___progression033, int32_t ___score4, RuntimeObject* ___fields5, bool ___mergeFields6, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Events.GA_Resource::NewEvent(GameAnalyticsSDK.GAResourceFlowType,System.String,System.Single,System.String,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Resource_NewEvent_m93298CE436EA6DD3E3671FB513EED3003638181A (int32_t ___flowType0, String_t* ___currency1, float ___amount2, String_t* ___itemType3, String_t* ___itemId4, RuntimeObject* ___fields5, bool ___mergeFields6, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Events.GA_Error::NewEvent(GameAnalyticsSDK.GAErrorSeverity,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Error_NewEvent_m2380FC7E34668A91C3D75177E4F89A025CB82F35 (int32_t ___severity0, String_t* ___message1, RuntimeObject* ___fields2, bool ___mergeFields3, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Events.GA_Ads::NewEvent(GameAnalyticsSDK.GAAdAction,GameAnalyticsSDK.GAAdType,System.String,System.String,System.Int64,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Ads_NewEvent_m0929EE313D36A51C476677930FFC84D97451AEEE (int32_t ___adAction0, int32_t ___adType1, String_t* ___adSdkName2, String_t* ___adPlacement3, int64_t ___duration4, RuntimeObject* ___fields5, bool ___mergeFields6, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Events.GA_Ads::NewEvent(GameAnalyticsSDK.GAAdAction,GameAnalyticsSDK.GAAdType,System.String,System.String,GameAnalyticsSDK.GAAdError,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Ads_NewEvent_m34F285F7F743E79446423041C7C4014D98BB890F (int32_t ___adAction0, int32_t ___adType1, String_t* ___adSdkName2, String_t* ___adPlacement3, int32_t ___noAdReason4, RuntimeObject* ___fields5, bool ___mergeFields6, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Events.GA_Ads::NewEvent(GameAnalyticsSDK.GAAdAction,GameAnalyticsSDK.GAAdType,System.String,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Ads_NewEvent_mFC6D3034B7C4CF71FFA7079EE8EDF2943BF515AD (int32_t ___adAction0, int32_t ___adType1, String_t* ___adSdkName2, String_t* ___adPlacement3, RuntimeObject* ___fields4, bool ___mergeFields5, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetCustomUserId(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetCustomUserId_mFF5861C9FBDF548140010C029D82796CB9E972AC (String_t* ___userId0, const RuntimeMethod* method) ;
+// System.String GameAnalyticsSDK.Wrapper.GA_Wrapper::getUserId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GA_Wrapper_getUserId_mAA12C240AFA99B37C763B5AA9B66B6C2B7875684 (const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetEnabledManualSessionHandling(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetEnabledManualSessionHandling_mB0DC78931F279113208AF57AF04BC65D162A69F1 (bool ___enabled0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetEnabledEventSubmission(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetEnabledEventSubmission_mAB11A6FC670C593AD8942969750FBA321ED531AA (bool ___enabled0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetEnabledEventSubmission(System.Boolean,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetEnabledEventSubmission_mB675D766787F8637DDE6BD47F48D51F093B57964 (bool ___enabled0, bool ___doCache1, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::StartSession()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_StartSession_m018850664CC04B029F274D4360ACFB5513E08B8F (const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::EndSession()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_EndSession_m36F1B931E48430612A3E32DFB55981175CE3391B (const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Events.GA_Setup::SetCustomDimension01(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Setup_SetCustomDimension01_m92F5DB10952F8AF33FA965EE7A61C4BF9B239A09 (String_t* ___customDimension0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Events.GA_Setup::SetCustomDimension02(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Setup_SetCustomDimension02_mD50B85D4316F1107AEEDF877860D43D0CEC8E0AE (String_t* ___customDimension0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Events.GA_Setup::SetCustomDimension03(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Setup_SetCustomDimension03_m71D7C5CADD302A872ECEB31649C681C650A9EEA2 (String_t* ___customDimension0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Events.GA_Setup::SetGlobalCustomEventFields(System.Collections.Generic.IDictionary`2<System.String,System.Object>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Setup_SetGlobalCustomEventFields_mC48B9621B43761CDEA288446A9BA9BCA6AC519BF (RuntimeObject* ___customFields0, const RuntimeMethod* method) ;
+// System.Void System.Action::Invoke()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* __this, const RuntimeMethod* method) ;
+// System.String GameAnalyticsSDK.GameAnalytics::GetRemoteConfigsValueAsString(System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GameAnalytics_GetRemoteConfigsValueAsString_m4A809C07A5D0E9EDEBAEC0B1A217066D72B645D7 (String_t* ___key0, String_t* ___defaultValue1, const RuntimeMethod* method) ;
+// System.String GameAnalyticsSDK.Wrapper.GA_Wrapper::GetRemoteConfigsValueAsString(System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GA_Wrapper_GetRemoteConfigsValueAsString_mFA8FF73D617DF0D2D33A95FEB33942D287F07F54 (String_t* ___key0, String_t* ___defaultValue1, const RuntimeMethod* method) ;
+// System.Boolean GameAnalyticsSDK.Wrapper.GA_Wrapper::IsRemoteConfigsReady()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GA_Wrapper_IsRemoteConfigsReady_m9B8F12C55A1C2D8D8FE3B7763904E03C3921E587 (const RuntimeMethod* method) ;
+// System.String GameAnalyticsSDK.Wrapper.GA_Wrapper::GetRemoteConfigsContentAsString()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GA_Wrapper_GetRemoteConfigsContentAsString_m020DC58325C88FB6D8865C897FCB9CBE4246AD63 (const RuntimeMethod* method) ;
+// System.String GameAnalyticsSDK.Wrapper.GA_Wrapper::GetABTestingId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GA_Wrapper_GetABTestingId_m243220ADB5BF9F81C69A3FCA87CCB5BC870FF0D4 (const RuntimeMethod* method) ;
+// System.String GameAnalyticsSDK.Wrapper.GA_Wrapper::GetABTestingVariantId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GA_Wrapper_GetABTestingVariantId_m4020C8C3A6942A372D6A4A3582C5B2C38D09E7E8 (const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::StartTimer(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_StartTimer_m4070E7ADF3698C523EBC9B37448E4CAE93951E47 (String_t* ___key0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::PauseTimer(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_PauseTimer_m6A55FBCCD1ECCA81D6A4F25815BA1D59A7C92BDB (String_t* ___key0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::ResumeTimer(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_ResumeTimer_m431C8B66DFD5C490A20450134BE48E347085BD0F (String_t* ___key0, const RuntimeMethod* method) ;
+// System.Int64 GameAnalyticsSDK.Wrapper.GA_Wrapper::StopTimer(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t GA_Wrapper_StopTimer_m696ECBC2B16A500297D903834BAC4E608805C41B (String_t* ___key0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::enableGAIDTracking(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_enableGAIDTracking_mD27897FA4EFBE0704D65D8576DBCB6B06D272C12 (bool ___flag0, const RuntimeMethod* method) ;
+// System.String UnityEngine.Application::get_unityVersion()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Application_get_unityVersion_m09F45DDCFA0A4414AA296A595FDB0B59B44F5387 (const RuntimeMethod* method) ;
+// System.String[] System.String::Split(System.Char,System.StringSplitOptions)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* String_Split_m9530B73D02054692283BF35C3A27C8F2230946F4 (String_t* __this, Il2CppChar ___separator0, int32_t ___options1, const RuntimeMethod* method) ;
+// System.Boolean System.Int32::TryParse(System.String,System.Int32&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Int32_TryParse_mFC6BFCB86964E2BCA4052155B10983837A695EA4 (String_t* ___s0, int32_t* ___result1, const RuntimeMethod* method) ;
+// System.String System.String::Concat(System.String,System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m9B13B47FCB3DF61144D9647DDA05F527377251B0 (String_t* ___str00, String_t* ___str11, String_t* ___str22, const RuntimeMethod* method) ;
+// System.String[] System.Text.RegularExpressions.Regex::Split(System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* Regex_Split_m01D4D38E8257BB18BFBC08D2D8DCB7F32FB0D018 (String_t* ___input0, String_t* ___pattern1, const RuntimeMethod* method) ;
+// System.Boolean System.Collections.Generic.List`1<UnityEngine.RuntimePlatform>::Contains(T)
+inline bool List_1_Contains_mCC1DF00335ECC0520B9FD7A9E551F6CE8D8CD02F (List_1_tD25B27535A2152F2A5071985C3699F183881E0EA* __this, int32_t ___item0, const RuntimeMethod* method)
+{
+	return ((  bool (*) (List_1_tD25B27535A2152F2A5071985C3699F183881E0EA*, int32_t, const RuntimeMethod*))List_1_Contains_mF78C4E1EE072C25D5CDEB5057184058E94DF8634_gshared)(__this, ___item0, method);
+}
+// System.Int32 System.Collections.Generic.List`1<UnityEngine.RuntimePlatform>::IndexOf(T)
+inline int32_t List_1_IndexOf_m81A921518F53F703EC47F2B3BFFB266E506A61ED (List_1_tD25B27535A2152F2A5071985C3699F183881E0EA* __this, int32_t ___item0, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (List_1_tD25B27535A2152F2A5071985C3699F183881E0EA*, int32_t, const RuntimeMethod*))List_1_IndexOf_m4803410520A110B163A6B92857AEFA8FEE015752_gshared)(__this, ___item0, method);
+}
+// System.Void UnityEngine.MonoBehaviour::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E (MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* __this, const RuntimeMethod* method) ;
+// System.Object GameAnalyticsSDK.Utilities.GA_MiniJSON::Deserialize(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GA_MiniJSON_Deserialize_m04E1F75F2CB034592D2B36C0BCC0EF0E534F17B5 (String_t* ___json0, const RuntimeMethod* method) ;
+// System.Void System.Collections.ArrayList::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayList__ctor_m07DC369002304B483B9FC41DBDAF4A25AC3C9F80 (ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A* __this, const RuntimeMethod* method) ;
+// System.Void UnityEngine.AndroidJavaObject::CallStatic(System.String,System.Object[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, String_t* ___methodName0, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___args1, const RuntimeMethod* method) ;
+// T[] System.Array::Empty<System.Object>()
+inline ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* Array_Empty_TisRuntimeObject_m55011E8360A8199FB239A5787BA8631CDD6116FC_inline (const RuntimeMethod* method)
+{
+	return ((  ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* (*) (const RuntimeMethod*))Array_Empty_TisRuntimeObject_m55011E8360A8199FB239A5787BA8631CDD6116FC_gshared_inline)(method);
+}
+// System.Void UnityEngine.AndroidJavaClass::.ctor(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaClass__ctor_mB5466169E1151B8CC44C8FED234D79984B431389 (AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* __this, String_t* ___className0, const RuntimeMethod* method) ;
+// FieldType UnityEngine.AndroidJavaObject::GetStatic<UnityEngine.AndroidJavaObject>(System.String)
+inline AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* AndroidJavaObject_GetStatic_TisAndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_mD7D192A35EB2B2DA3775FAB081958B72088251DD (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, String_t* ___fieldName0, const RuntimeMethod* method)
+{
+	return ((  AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* (*) (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0*, String_t*, const RuntimeMethod*))AndroidJavaObject_GetStatic_TisRuntimeObject_m4EF4E4761A0A6E99E0A298F653E8129B1494E4C9_gshared)(__this, ___fieldName0, method);
+}
+// ReturnType UnityEngine.AndroidJavaObject::CallStatic<System.String>(System.String,System.Object[])
+inline String_t* AndroidJavaObject_CallStatic_TisString_t_mB5DC41208BD7C326A089C20F4F1C2B8B2444ACC3 (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, String_t* ___methodName0, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___args1, const RuntimeMethod* method)
+{
+	return ((  String_t* (*) (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0*, String_t*, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*, const RuntimeMethod*))AndroidJavaObject_CallStatic_TisRuntimeObject_mCAFE27630F6092C4910E14592B050DACFCBE146F_gshared)(__this, ___methodName0, ___args1, method);
+}
+// ReturnType UnityEngine.AndroidJavaObject::CallStatic<System.Boolean>(System.String,System.Object[])
+inline bool AndroidJavaObject_CallStatic_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mE956BC9A30BEC746DE593C53C1B8DB6A685185A6 (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, String_t* ___methodName0, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___args1, const RuntimeMethod* method)
+{
+	return ((  bool (*) (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0*, String_t*, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*, const RuntimeMethod*))AndroidJavaObject_CallStatic_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mE956BC9A30BEC746DE593C53C1B8DB6A685185A6_gshared)(__this, ___methodName0, ___args1, method);
+}
+// ReturnType UnityEngine.AndroidJavaObject::CallStatic<System.Int64>(System.String,System.Object[])
+inline int64_t AndroidJavaObject_CallStatic_TisInt64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_m2FC8ACAFE956D789EAA03558DC9E281FA48D6243 (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, String_t* ___methodName0, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___args1, const RuntimeMethod* method)
+{
+	return ((  int64_t (*) (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0*, String_t*, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*, const RuntimeMethod*))AndroidJavaObject_CallStatic_TisInt64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_m2FC8ACAFE956D789EAA03558DC9E281FA48D6243_gshared)(__this, ___methodName0, ___args1, method);
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::configureAvailableCustomDimensions01(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_configureAvailableCustomDimensions01_mA9A29D834278DDEFBBC9D1C6420B480D6AD355A1 (String_t* ___list0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::configureAvailableCustomDimensions02(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_configureAvailableCustomDimensions02_m94A0DC5E7614862A93F6496C5B7345493DF6C68F (String_t* ___list0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::configureAvailableCustomDimensions03(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_configureAvailableCustomDimensions03_m7161C4D2EDAA86BA7155B20B4088C7EB7A387E20 (String_t* ___list0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::configureAvailableResourceCurrencies(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_configureAvailableResourceCurrencies_mEDFE9F40AF77096B668094F1B846C7D290A95ABB (String_t* ___list0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::configureAvailableResourceItemTypes(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_configureAvailableResourceItemTypes_m02C078A30B56F77B17B360BDCB8B6001FC54C003 (String_t* ___list0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::configureSdkGameEngineVersion(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_configureSdkGameEngineVersion_m65CA415F51159BBB0C50BA0ED773BBDA6C547145 (String_t* ___unitySdkVersion0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::configureGameEngineVersion(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_configureGameEngineVersion_mBFA8926E3E623D1B4241970F978D00E6BE52EAB4 (String_t* ___unityEngineVersion0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::configureBuild(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_configureBuild_m23188E5DCC62CDB90C3ACC5BE551D7D56D8CAA2B (String_t* ___build0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::configureUserId(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_configureUserId_m6D95CA57FB5ED0DE2DFEE5E3F29C7B21A5F42F25 (String_t* ___userId0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::setManualSessionHandling(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_setManualSessionHandling_m08681092424CDAB0F4DDC4393FFB99FC6758AD4B (bool ___enabled0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::setEventSubmission(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_setEventSubmission_m2CB64E00A5A4C3E23813B3FDB66199A565AA883A (bool ___enabled0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::setEventSubmission(System.Boolean,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_setEventSubmission_m053BC411541852C5D64AE6D024A1584BAC773C96 (bool ___enabled0, bool ___doCacheLocally1, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::configureAutoDetectAppVersion(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_configureAutoDetectAppVersion_m57FDF8B3605AE35CE380D01A38FCD3682DC9CB0B (bool ___flag0, const RuntimeMethod* method) ;
+// System.Boolean GameAnalyticsSDK.State.GAState::IsManualSessionHandlingEnabled()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GAState_IsManualSessionHandlingEnabled_mC5668A64BE36530FDDD6F98D26CF2CE4A246A1C0 (const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::gameAnalyticsStartSession()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_gameAnalyticsStartSession_mB2B4F8B2BF627FFDB7D28208F6DF706AF193B8C1 (const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::gameAnalyticsEndSession()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_gameAnalyticsEndSession_m1F1DF07F0E0EE687C83489FB9D2E1F62AAD9F1E7 (const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::initialize(System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_initialize_mD4A7BC0C6EF9B99409905F482751FE5401D578DB (String_t* ___gamekey0, String_t* ___gamesecret1, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::setCustomDimension01(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_setCustomDimension01_m8398DC6927130B5C52DB51D2A59009896F5CCDE1 (String_t* ___customDimension0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::setCustomDimension02(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_setCustomDimension02_m0346D8BD201C5B68037636448E08E37989F655DA (String_t* ___customDimension0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::setCustomDimension03(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_setCustomDimension03_m1BCA2DA727547DB219E480B6A39AF05047C1B997 (String_t* ___customDimension0, const RuntimeMethod* method) ;
+// System.String GameAnalyticsSDK.Wrapper.GA_Wrapper::DictionaryToJsonString(System.Collections.Generic.IDictionary`2<System.String,System.Object>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GA_Wrapper_DictionaryToJsonString_m5A9EA249CB82587ACC4350A0C0E44FB90E7B38E3 (RuntimeObject* ___dict0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::setGlobalCustomEventFields(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_setGlobalCustomEventFields_mB97D4143452A9C5AFFF67095650FDC98FA9D9BDD (String_t* ___customFields0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::addBusinessEventWithReceipt(System.String,System.Int32,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_addBusinessEventWithReceipt_m8783B6E5E24786B6006D1CB3563C22E60AE320FD (String_t* ___currency0, int32_t ___amount1, String_t* ___itemType2, String_t* ___itemId3, String_t* ___cartType4, String_t* ___receipt5, String_t* ___store6, String_t* ___signature7, String_t* ___fields8, bool ___mergeFields9, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::addBusinessEvent(System.String,System.Int32,System.String,System.String,System.String,System.String,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_addBusinessEvent_m6F80BFA3EF7BEE5375A66E16C22506BC703B8ABF (String_t* ___currency0, int32_t ___amount1, String_t* ___itemType2, String_t* ___itemId3, String_t* ___cartType4, String_t* ___fields5, bool ___mergeFields6, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::addResourceEvent(System.Int32,System.String,System.Single,System.String,System.String,System.String,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_addResourceEvent_mC6C0B888A1AC85EEAAD3484C8F34FCFAAAA51545 (int32_t ___flowType0, String_t* ___currency1, float ___amount2, String_t* ___itemType3, String_t* ___itemId4, String_t* ___fields5, bool ___mergeFields6, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::addProgressionEvent(System.Int32,System.String,System.String,System.String,System.String,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_addProgressionEvent_mEA2546D7BDEA6A920CE8AABB4D821C471BD39FCC (int32_t ___progressionStatus0, String_t* ___progression011, String_t* ___progression022, String_t* ___progression033, String_t* ___fields4, bool ___mergeFields5, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::addProgressionEventWithScore(System.Int32,System.String,System.String,System.String,System.Int32,System.String,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_addProgressionEventWithScore_m8747B331CD1F6DD4C9A3D3D2B95672D31E53DD28 (int32_t ___progressionStatus0, String_t* ___progression011, String_t* ___progression022, String_t* ___progression033, int32_t ___score4, String_t* ___fields5, bool ___mergeFields6, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::addDesignEventWithValue(System.String,System.Single,System.String,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_addDesignEventWithValue_m031571528EB2EFDF6B4652C163122C3C92844D29 (String_t* ___eventId0, float ___value1, String_t* ___fields2, bool ___mergeFields3, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::addDesignEvent(System.String,System.String,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_addDesignEvent_mAA721152B5F32EC29C03FF585D04BD701811C806 (String_t* ___eventId0, String_t* ___fields1, bool ___mergeFields2, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::addErrorEvent(System.Int32,System.String,System.String,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_addErrorEvent_m634981537902843A0501DB5F3BDCE0D19E48554A (int32_t ___severity0, String_t* ___message1, String_t* ___fields2, bool ___mergeFields3, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::addAdEventWithDuration(System.Int32,System.Int32,System.String,System.String,System.Int64,System.String,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_addAdEventWithDuration_m3DFBBDCBFD86CDB2D1A310C4D823CCB51E46AC6D (int32_t ___adAction0, int32_t ___adType1, String_t* ___adSdkName2, String_t* ___adPlacement3, int64_t ___duration4, String_t* ___fields5, bool ___mergeFields6, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::addAdEventWithReason(System.Int32,System.Int32,System.String,System.String,System.Int32,System.String,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_addAdEventWithReason_m43528F829CB40B6464343C7958FDFFBBBC943394 (int32_t ___adAction0, int32_t ___adType1, String_t* ___adSdkName2, String_t* ___adPlacement3, int32_t ___noAdReason4, String_t* ___fields5, bool ___mergeFields6, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::addAdEvent(System.Int32,System.Int32,System.String,System.String,System.String,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_addAdEvent_mDE7384A9E010ADDB46BE41C6482ABA931FD8DFB6 (int32_t ___adAction0, int32_t ___adType1, String_t* ___adSdkName2, String_t* ___adPlacement3, String_t* ___fields4, bool ___mergeFields5, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::setEnabledInfoLog(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_setEnabledInfoLog_m546544B22CDB5B817BDFE971350F802900CB000D (bool ___enabled0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::setEnabledVerboseLog(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_setEnabledVerboseLog_m3E420457D90FD9F4BE7B64BBE0175ACC47410668 (bool ___enabled0, const RuntimeMethod* method) ;
+// System.String GameAnalyticsSDK.Wrapper.GA_Wrapper::getRemoteConfigsValueAsString(System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GA_Wrapper_getRemoteConfigsValueAsString_m1F17792DA7A4927441B07A3AB693AC2B75298022 (String_t* ___key0, String_t* ___defaultValue1, const RuntimeMethod* method) ;
+// System.Boolean GameAnalyticsSDK.Wrapper.GA_Wrapper::isRemoteConfigsReady()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GA_Wrapper_isRemoteConfigsReady_m19C0565843FB509AD355180887FD92DE7BB69678 (const RuntimeMethod* method) ;
+// System.String GameAnalyticsSDK.Wrapper.GA_Wrapper::getRemoteConfigsContentAsString()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GA_Wrapper_getRemoteConfigsContentAsString_m1A20AA49FDE36DE5B95DAAFACC83D0EB7787FF76 (const RuntimeMethod* method) ;
+// System.String GameAnalyticsSDK.Wrapper.GA_Wrapper::getABTestingId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GA_Wrapper_getABTestingId_m34686C70383EED6E3C8A152D7F559E0019508C8F (const RuntimeMethod* method) ;
+// System.String GameAnalyticsSDK.Wrapper.GA_Wrapper::getABTestingVariantId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GA_Wrapper_getABTestingVariantId_m353325510E6251C64E6E337E69F8CAD90C0085A4 (const RuntimeMethod* method) ;
+// System.Void System.Collections.Hashtable::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Hashtable__ctor_mD7E2F1EB1BFD683186ECD6EDBE1708AF35C3A87D (Hashtable_tEFC3B6496E6747787D8BB761B51F2AE3A8CFFE2D* __this, const RuntimeMethod* method) ;
+// TKey System.Collections.Generic.KeyValuePair`2<System.String,System.Object>::get_Key()
+inline String_t* KeyValuePair_2_get_Key_mA64FF29A08423140758B0276333D1A89C71B793A_inline (KeyValuePair_2_tBEE55F2A4574C64393155C322376FD98C7BFC7B9* __this, const RuntimeMethod* method)
+{
+	return ((  String_t* (*) (KeyValuePair_2_tBEE55F2A4574C64393155C322376FD98C7BFC7B9*, const RuntimeMethod*))KeyValuePair_2_get_Key_mBD8EA7557C27E6956F2AF29DA3F7499B2F51A282_gshared_inline)(__this, method);
+}
+// TValue System.Collections.Generic.KeyValuePair`2<System.String,System.Object>::get_Value()
+inline RuntimeObject* KeyValuePair_2_get_Value_m2052BF44A3FDE623D98B0E6B6E227B2900034235_inline (KeyValuePair_2_tBEE55F2A4574C64393155C322376FD98C7BFC7B9* __this, const RuntimeMethod* method)
+{
+	return ((  RuntimeObject* (*) (KeyValuePair_2_tBEE55F2A4574C64393155C322376FD98C7BFC7B9*, const RuntimeMethod*))KeyValuePair_2_get_Value_mC6BD8075F9C9DDEF7B4D731E5C38EC19103988E7_gshared_inline)(__this, method);
+}
+// System.String GameAnalyticsSDK.Utilities.GA_MiniJSON::Serialize(System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GA_MiniJSON_Serialize_m80A3612080508AC452E5AEEC3FFC94D676480D6E (RuntimeObject* ___obj0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::startTimer(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_startTimer_m53191BD1D6DE7A7861D4B93771B5EEEF7620952F (String_t* ___key0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::pauseTimer(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_pauseTimer_m8B880B4F5697B7529DAC6C68AFB46E48C0576E66 (String_t* ___key0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::resumeTimer(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_resumeTimer_m7E5693B442B1EB5153F1D083999B0A14621C8620 (String_t* ___key0, const RuntimeMethod* method) ;
+// System.Int64 GameAnalyticsSDK.Wrapper.GA_Wrapper::stopTimer(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t GA_Wrapper_stopTimer_m6A67AD63F152648A65B7E542F64EF2B17CCD4DAB (String_t* ___key0, const RuntimeMethod* method) ;
+// System.Object GameAnalyticsSDK.Utilities.GA_MiniJSON/Parser::Parse(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Parser_Parse_m94BE59985F6BAD522D34A096B58C78642850BE02 (String_t* ___jsonString0, const RuntimeMethod* method) ;
+// System.String GameAnalyticsSDK.Utilities.GA_MiniJSON/Serializer::Serialize(System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Serializer_Serialize_m2A1F2B59FAA6BA8E1C5A1EFACC9E03E2520B44B4 (RuntimeObject* ___obj0, const RuntimeMethod* method) ;
+// System.Boolean System.Char::IsWhiteSpace(System.Char)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Char_IsWhiteSpace_m9CE0F6685DB2502ABE106D160F95A287EFC07EF9 (Il2CppChar ___c0, const RuntimeMethod* method) ;
+// System.Int32 System.String::IndexOf(System.Char)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t String_IndexOf_mE21E78F35EF4A7768E385A72814C88D22B689966 (String_t* __this, Il2CppChar ___value0, const RuntimeMethod* method) ;
+// System.Void System.IO.StringReader::.ctor(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StringReader__ctor_m72556EC1062F49E05CF41B0825AC7FA2DB2A81C0 (StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* __this, String_t* ___s0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Utilities.GA_MiniJSON/Parser::.ctor(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Parser__ctor_m06683C83ED90470E0A01BB58ECB7BF765249FC83 (Parser_t8121E82FFE96A684ED83D367BB60DF41CA6D4F0C* __this, String_t* ___jsonString0, const RuntimeMethod* method) ;
+// System.Object GameAnalyticsSDK.Utilities.GA_MiniJSON/Parser::ParseValue()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Parser_ParseValue_m5A912FFA201564E1E8A4FC956DEFA8383A6E25A8 (Parser_t8121E82FFE96A684ED83D367BB60DF41CA6D4F0C* __this, const RuntimeMethod* method) ;
+// System.Void System.IO.TextReader::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextReader_Dispose_mDCB332EFA06970A9CC7EC4596FCC5220B9512616 (TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7* __this, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.Dictionary`2<System.String,System.Object>::.ctor()
+inline void Dictionary_2__ctor_mC4F3DF292BAD88F4BF193C49CD689FAEBC4570A9 (Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710*, const RuntimeMethod*))Dictionary_2__ctor_m5B32FBC624618211EB461D59CFBB10E987FD1329_gshared)(__this, method);
+}
+// GameAnalyticsSDK.Utilities.GA_MiniJSON/Parser/TOKEN GameAnalyticsSDK.Utilities.GA_MiniJSON/Parser::get_NextToken()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Parser_get_NextToken_m98BD18BBED1BA96AAB709BE03981D9FFF09AFB56 (Parser_t8121E82FFE96A684ED83D367BB60DF41CA6D4F0C* __this, const RuntimeMethod* method) ;
+// System.String GameAnalyticsSDK.Utilities.GA_MiniJSON/Parser::ParseString()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Parser_ParseString_m2678A33502C40B0510146A745932DBCF8EBB1DB3 (Parser_t8121E82FFE96A684ED83D367BB60DF41CA6D4F0C* __this, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.Dictionary`2<System.String,System.Object>::set_Item(TKey,TValue)
+inline void Dictionary_2_set_Item_m7CCA97075B48AFB2B97E5A072B94BC7679374341 (Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* __this, String_t* ___key0, RuntimeObject* ___value1, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710*, String_t*, RuntimeObject*, const RuntimeMethod*))Dictionary_2_set_Item_m1A840355E8EDAECEA9D0C6F5E51B248FAA449CBD_gshared)(__this, ___key0, ___value1, method);
+}
+// System.Void System.Collections.Generic.List`1<System.Object>::.ctor()
+inline void List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690 (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*, const RuntimeMethod*))List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690_gshared)(__this, method);
+}
+// System.Object GameAnalyticsSDK.Utilities.GA_MiniJSON/Parser::ParseByToken(GameAnalyticsSDK.Utilities.GA_MiniJSON/Parser/TOKEN)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Parser_ParseByToken_mA696E0941EDC75DB534C697608357E489F81D2CE (Parser_t8121E82FFE96A684ED83D367BB60DF41CA6D4F0C* __this, int32_t ___token0, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.List`1<System.Object>::Add(T)
+inline void List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___item0, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*, RuntimeObject*, const RuntimeMethod*))List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_gshared_inline)(__this, ___item0, method);
+}
+// System.Object GameAnalyticsSDK.Utilities.GA_MiniJSON/Parser::ParseNumber()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Parser_ParseNumber_m510E02A3F01F64E04B7D60084040B398A94644E8 (Parser_t8121E82FFE96A684ED83D367BB60DF41CA6D4F0C* __this, const RuntimeMethod* method) ;
+// System.Collections.Generic.Dictionary`2<System.String,System.Object> GameAnalyticsSDK.Utilities.GA_MiniJSON/Parser::ParseObject()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* Parser_ParseObject_m7A9570C26650C9106679862B70AE58A412CA086F (Parser_t8121E82FFE96A684ED83D367BB60DF41CA6D4F0C* __this, const RuntimeMethod* method) ;
+// System.Collections.Generic.List`1<System.Object> GameAnalyticsSDK.Utilities.GA_MiniJSON/Parser::ParseArray()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* Parser_ParseArray_m932A0F8DE09D1A6C3921255AAFFBCA00539A23B4 (Parser_t8121E82FFE96A684ED83D367BB60DF41CA6D4F0C* __this, const RuntimeMethod* method) ;
+// System.Void System.Text.StringBuilder::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StringBuilder__ctor_m1D99713357DE05DAFA296633639DB55F8C30587D (StringBuilder_t* __this, const RuntimeMethod* method) ;
+// System.Char GameAnalyticsSDK.Utilities.GA_MiniJSON/Parser::get_NextChar()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar Parser_get_NextChar_mF482EB8B64E7794A7830FDD7F2BC2EA14C62038F (Parser_t8121E82FFE96A684ED83D367BB60DF41CA6D4F0C* __this, const RuntimeMethod* method) ;
+// System.Text.StringBuilder System.Text.StringBuilder::Append(System.Char)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringBuilder_t* StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1 (StringBuilder_t* __this, Il2CppChar ___value0, const RuntimeMethod* method) ;
+// System.String System.String::CreateString(System.Char[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_CreateString_mFBC28D2E3EB87D497F7E702E4FFAD65F635E44DF (String_t* __this, CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* ___val0, const RuntimeMethod* method) ;
+// System.Int32 System.Convert::ToInt32(System.String,System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Convert_ToInt32_m8881C26C9DC63CBE2186F7180F780706A10283F6 (String_t* ___value0, int32_t ___fromBase1, const RuntimeMethod* method) ;
+// System.String GameAnalyticsSDK.Utilities.GA_MiniJSON/Parser::get_NextWord()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Parser_get_NextWord_mF12C0589B4F3E3630E9D6CC608C321A75302F2F9 (Parser_t8121E82FFE96A684ED83D367BB60DF41CA6D4F0C* __this, const RuntimeMethod* method) ;
+// System.Boolean System.Int64::TryParse(System.String,System.Int64&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Int64_TryParse_m61AAE5CC4A0B716556765798C22FE12D87554986 (String_t* ___s0, int64_t* ___result1, const RuntimeMethod* method) ;
+// System.Boolean System.Double::TryParse(System.String,System.Double&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Double_TryParse_m6939FA2B8DCF60C46E0B859746DD9622450E7DD9 (String_t* ___s0, double* ___result1, const RuntimeMethod* method) ;
+// System.Char GameAnalyticsSDK.Utilities.GA_MiniJSON/Parser::get_PeekChar()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar Parser_get_PeekChar_m3F14205935DD6F3A7DDCB7FB0977F559C4A5BCC5 (Parser_t8121E82FFE96A684ED83D367BB60DF41CA6D4F0C* __this, const RuntimeMethod* method) ;
+// System.Char System.Convert::ToChar(System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar Convert_ToChar_m22D0549E3F5013C6BA2E1E68B8807F20786889F1 (int32_t ___value0, const RuntimeMethod* method) ;
+// System.Boolean GameAnalyticsSDK.Utilities.GA_MiniJSON/Parser::IsWordBreak(System.Char)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Parser_IsWordBreak_m18E58094E66B7F98416A83DA59D330FADA3C49C9 (Il2CppChar ___c0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Utilities.GA_MiniJSON/Parser::EatWhitespace()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Parser_EatWhitespace_m47C6C0578A592691837B7A3617DAE829A473B70D (Parser_t8121E82FFE96A684ED83D367BB60DF41CA6D4F0C* __this, const RuntimeMethod* method) ;
+// System.Boolean System.String::op_Equality(System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_op_Equality_m0D685A924E5CD78078F248ED1726DA5A9D7D6AC0 (String_t* ___a0, String_t* ___b1, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Utilities.GA_MiniJSON/Serializer::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer__ctor_m2FC36A3F3F88435F3B624DB2F9FFD8FAC12384FD (Serializer_tEEB218DE75A3C00E79EA88B554C82F10A727676D* __this, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Utilities.GA_MiniJSON/Serializer::SerializeValue(System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeValue_mF36C1DDFD96D432E8DF9CF3450FFF7644AEE3709 (Serializer_tEEB218DE75A3C00E79EA88B554C82F10A727676D* __this, RuntimeObject* ___value0, const RuntimeMethod* method) ;
+// System.Text.StringBuilder System.Text.StringBuilder::Append(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringBuilder_t* StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D (StringBuilder_t* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Utilities.GA_MiniJSON/Serializer::SerializeString(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeString_m9A805BE4442EFD9DBC868D91604695D16262FB53 (Serializer_tEEB218DE75A3C00E79EA88B554C82F10A727676D* __this, String_t* ___str0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Utilities.GA_MiniJSON/Serializer::SerializeArray(System.Collections.IList)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeArray_m1352766DCEC04569671ED5C56A8A07AAA9EF5E8B (Serializer_tEEB218DE75A3C00E79EA88B554C82F10A727676D* __this, RuntimeObject* ___anArray0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Utilities.GA_MiniJSON/Serializer::SerializeObject(System.Collections.IDictionary)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeObject_mFF690771A6F32AB65C98E9F7AB4EB276FC543FF3 (Serializer_tEEB218DE75A3C00E79EA88B554C82F10A727676D* __this, RuntimeObject* ___obj0, const RuntimeMethod* method) ;
+// System.String System.String::CreateString(System.Char,System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_CreateString_mAA0705B41B390BDB42F67894B9B67C956814C71B (String_t* __this, Il2CppChar ___c0, int32_t ___count1, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Utilities.GA_MiniJSON/Serializer::SerializeOther(System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeOther_m58516E20C344CEB560A168A7D764568505C44AB0 (Serializer_tEEB218DE75A3C00E79EA88B554C82F10A727676D* __this, RuntimeObject* ___value0, const RuntimeMethod* method) ;
+// System.Char[] System.String::ToCharArray()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* String_ToCharArray_m0699A92AA3E744229EF29CB9D943C47DF4FE5B46 (String_t* __this, const RuntimeMethod* method) ;
+// System.Int32 System.Convert::ToInt32(System.Char)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Convert_ToInt32_m7B23BC2572EEB2B03EDAA26D2D9232C4A00DA00C (Il2CppChar ___value0, const RuntimeMethod* method) ;
+// System.Globalization.CultureInfo System.Globalization.CultureInfo::get_InvariantCulture()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* CultureInfo_get_InvariantCulture_m78DAB8CBE8766445310782B6E61FB7A9983AD425 (const RuntimeMethod* method) ;
+// System.String System.Int32::ToString(System.String,System.IFormatProvider)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Int32_ToString_mE871810BC163EE4EF88E7C7682A6AD39911173B8 (int32_t* __this, String_t* ___format0, RuntimeObject* ___provider1, const RuntimeMethod* method) ;
+// System.String System.Single::ToString(System.String,System.IFormatProvider)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Single_ToString_mF468A56B3A746EFD805E0604EE7A2873DA157ADE (float* __this, String_t* ___format0, RuntimeObject* ___provider1, const RuntimeMethod* method) ;
+// System.Text.StringBuilder System.Text.StringBuilder::Append(System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringBuilder_t* StringBuilder_Append_m3A7D629DAA5E0E36B8A617A911E34F79AF84AE63 (StringBuilder_t* __this, RuntimeObject* ___value0, const RuntimeMethod* method) ;
+// System.Double System.Convert::ToDouble(System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double Convert_ToDouble_mE64ED1A9412EA3B16E4C7F1C74655F53DE71C71A (RuntimeObject* ___value0, const RuntimeMethod* method) ;
+// System.String System.Double::ToString(System.String,System.IFormatProvider)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Double_ToString_m7E3930DDFB35B1919FE538A246A59C3FC62AF789 (double* __this, String_t* ___format0, RuntimeObject* ___provider1, const RuntimeMethod* method) ;
+// System.Boolean System.String::op_Inequality(System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_op_Inequality_m0FBE5AC4931D312E5B347BAA603755676E6DA2FE (String_t* ___a0, String_t* ___b1, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.List`1<System.String>::RemoveAt(System.Int32)
+inline void List_1_RemoveAt_m031D3A21689276A872FCA7566C8F2F79F9581F0D (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* __this, int32_t ___index0, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*, int32_t, const RuntimeMethod*))List_1_RemoveAt_m54F62297ADEE4D4FDA697F49ED807BF901201B54_gshared)(__this, ___index0, method);
+}
+// System.Void System.Collections.Generic.List`1<System.Int32>::RemoveAt(System.Int32)
+inline void List_1_RemoveAt_m76C4CDACF47BA529BAFADFC8D5E13DB9587F4004 (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* __this, int32_t ___index0, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73*, int32_t, const RuntimeMethod*))List_1_RemoveAt_m76C4CDACF47BA529BAFADFC8D5E13DB9587F4004_gshared)(__this, ___index0, method);
+}
+// System.Void System.Collections.Generic.List`1<System.Boolean>::RemoveAt(System.Int32)
+inline void List_1_RemoveAt_mC0AFA3933492105E22A6F0D4A781BC4BD6C5A9F8 (List_1_t01207CE5982A7640E56B1F9F672A06F96B09367A* __this, int32_t ___index0, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t01207CE5982A7640E56B1F9F672A06F96B09367A*, int32_t, const RuntimeMethod*))List_1_RemoveAt_mC0AFA3933492105E22A6F0D4A781BC4BD6C5A9F8_gshared)(__this, ___index0, method);
+}
+// System.Void System.Collections.Generic.List`1<UnityEngine.RuntimePlatform>::RemoveAt(System.Int32)
+inline void List_1_RemoveAt_mF67E14548D2EBEC72CAFF483D66E50C79DC4E074 (List_1_tD25B27535A2152F2A5071985C3699F183881E0EA* __this, int32_t ___index0, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tD25B27535A2152F2A5071985C3699F183881E0EA*, int32_t, const RuntimeMethod*))List_1_RemoveAt_mA0D34DB4A9D4C8FECCD3278530CEEB3147A19D54_gshared)(__this, ___index0, method);
+}
+// System.Void System.Collections.Generic.List`1<System.String>::Add(T)
+inline void List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_inline (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* __this, String_t* ___item0, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*, String_t*, const RuntimeMethod*))List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_gshared_inline)(__this, ___item0, method);
+}
+// System.Void System.Collections.Generic.List`1<System.Int32>::Add(T)
+inline void List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_inline (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* __this, int32_t ___item0, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73*, int32_t, const RuntimeMethod*))List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_gshared_inline)(__this, ___item0, method);
+}
+// System.Void System.Collections.Generic.List`1<System.Boolean>::Add(T)
+inline void List_1_Add_m5AAB6DCB6C30EB5769B4E8DB8170E50319F0A9ED_inline (List_1_t01207CE5982A7640E56B1F9F672A06F96B09367A* __this, bool ___item0, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t01207CE5982A7640E56B1F9F672A06F96B09367A*, bool, const RuntimeMethod*))List_1_Add_m5AAB6DCB6C30EB5769B4E8DB8170E50319F0A9ED_gshared_inline)(__this, ___item0, method);
+}
+// System.Void System.Collections.Generic.List`1<UnityEngine.RuntimePlatform>::Add(T)
+inline void List_1_Add_m8D3A001B04748E316D277F1F7195E4A759B6261B_inline (List_1_tD25B27535A2152F2A5071985C3699F183881E0EA* __this, int32_t ___item0, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tD25B27535A2152F2A5071985C3699F183881E0EA*, int32_t, const RuntimeMethod*))List_1_Add_m809450298141D527D3A4FFAF77AE69D9B08CC17F_gshared_inline)(__this, ___item0, method);
+}
+// System.Void System.Collections.Generic.List`1<System.String>::.ctor()
+inline void List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*, const RuntimeMethod*))List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690_gshared)(__this, method);
+}
+// T[] System.Collections.Generic.List`1<System.String>::ToArray()
+inline StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* List_1_ToArray_m2C402D882AA60FC1D5C7C09A129BE7779F833B4A (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* __this, const RuntimeMethod* method)
+{
+	return ((  StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* (*) (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*, const RuntimeMethod*))List_1_ToArray_mD7E4F8E7C11C3C67CB5739FCC0A6E86106A6291F_gshared)(__this, method);
+}
+// System.Boolean System.String::Equals(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_Equals_mCD5F35DEDCAFE51ACD4E033726FC2EF8DF7E9B4D (String_t* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Boolean System.String::IsNullOrEmpty(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_IsNullOrEmpty_m54CF0907E7C4F3AFB2E796A13DC751ECBB8DB64A (String_t* ___value0, const RuntimeMethod* method) ;
+// System.Boolean GameAnalyticsSDK.Setup.Settings::IsGameKeyValid(System.Int32,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Settings_IsGameKeyValid_mB8966F9B93C88024AC3707751C02EF38F708E3E0 (Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* __this, int32_t ___index0, String_t* ___value1, const RuntimeMethod* method) ;
+// System.Boolean GameAnalyticsSDK.Setup.Settings::IsSecretKeyValid(System.Int32,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Settings_IsSecretKeyValid_m030C7215615D884614AFAE10D1CDC1DCFEDCC590 (Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* __this, int32_t ___index0, String_t* ___value1, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.List`1<System.Int32>::.ctor()
+inline void List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8 (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73*, const RuntimeMethod*))List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8_gshared)(__this, method);
+}
+// System.Void System.Collections.Generic.List`1<UnityEngine.RuntimePlatform>::.ctor()
+inline void List_1__ctor_m28B0FD0F2221E9A428AC7053440E7DCCED821913 (List_1_tD25B27535A2152F2A5071985C3699F183881E0EA* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tD25B27535A2152F2A5071985C3699F183881E0EA*, const RuntimeMethod*))List_1__ctor_m7C3D0A1FD36704AFBBE4FD4E69204B809D3FC90E_gshared)(__this, method);
+}
+// System.Void System.Collections.Generic.List`1<GameAnalyticsSDK.Setup.Settings/HelpTypes>::.ctor()
+inline void List_1__ctor_m23E8E13F33278C79EA56443792890F7731A0FDC3 (List_1_tDC389D125411552AD2123B0E5B47D1FD5360FF30* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tDC389D125411552AD2123B0E5B47D1FD5360FF30*, const RuntimeMethod*))List_1__ctor_m7C3D0A1FD36704AFBBE4FD4E69204B809D3FC90E_gshared)(__this, method);
+}
+// System.Void System.Collections.Generic.List`1<System.Boolean>::.ctor()
+inline void List_1__ctor_m87539832B82A3453971F3BCC702C7346E8D3F953 (List_1_t01207CE5982A7640E56B1F9F672A06F96B09367A* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t01207CE5982A7640E56B1F9F672A06F96B09367A*, const RuntimeMethod*))List_1__ctor_m87539832B82A3453971F3BCC702C7346E8D3F953_gshared)(__this, method);
+}
+// System.Void UnityEngine.ScriptableObject::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScriptableObject__ctor_mD037FDB0B487295EA47F79A4DB1BF1846C9087FF (ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A* __this, const RuntimeMethod* method) ;
+// System.Void System.Runtime.CompilerServices.RuntimeHelpers::InitializeArray(System.Array,System.RuntimeFieldHandle)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RuntimeHelpers_InitializeArray_mE10C3436BA703E4D9D41B3F8F365E4C34F9926EF (RuntimeArray* ___array0, RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 ___fldHandle1, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::AddAdEventWithDuration(GameAnalyticsSDK.GAAdAction,GameAnalyticsSDK.GAAdType,System.String,System.String,System.Int64,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_AddAdEventWithDuration_m6B0D34DDE0DE01D6EFDC04DDBF9EA6C8C5AC1DD0 (int32_t ___adAction0, int32_t ___adType1, String_t* ___adSdkName2, String_t* ___adPlacement3, int64_t ___duration4, RuntimeObject* ___fields5, bool ___mergeFields6, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::AddAdEventWithReason(GameAnalyticsSDK.GAAdAction,GameAnalyticsSDK.GAAdType,System.String,System.String,GameAnalyticsSDK.GAAdError,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_AddAdEventWithReason_mF6C0D4719FDD1FF810255FFE409DC71BA3F8DEBA (int32_t ___adAction0, int32_t ___adType1, String_t* ___adSdkName2, String_t* ___adPlacement3, int32_t ___noAdReason4, RuntimeObject* ___fields5, bool ___mergeFields6, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::AddAdEvent(GameAnalyticsSDK.GAAdAction,GameAnalyticsSDK.GAAdType,System.String,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_AddAdEvent_m7A771EEBE29810EE14567BEB1581EDFAB59F44CC (int32_t ___adAction0, int32_t ___adType1, String_t* ___adSdkName2, String_t* ___adPlacement3, RuntimeObject* ___fields4, bool ___mergeFields5, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::AddBusinessEventWithReceipt(System.String,System.Int32,System.String,System.String,System.String,System.String,System.String,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_AddBusinessEventWithReceipt_m966A9004B995744575E045CD61EB152F78E6F3C1 (String_t* ___currency0, int32_t ___amount1, String_t* ___itemType2, String_t* ___itemId3, String_t* ___cartType4, String_t* ___receipt5, String_t* ___store6, String_t* ___signature7, RuntimeObject* ___fields8, bool ___mergeFields9, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::AddBusinessEvent(System.String,System.Int32,System.String,System.String,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_AddBusinessEvent_mEECF3BFA4B90A76B4B7A4388D9B7D224360E5514 (String_t* ___currency0, int32_t ___amount1, String_t* ___itemType2, String_t* ___itemId3, String_t* ___cartType4, RuntimeObject* ___fields5, bool ___mergeFields6, const RuntimeMethod* method) ;
+// System.String System.String::Replace(System.Char,System.Char)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Replace_m86403DC5F422D8D5E1CFAAF255B103CB807EDAAF (String_t* __this, Il2CppChar ___oldChar0, Il2CppChar ___newChar1, const RuntimeMethod* method) ;
+// System.Int32 System.String::get_Length()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline (String_t* __this, const RuntimeMethod* method) ;
+// System.String System.String::Substring(System.Int32,System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Substring_mB1D94F47935D22E130FF2C01DBB6A4135FBB76CE (String_t* __this, int32_t ___startIndex0, int32_t ___length1, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Events.GA_Debug::SubmitError(System.String,UnityEngine.LogType)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Debug_SubmitError_m1EA10E626060283BB84AD757D23B0CCC240E2DF5 (String_t* ___message0, int32_t ___type1, const RuntimeMethod* method) ;
+// System.Void System.Nullable`1<System.Single>::.ctor(T)
+inline void Nullable_1__ctor_mF3D65C30ACED71826A2F8078A5D10F3CC827E420 (Nullable_1_t3D746CBB6123D4569FF4DEA60BC4240F32C6FE75* __this, float ___value0, const RuntimeMethod* method)
+{
+	((  void (*) (Nullable_1_t3D746CBB6123D4569FF4DEA60BC4240F32C6FE75*, float, const RuntimeMethod*))Nullable_1__ctor_mF3D65C30ACED71826A2F8078A5D10F3CC827E420_gshared)(__this, ___value0, method);
+}
+// System.Void GameAnalyticsSDK.Events.GA_Design::CreateNewEvent(System.String,System.Nullable`1<System.Single>,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Design_CreateNewEvent_m8F239310743E767D647275E538B29270290092C6 (String_t* ___eventName0, Nullable_1_t3D746CBB6123D4569FF4DEA60BC4240F32C6FE75 ___eventValue1, RuntimeObject* ___fields2, bool ___mergeFields3, const RuntimeMethod* method) ;
+// System.Boolean System.Nullable`1<System.Single>::get_HasValue()
+inline bool Nullable_1_get_HasValue_mC149B1C717AF506BBE8932F2C1DC86C378D17EA8_inline (Nullable_1_t3D746CBB6123D4569FF4DEA60BC4240F32C6FE75* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Nullable_1_t3D746CBB6123D4569FF4DEA60BC4240F32C6FE75*, const RuntimeMethod*))Nullable_1_get_HasValue_mC149B1C717AF506BBE8932F2C1DC86C378D17EA8_gshared_inline)(__this, method);
+}
+// T System.Nullable`1<System.Single>::get_Value()
+inline float Nullable_1_get_Value_mE3B978271FFA8D9DEE17BFB34320A3C67BE148EA (Nullable_1_t3D746CBB6123D4569FF4DEA60BC4240F32C6FE75* __this, const RuntimeMethod* method)
+{
+	return ((  float (*) (Nullable_1_t3D746CBB6123D4569FF4DEA60BC4240F32C6FE75*, const RuntimeMethod*))Nullable_1_get_Value_mE3B978271FFA8D9DEE17BFB34320A3C67BE148EA_gshared)(__this, method);
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::AddDesignEvent(System.String,System.Single,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_AddDesignEvent_m2BA36CF964549AA165B63BB45CC0AEC2B25025A2 (String_t* ___eventID0, float ___eventValue1, RuntimeObject* ___fields2, bool ___mergeFields3, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::AddDesignEvent(System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_AddDesignEvent_mEF6229E547E4E4759BB1735B7BCF97B1FD3B5237 (String_t* ___eventID0, RuntimeObject* ___fields1, bool ___mergeFields2, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Events.GA_Error::CreateNewEvent(GameAnalyticsSDK.GAErrorSeverity,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Error_CreateNewEvent_m6B3D48879DD5D0C4BC34AD26521B295292320996 (int32_t ___severity0, String_t* ___message1, RuntimeObject* ___fields2, bool ___mergeFields3, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::AddErrorEvent(GameAnalyticsSDK.GAErrorSeverity,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_AddErrorEvent_m797286E56336E23328302E032C503D2789F39120 (int32_t ___severity0, String_t* ___message1, RuntimeObject* ___fields2, bool ___mergeFields3, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Events.GA_Progression::CreateEvent(GameAnalyticsSDK.GAProgressionStatus,System.String,System.String,System.String,System.Nullable`1<System.Int32>,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Progression_CreateEvent_m54D1CB7766AF697B9979061C1FD8EF80DFC33BE6 (int32_t ___progressionStatus0, String_t* ___progression011, String_t* ___progression022, String_t* ___progression033, Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28 ___score4, RuntimeObject* ___fields5, bool ___mergeFields6, const RuntimeMethod* method) ;
+// System.Void System.Nullable`1<System.Int32>::.ctor(T)
+inline void Nullable_1__ctor_m141FA88563AC0B5179132FB929EABD02C47FF703 (Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28* __this, int32_t ___value0, const RuntimeMethod* method)
+{
+	((  void (*) (Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28*, int32_t, const RuntimeMethod*))Nullable_1__ctor_m141FA88563AC0B5179132FB929EABD02C47FF703_gshared)(__this, ___value0, method);
+}
+// System.Boolean System.Nullable`1<System.Int32>::get_HasValue()
+inline bool Nullable_1_get_HasValue_mCF2FD8B3055FA87FC9C504F2122B3B0FAEDE3EC9_inline (Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28*, const RuntimeMethod*))Nullable_1_get_HasValue_mCF2FD8B3055FA87FC9C504F2122B3B0FAEDE3EC9_gshared_inline)(__this, method);
+}
+// T System.Nullable`1<System.Int32>::get_Value()
+inline int32_t Nullable_1_get_Value_m0DF3B826A745419D26A168689AEB4BE6F8698ECA (Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28*, const RuntimeMethod*))Nullable_1_get_Value_m0DF3B826A745419D26A168689AEB4BE6F8698ECA_gshared)(__this, method);
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::AddProgressionEventWithScore(GameAnalyticsSDK.GAProgressionStatus,System.String,System.String,System.String,System.Int32,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_AddProgressionEventWithScore_m978AD2D2DB8ADCD2380F5B56ABDFEC93EDDBA955 (int32_t ___progressionStatus0, String_t* ___progression011, String_t* ___progression022, String_t* ___progression033, int32_t ___score4, RuntimeObject* ___fields5, bool ___mergeFields6, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::AddProgressionEvent(GameAnalyticsSDK.GAProgressionStatus,System.String,System.String,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_AddProgressionEvent_m6A5237FE20A430C747166B5556FB9858F170F1B6 (int32_t ___progressionStatus0, String_t* ___progression011, String_t* ___progression022, String_t* ___progression033, RuntimeObject* ___fields4, bool ___mergeFields5, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::AddResourceEvent(GameAnalyticsSDK.GAResourceFlowType,System.String,System.Single,System.String,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_AddResourceEvent_m4D8A9BDEFC6CB53FFE63C09CB5786C51F6282C97 (int32_t ___flowType0, String_t* ___currency1, float ___amount2, String_t* ___itemType3, String_t* ___itemId4, RuntimeObject* ___fields5, bool ___mergeFields6, const RuntimeMethod* method) ;
+// System.Boolean GameAnalyticsSDK.Validators.GAValidator::ValidateCustomDimensions(System.String[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GAValidator_ValidateCustomDimensions_mAF6F7678391CB15CD097EE9EDC7612C475A62066 (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___customDimensions0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetAvailableCustomDimensions01(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetAvailableCustomDimensions01_mB2916A6C4C386D0CA0F6973239813CD2E6AEDC70 (String_t* ___list0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetAvailableCustomDimensions02(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetAvailableCustomDimensions02_m34839687B2D589C9EAB4450BC3D5996312A9BB50 (String_t* ___list0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetAvailableCustomDimensions03(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetAvailableCustomDimensions03_m88F6C5FD2FBFA70009C476066B270114CE07C362 (String_t* ___list0, const RuntimeMethod* method) ;
+// System.Boolean GameAnalyticsSDK.Validators.GAValidator::ValidateResourceCurrencies(System.String[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GAValidator_ValidateResourceCurrencies_m52B925DF1375F134BD6D7F23BACBF141F1998BCA (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___resourceCurrencies0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetAvailableResourceCurrencies(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetAvailableResourceCurrencies_m0CCA57E42250ED4D7954DFE683FECAF2CBF5D8B0 (String_t* ___list0, const RuntimeMethod* method) ;
+// System.Boolean GameAnalyticsSDK.Validators.GAValidator::ValidateResourceItemTypes(System.String[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GAValidator_ValidateResourceItemTypes_mBCD458CFC1E9CFAAA3E3A16D8FDCFDA79B610FF6 (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___resourceItemTypes0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetAvailableResourceItemTypes(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetAvailableResourceItemTypes_m3A80294D38391DF4C2532E6A1C147A846ACB91CF (String_t* ___list0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetInfoLog(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetInfoLog_m04B638865548EF42F6EB4B2FF2A454BAAB3897D9 (bool ___enabled0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetVerboseLog(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetVerboseLog_m55867B7CD7DD4E568CE9106B5AEFC778717B7FEC (bool ___enabled0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetCustomDimension01(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetCustomDimension01_mDA83933451EC7C24E9BC50344BA9816BCB9F43F1 (String_t* ___customDimension0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetCustomDimension02(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetCustomDimension02_m623BBD4E7205D3727EADD3D18B14AD08F5505D27 (String_t* ___customDimension0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetCustomDimension03(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetCustomDimension03_m3B7628E47B27FF0407E694026B224A3D155F5A6F (String_t* ___customDimension0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetGlobalCustomEventFields(System.Collections.Generic.IDictionary`2<System.String,System.Object>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetGlobalCustomEventFields_m238A0F0F4F661005B8F6934298172D3B2F0F1C94 (RuntimeObject* ___customFields0, const RuntimeMethod* method) ;
+// System.Collections.IEnumerator GameAnalyticsSDK.Events.GA_SpecialEvents::SubmitFPSRoutine()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GA_SpecialEvents_SubmitFPSRoutine_m9328CDDB36022EC514AE9947F856B1B6A23C50C1 (GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC* __this, const RuntimeMethod* method) ;
+// UnityEngine.Coroutine UnityEngine.MonoBehaviour::StartCoroutine(System.Collections.IEnumerator)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812 (MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* __this, RuntimeObject* ___routine0, const RuntimeMethod* method) ;
+// System.Collections.IEnumerator GameAnalyticsSDK.Events.GA_SpecialEvents::CheckCriticalFPSRoutine()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GA_SpecialEvents_CheckCriticalFPSRoutine_m6D40CD1DD629985D63DA302CF897F11F767621C8 (GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC* __this, const RuntimeMethod* method) ;
+// System.Single UnityEngine.Time::get_realtimeSinceStartup()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Time_get_realtimeSinceStartup_mB49A5622E38FFE9589EB9B3E75573E443B8D63EC (const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Events.GA_SpecialEvents/<SubmitFPSRoutine>d__11::.ctor(System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSubmitFPSRoutineU3Ed__11__ctor_mE11281813B4207F6D689766D5AC03266BE1E5E97 (U3CSubmitFPSRoutineU3Ed__11_tF09126CEB492AC2BF6896AF0A006CFB6CB186503* __this, int32_t ___U3CU3E1__state0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Events.GA_SpecialEvents/<CheckCriticalFPSRoutine>d__12::.ctor(System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCheckCriticalFPSRoutineU3Ed__12__ctor_m7883D0191971058943F2521156E038F41B243885 (U3CCheckCriticalFPSRoutineU3Ed__12_t603B768E10436F0D4152C735213DE9E80C50DB4C* __this, int32_t ___U3CU3E1__state0, const RuntimeMethod* method) ;
+// System.Single UnityEngine.Time::get_unscaledTime()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Time_get_unscaledTime_m99A3C76AB74B5278B44A5E8B3498E51ABBF793CA (const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.GameAnalytics::NewDesignEvent(System.String,System.Single)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_NewDesignEvent_mA9CDF95675A5868924040D1785F9C8FD01371072 (String_t* ___eventName0, float ___eventValue1, const RuntimeMethod* method) ;
+// System.Void UnityEngine.WaitForSecondsRealtime::.ctor(System.Single)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WaitForSecondsRealtime__ctor_mBFC1E4F0E042D5EC6E7EEB211A2FE5193A8F6D6F (WaitForSecondsRealtime_tA8CE0AAB4B0C872B843E7973637037D17682BA01* __this, float ___time0, const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Events.GA_SpecialEvents::SubmitFPS()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_SpecialEvents_SubmitFPS_mEF7101F053F947E70E8D1693C63B1C2055F352BC (const RuntimeMethod* method) ;
+// System.Void GameAnalyticsSDK.Events.GA_SpecialEvents::CheckCriticalFPS()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_SpecialEvents_CheckCriticalFPS_m7DE662582A49664D43370CBE39B4C9B7D2BA2C64 (GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC* __this, const RuntimeMethod* method) ;
+// System.Boolean System.Text.RegularExpressions.Regex::IsMatch(System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Regex_IsMatch_m967E98137B140DFD845C5E1699D1BC8EF08CC76C (String_t* ___input0, String_t* ___pattern1, const RuntimeMethod* method) ;
+// System.Boolean GameAnalyticsSDK.Validators.GAValidator::StringMatch(System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GAValidator_StringMatch_m8FC2B2BA345B0F9505ADD6417AFDA554C1DB2669 (String_t* ___s0, String_t* ___pattern1, const RuntimeMethod* method) ;
+// System.Boolean GameAnalyticsSDK.Validators.GAValidator::ValidateArrayOfStrings(System.Int64,System.Int64,System.Boolean,System.String,System.String[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GAValidator_ValidateArrayOfStrings_m3418FA3CD92902F67104095288D8CF1EFA01528E (int64_t ___maxCount0, int64_t ___maxStringLength1, bool ___allowNoValues2, String_t* ___logTag3, StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___arrayOfStrings4, const RuntimeMethod* method) ;
+// System.Boolean GameAnalyticsSDK.Validators.GAValidator::ValidateEventPartCharacters(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GAValidator_ValidateEventPartCharacters_m90630F6E78636407BC0D9756ECCF4A444FCD7B74 (String_t* ___eventPart0, const RuntimeMethod* method) ;
+// System.String System.Int64::ToString()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Int64_ToString_m284E4E55662818E38654309A41C2B07CD436F36B (int64_t* __this, const RuntimeMethod* method) ;
+// System.String System.Int32::ToString()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5 (int32_t* __this, const RuntimeMethod* method) ;
+// System.String System.String::Concat(System.String[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m6B0734B65813C8EA093D78E5C2D16534EB6FE8C0 (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___values0, const RuntimeMethod* method) ;
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void Es.InkPainter.Sample.TextureRecovery/<TextureLerp>d__14::.ctor(System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTextureLerpU3Ed__14__ctor_mB464C43E31EC93FF236F1FCB78E7B41FBE8951E2 (U3CTextureLerpU3Ed__14_t4D43B1EA00BD02582AEC6FF27C283E2BC099E97C* __this, int32_t ___U3CU3E1__state0, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		int32_t L_0 = ___U3CU3E1__state0;
+		__this->___U3CU3E1__state_0 = L_0;
+		return;
+	}
+}
+// System.Void Es.InkPainter.Sample.TextureRecovery/<TextureLerp>d__14::System.IDisposable.Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTextureLerpU3Ed__14_System_IDisposable_Dispose_mE4083CE8EFC2365C84CD973010B2E7810AA94EEC (U3CTextureLerpU3Ed__14_t4D43B1EA00BD02582AEC6FF27C283E2BC099E97C* __this, const RuntimeMethod* method) 
+{
+	{
+		return;
+	}
+}
+// System.Boolean Es.InkPainter.Sample.TextureRecovery/<TextureLerp>d__14::MoveNext()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CTextureLerpU3Ed__14_MoveNext_m59BCCD1C609D26FBB966216D561F87B910814AEC (U3CTextureLerpU3Ed__14_t4D43B1EA00BD02582AEC6FF27C283E2BC099E97C* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	TextureRecovery_tE1CBE81B86F304906DE911259C8283C25EC80A66* V_1 = NULL;
+	int32_t V_2 = 0;
+	{
+		int32_t L_0 = __this->___U3CU3E1__state_0;
+		V_0 = L_0;
+		TextureRecovery_tE1CBE81B86F304906DE911259C8283C25EC80A66* L_1 = __this->___U3CU3E4__this_2;
+		V_1 = L_1;
+		int32_t L_2 = V_0;
+		switch (L_2)
+		{
+			case 0:
+			{
+				goto IL_0022;
+			}
+			case 1:
+			{
+				goto IL_004a;
+			}
+			case 2:
+			{
+				goto IL_007f;
+			}
+		}
+	}
+	{
+		return (bool)0;
+	}
+
+IL_0022:
+	{
+		__this->___U3CU3E1__state_0 = (-1);
+	}
+
+IL_0029:
+	{
+		// if(@fixed)
+		TextureRecovery_tE1CBE81B86F304906DE911259C8283C25EC80A66* L_3 = V_1;
+		NullCheck(L_3);
+		bool L_4 = L_3->___fixed_6;
+		if (!L_4)
+		{
+			goto IL_0053;
+		}
+	}
+	{
+		// yield return new WaitForSeconds(1f);
+		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_5 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
+		NullCheck(L_5);
+		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_5, (1.0f), NULL);
+		__this->___U3CU3E2__current_1 = L_5;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current_1), (void*)L_5);
+		__this->___U3CU3E1__state_0 = 1;
+		return (bool)1;
+	}
+
+IL_004a:
+	{
+		__this->___U3CU3E1__state_0 = (-1);
+		goto IL_0029;
+	}
+
+IL_0053:
+	{
+		// for(int i = 0; i < CALL_COUNT; ++i)
+		__this->___U3CiU3E5__2_3 = 0;
+		goto IL_0141;
+	}
+
+IL_005f:
+	{
+		// yield return new WaitForSeconds(callTimer / 10);
+		TextureRecovery_tE1CBE81B86F304906DE911259C8283C25EC80A66* L_6 = V_1;
+		NullCheck(L_6);
+		float L_7 = L_6->___callTimer_5;
+		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_8 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
+		NullCheck(L_8);
+		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_8, ((float)(L_7/(10.0f))), NULL);
+		__this->___U3CU3E2__current_1 = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current_1), (void*)L_8);
+		__this->___U3CU3E1__state_0 = 2;
+		return (bool)1;
+	}
+
+IL_007f:
+	{
+		__this->___U3CU3E1__state_0 = (-1);
+		// if(defaultMainTexture != null && paintMainTexture != null)
+		TextureRecovery_tE1CBE81B86F304906DE911259C8283C25EC80A66* L_9 = V_1;
+		NullCheck(L_9);
+		Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* L_10 = L_9->___defaultMainTexture_9;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_11;
+		L_11 = Object_op_Inequality_m4D656395C27694A7F33F5AA8DE80A7AAF9E20BA7(L_10, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_11)
+		{
+			goto IL_00bf;
+		}
+	}
+	{
+		TextureRecovery_tE1CBE81B86F304906DE911259C8283C25EC80A66* L_12 = V_1;
+		NullCheck(L_12);
+		RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* L_13 = L_12->___paintMainTexture_10;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_14;
+		L_14 = Object_op_Inequality_m4D656395C27694A7F33F5AA8DE80A7AAF9E20BA7(L_13, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_14)
+		{
+			goto IL_00bf;
+		}
+	}
+	{
+		// TextureMorphing.Lerp(defaultMainTexture, paintMainTexture, lerpCoefficient / CALL_COUNT);
+		TextureRecovery_tE1CBE81B86F304906DE911259C8283C25EC80A66* L_15 = V_1;
+		NullCheck(L_15);
+		Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* L_16 = L_15->___defaultMainTexture_9;
+		TextureRecovery_tE1CBE81B86F304906DE911259C8283C25EC80A66* L_17 = V_1;
+		NullCheck(L_17);
+		RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* L_18 = L_17->___paintMainTexture_10;
+		TextureRecovery_tE1CBE81B86F304906DE911259C8283C25EC80A66* L_19 = V_1;
+		NullCheck(L_19);
+		float L_20 = L_19->___lerpCoefficient_4;
+		TextureMorphing_Lerp_m6FD3BC891A675D4E70FD0CBF45CD86BDC4D2461B(L_16, L_18, ((float)(L_20/(10.0f))), NULL);
+	}
+
+IL_00bf:
+	{
+		// if(defaultNormalMap != null && paintNormalMap != null)
+		TextureRecovery_tE1CBE81B86F304906DE911259C8283C25EC80A66* L_21 = V_1;
+		NullCheck(L_21);
+		Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* L_22 = L_21->___defaultNormalMap_11;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_23;
+		L_23 = Object_op_Inequality_m4D656395C27694A7F33F5AA8DE80A7AAF9E20BA7(L_22, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_23)
+		{
+			goto IL_00f8;
+		}
+	}
+	{
+		TextureRecovery_tE1CBE81B86F304906DE911259C8283C25EC80A66* L_24 = V_1;
+		NullCheck(L_24);
+		RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* L_25 = L_24->___paintNormalMap_12;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_26;
+		L_26 = Object_op_Inequality_m4D656395C27694A7F33F5AA8DE80A7AAF9E20BA7(L_25, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_26)
+		{
+			goto IL_00f8;
+		}
+	}
+	{
+		// TextureMorphing.Lerp(defaultNormalMap, paintNormalMap, lerpCoefficient / CALL_COUNT);
+		TextureRecovery_tE1CBE81B86F304906DE911259C8283C25EC80A66* L_27 = V_1;
+		NullCheck(L_27);
+		Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* L_28 = L_27->___defaultNormalMap_11;
+		TextureRecovery_tE1CBE81B86F304906DE911259C8283C25EC80A66* L_29 = V_1;
+		NullCheck(L_29);
+		RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* L_30 = L_29->___paintNormalMap_12;
+		TextureRecovery_tE1CBE81B86F304906DE911259C8283C25EC80A66* L_31 = V_1;
+		NullCheck(L_31);
+		float L_32 = L_31->___lerpCoefficient_4;
+		TextureMorphing_Lerp_m6FD3BC891A675D4E70FD0CBF45CD86BDC4D2461B(L_28, L_30, ((float)(L_32/(10.0f))), NULL);
+	}
+
+IL_00f8:
+	{
+		// if(defaultHeightMap != null && paintHeightMap != null)
+		TextureRecovery_tE1CBE81B86F304906DE911259C8283C25EC80A66* L_33 = V_1;
+		NullCheck(L_33);
+		Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* L_34 = L_33->___defaultHeightMap_13;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_35;
+		L_35 = Object_op_Inequality_m4D656395C27694A7F33F5AA8DE80A7AAF9E20BA7(L_34, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_35)
+		{
+			goto IL_0131;
+		}
+	}
+	{
+		TextureRecovery_tE1CBE81B86F304906DE911259C8283C25EC80A66* L_36 = V_1;
+		NullCheck(L_36);
+		RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* L_37 = L_36->___paintHeightMap_14;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_38;
+		L_38 = Object_op_Inequality_m4D656395C27694A7F33F5AA8DE80A7AAF9E20BA7(L_37, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_38)
+		{
+			goto IL_0131;
+		}
+	}
+	{
+		// TextureMorphing.Lerp(defaultHeightMap, paintHeightMap, lerpCoefficient / CALL_COUNT);
+		TextureRecovery_tE1CBE81B86F304906DE911259C8283C25EC80A66* L_39 = V_1;
+		NullCheck(L_39);
+		Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* L_40 = L_39->___defaultHeightMap_13;
+		TextureRecovery_tE1CBE81B86F304906DE911259C8283C25EC80A66* L_41 = V_1;
+		NullCheck(L_41);
+		RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* L_42 = L_41->___paintHeightMap_14;
+		TextureRecovery_tE1CBE81B86F304906DE911259C8283C25EC80A66* L_43 = V_1;
+		NullCheck(L_43);
+		float L_44 = L_43->___lerpCoefficient_4;
+		TextureMorphing_Lerp_m6FD3BC891A675D4E70FD0CBF45CD86BDC4D2461B(L_40, L_42, ((float)(L_44/(10.0f))), NULL);
+	}
+
+IL_0131:
+	{
+		// for(int i = 0; i < CALL_COUNT; ++i)
+		int32_t L_45 = __this->___U3CiU3E5__2_3;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_45, 1));
+		int32_t L_46 = V_2;
+		__this->___U3CiU3E5__2_3 = L_46;
+	}
+
+IL_0141:
+	{
+		// for(int i = 0; i < CALL_COUNT; ++i)
+		int32_t L_47 = __this->___U3CiU3E5__2_3;
+		if ((((int32_t)L_47) < ((int32_t)((int32_t)10))))
+		{
+			goto IL_005f;
+		}
+	}
+	{
+		// while(true)
+		goto IL_0029;
+	}
+}
+// System.Object Es.InkPainter.Sample.TextureRecovery/<TextureLerp>d__14::System.Collections.Generic.IEnumerator<System.Object>.get_Current()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CTextureLerpU3Ed__14_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m59C60147E6102F0C36F2A4CB34B52A163A31E5E4 (U3CTextureLerpU3Ed__14_t4D43B1EA00BD02582AEC6FF27C283E2BC099E97C* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current_1;
+		return L_0;
+	}
+}
+// System.Void Es.InkPainter.Sample.TextureRecovery/<TextureLerp>d__14::System.Collections.IEnumerator.Reset()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTextureLerpU3Ed__14_System_Collections_IEnumerator_Reset_mD14123BC93B90A1D98E65F2DAFDA200FA7AB87CC (U3CTextureLerpU3Ed__14_t4D43B1EA00BD02582AEC6FF27C283E2BC099E97C* __this, const RuntimeMethod* method) 
+{
+	{
+		NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* L_0 = (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A_il2cpp_TypeInfo_var)));
+		NullCheck(L_0);
+		NotSupportedException__ctor_m1398D0CDE19B36AA3DE9392879738C1EA2439CDF(L_0, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CTextureLerpU3Ed__14_System_Collections_IEnumerator_Reset_mD14123BC93B90A1D98E65F2DAFDA200FA7AB87CC_RuntimeMethod_var)));
+	}
+}
+// System.Object Es.InkPainter.Sample.TextureRecovery/<TextureLerp>d__14::System.Collections.IEnumerator.get_Current()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CTextureLerpU3Ed__14_System_Collections_IEnumerator_get_Current_mE9CAFCF9A98777F806B626BCD302378F6040777E (U3CTextureLerpU3Ed__14_t4D43B1EA00BD02582AEC6FF27C283E2BC099E97C* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current_1;
+		return L_0;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// GameAnalyticsSDK.Setup.Settings GameAnalyticsSDK.GameAnalytics::get_SettingsGA()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if(_settings == null)
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____settings_4;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Equality_mD3DB0D72CE0250C84033DC2A90AEF9D59896E536(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		// InitAPI();
+		GameAnalytics_InitAPI_m740BF9F81EBFA741A4D44DD9AE5D80E0D17DD228(NULL);
+	}
+
+IL_0012:
+	{
+		// return _settings;
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_2 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____settings_4;
+		return L_2;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::set_SettingsGA(GameAnalyticsSDK.Setup.Settings)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_set_SettingsGA_m143380015DBA42D1A9F75A66065F47D96C15CFB3 (Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// private set{ _settings = value; }
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_0 = ___value0;
+		((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____settings_4 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____settings_4), (void*)L_0);
+		// private set{ _settings = value; }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::add_onInitialize(System.EventHandler`1<System.Boolean>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_add_onInitialize_mDF412093B5BAA454A3ECBD34C12270F1E51D9F34 (EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* V_0 = NULL;
+	EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* V_1 = NULL;
+	EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* V_2 = NULL;
+	{
+		EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->___onInitialize_7;
+		V_0 = L_0;
+	}
+
+IL_0006:
+	{
+		EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* L_1 = V_0;
+		V_1 = L_1;
+		EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* L_2 = V_1;
+		EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* L_3 = ___value0;
+		Delegate_t* L_4;
+		L_4 = Delegate_Combine_m8B9D24CED35033C7FC56501DFE650F5CB7FF012C(L_2, L_3, NULL);
+		V_2 = ((EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E*)Castclass((RuntimeObject*)L_4, EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E_il2cpp_TypeInfo_var));
+		EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* L_5 = V_2;
+		EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* L_6 = V_1;
+		EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* L_7;
+		L_7 = InterlockedCompareExchangeImpl<EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E*>((&((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->___onInitialize_7), L_5, L_6);
+		V_0 = L_7;
+		EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* L_8 = V_0;
+		EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* L_9 = V_1;
+		if ((!(((RuntimeObject*)(EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E*)L_8) == ((RuntimeObject*)(EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E*)L_9))))
+		{
+			goto IL_0006;
+		}
+	}
+	{
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::remove_onInitialize(System.EventHandler`1<System.Boolean>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_remove_onInitialize_m36813611201DAA542C51F5228A57E8293D9779E8 (EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* V_0 = NULL;
+	EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* V_1 = NULL;
+	EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* V_2 = NULL;
+	{
+		EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->___onInitialize_7;
+		V_0 = L_0;
+	}
+
+IL_0006:
+	{
+		EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* L_1 = V_0;
+		V_1 = L_1;
+		EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* L_2 = V_1;
+		EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* L_3 = ___value0;
+		Delegate_t* L_4;
+		L_4 = Delegate_Remove_m40506877934EC1AD4ADAE57F5E97AF0BC0F96116(L_2, L_3, NULL);
+		V_2 = ((EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E*)Castclass((RuntimeObject*)L_4, EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E_il2cpp_TypeInfo_var));
+		EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* L_5 = V_2;
+		EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* L_6 = V_1;
+		EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* L_7;
+		L_7 = InterlockedCompareExchangeImpl<EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E*>((&((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->___onInitialize_7), L_5, L_6);
+		V_0 = L_7;
+		EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* L_8 = V_0;
+		EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* L_9 = V_1;
+		if ((!(((RuntimeObject*)(EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E*)L_8) == ((RuntimeObject*)(EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E*)L_9))))
+		{
+			goto IL_0006;
+		}
+	}
+	{
+		return;
+	}
+}
+// System.Boolean GameAnalyticsSDK.GameAnalytics::get_Initialized()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GameAnalytics_get_Initialized_mB36DC8AAD3F53FD0CDE34A505FC8AA59D91466F9 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// public static bool Initialized { get{ return _hasInitializeBeenCalled; } }
+		bool L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____hasInitializeBeenCalled_6;
+		return L_0;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::OnEnable()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_OnEnable_mEBBC48DA6137EA230301F26D89119839D36F6DF1 (GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Debug_HandleLog_m98FAC53ADA918F9C969A2DF8F90CDAADAC853632_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LogCallback_tCFFF3C009186124A6A83A1E6BB7E360C5674C413_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Application.logMessageReceived += GA_Debug.HandleLog;
+		LogCallback_tCFFF3C009186124A6A83A1E6BB7E360C5674C413* L_0 = (LogCallback_tCFFF3C009186124A6A83A1E6BB7E360C5674C413*)il2cpp_codegen_object_new(LogCallback_tCFFF3C009186124A6A83A1E6BB7E360C5674C413_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		LogCallback__ctor_m327A4C69691F8A4B01D405858E48B8A7D9D2A79D(L_0, NULL, (intptr_t)((void*)GA_Debug_HandleLog_m98FAC53ADA918F9C969A2DF8F90CDAADAC853632_RuntimeMethod_var), NULL);
+		Application_add_logMessageReceived_m9185431F0B315A8CE2AA6D7B8DA764BDA350918B(L_0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::OnDisable()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_OnDisable_m650BB8026C705045E1954D75C543719BD47EEF76 (GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Debug_HandleLog_m98FAC53ADA918F9C969A2DF8F90CDAADAC853632_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LogCallback_tCFFF3C009186124A6A83A1E6BB7E360C5674C413_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Application.logMessageReceived -= GA_Debug.HandleLog;
+		LogCallback_tCFFF3C009186124A6A83A1E6BB7E360C5674C413* L_0 = (LogCallback_tCFFF3C009186124A6A83A1E6BB7E360C5674C413*)il2cpp_codegen_object_new(LogCallback_tCFFF3C009186124A6A83A1E6BB7E360C5674C413_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		LogCallback__ctor_m327A4C69691F8A4B01D405858E48B8A7D9D2A79D(L_0, NULL, (intptr_t)((void*)GA_Debug_HandleLog_m98FAC53ADA918F9C969A2DF8F90CDAADAC853632_RuntimeMethod_var), NULL);
+		Application_remove_logMessageReceived_m44CDFD932D3A105FD92D6DEC0592F1E5285631C6(L_0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::Awake()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_Awake_m5AA114E340769BAC0C466C924FFD8E61462C012A (GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral095F13F3979C8A30C7BB3E17024E6F23F0AED0C1);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if (!Application.isPlaying)
+		bool L_0;
+		L_0 = Application_get_isPlaying_m0B3B501E1093739F8887A0DAC5F61D9CB49CC337(NULL);
+		if (L_0)
+		{
+			goto IL_0008;
+		}
+	}
+	{
+		// return;
+		return;
+	}
+
+IL_0008:
+	{
+		// if(_instance != null)
+		GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1* L_1 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____instance_5;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_2;
+		L_2 = Object_op_Inequality_m4D656395C27694A7F33F5AA8DE80A7AAF9E20BA7(L_1, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_2)
+		{
+			goto IL_002b;
+		}
+	}
+	{
+		// Debug.LogWarning("Destroying duplicate GameAnalytics object - only one is allowed per scene!");
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogWarning_mEF15C6B17CE4E1FA7E379CDB82CE40FCD89A3F28(_stringLiteral095F13F3979C8A30C7BB3E17024E6F23F0AED0C1, NULL);
+		// Destroy(gameObject);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3;
+		L_3 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		Object_Destroy_mFCDAE6333522488F60597AF019EA90BB1207A5AA(L_3, NULL);
+		// return;
+		return;
+	}
+
+IL_002b:
+	{
+		// _instance = this;
+		((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____instance_5 = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____instance_5), (void*)__this);
+		// DontDestroyOnLoad(gameObject);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4;
+		L_4 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		Object_DontDestroyOnLoad_m303AA1C4DC810349F285B4809E426CBBA8F834F9(L_4, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::OnDestroy()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_OnDestroy_m36E05A937ADAE0BD31C824F9FD0AE105F48246EA (GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if(!Application.isPlaying)
+		bool L_0;
+		L_0 = Application_get_isPlaying_m0B3B501E1093739F8887A0DAC5F61D9CB49CC337(NULL);
+		if (L_0)
+		{
+			goto IL_0008;
+		}
+	}
+	{
+		// return;
+		return;
+	}
+
+IL_0008:
+	{
+		// if(_instance == this)
+		GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1* L_1 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____instance_5;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_2;
+		L_2 = Object_op_Equality_mD3DB0D72CE0250C84033DC2A90AEF9D59896E536(L_1, __this, NULL);
+		if (!L_2)
+		{
+			goto IL_001b;
+		}
+	}
+	{
+		// _instance = null;
+		((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____instance_5 = (GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____instance_5), (void*)(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1*)NULL);
+	}
+
+IL_001b:
+	{
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::InitAPI()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_InitAPI_m740BF9F81EBFA741A4D44DD9AE5D80E0D17DD228 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Type_t_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral329F7057D30E1B8D7873CC3B0198F7FFA9C1E9DD);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* V_0 = NULL;
+	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
+	try
+	{// begin try (depth: 1)
+		// _settings = (GameAnalyticsSDK.Setup.Settings)Resources.Load("GameAnalytics/Settings", typeof(GameAnalyticsSDK.Setup.Settings));
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_0 = { reinterpret_cast<intptr_t> (Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865_0_0_0_var) };
+		il2cpp_codegen_runtime_class_init_inline(Type_t_il2cpp_TypeInfo_var);
+		Type_t* L_1;
+		L_1 = Type_GetTypeFromHandle_m2570A2A5B32A5E9D9F0F38B37459DA18736C823E(L_0, NULL);
+		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_2;
+		L_2 = Resources_Load_mDCC8EBD3196F1CE1B86E74416AD90CF86320C401(_stringLiteral329F7057D30E1B8D7873CC3B0198F7FFA9C1E9DD, L_1, NULL);
+		((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____settings_4 = ((Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865*)CastclassClass((RuntimeObject*)L_2, Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865_il2cpp_TypeInfo_var));
+		Il2CppCodeGenWriteBarrier((void**)(&((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____settings_4), (void*)((Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865*)CastclassClass((RuntimeObject*)L_2, Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865_il2cpp_TypeInfo_var)));
+		// GameAnalyticsSDK.State.GAState.Init();
+		GAState_Init_mC1FFC24825C3A32C49D77EAD58FF30BB240CCA93(NULL);
+		// }
+		goto IL_003d;
+	}// end try (depth: 1)
+	catch(Il2CppExceptionWrapper& e)
+	{
+		if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
+		{
+			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
+			goto CATCH_0025;
+		}
+		throw e;
+	}
+
+CATCH_0025:
+	{// begin catch(System.Exception)
+		// catch(System.Exception e)
+		V_0 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));
+		// Debug.Log("Error getting Settings in InitAPI: " + e.Message);
+		Exception_t* L_3 = V_0;
+		NullCheck(L_3);
+		String_t* L_4;
+		L_4 = VirtualFuncInvoker0< String_t* >::Invoke(5 /* System.String System.Exception::get_Message() */, L_3);
+		String_t* L_5;
+		L_5 = String_Concat_mAF2CE02CC0CB7460753D0A1A91CCF2B1E9804C5D(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralBE4A68F7BF8B7C3B522C4360EE2E9F422FB531D1)), L_4, NULL);
+		il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var)));
+		Debug_Log_m86567BCF22BBE7809747817453CACA0E41E68219(L_5, NULL);
+		// }
+		IL2CPP_POP_ACTIVE_EXCEPTION();
+		goto IL_003d;
+	}// end catch (depth: 1)
+
+IL_003d:
+	{
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::InternalInitialize()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_InternalInitialize_m64553926683017D4131B77A3548C6DE7D3DB367E (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Count_m7EBA68835A29E1BD52A0CD20FD87A06DB0904AE5_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Count_mB63183A9151F4345A9DD444A7CBE0D6E03F77C7C_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Item_m3C7D8CF2CA8023512F7E90C34D8F03DAD9131967_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_set_Item_m6A72B7648178616800F05C13DB492E4EDB866B7C_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralAF791AA29DF7AD583B2956FD7FDEC091E1544F38);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	{
+		// if(!Application.isPlaying)
+		bool L_0;
+		L_0 = Application_get_isPlaying_m0B3B501E1093739F8887A0DAC5F61D9CB49CC337(NULL);
+		if (L_0)
+		{
+			goto IL_0008;
+		}
+	}
+	{
+		// return; // no need to setup anything else if we are in the editor and not playing
+		return;
+	}
+
+IL_0008:
+	{
+		// if(SettingsGA.InfoLogBuild)
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_1;
+		L_1 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_1);
+		bool L_2 = L_1->___InfoLogBuild_46;
+		if (!L_2)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		// GA_Setup.SetInfoLog(true);
+		GA_Setup_SetInfoLog_mF24CDC3F39C5D0256278FF9E9C4DE9E4F9527497((bool)1, NULL);
+	}
+
+IL_001a:
+	{
+		// if(SettingsGA.VerboseLogBuild)
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_3;
+		L_3 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_3);
+		bool L_4 = L_3->___VerboseLogBuild_47;
+		if (!L_4)
+		{
+			goto IL_002c;
+		}
+	}
+	{
+		// GA_Setup.SetVerboseLog(true);
+		GA_Setup_SetVerboseLog_m4BB646AAEEFAEB33A521EAD42638D3623EA232A2((bool)1, NULL);
+	}
+
+IL_002c:
+	{
+		// int platformIndex = GetPlatformIndex();
+		int32_t L_5;
+		L_5 = GameAnalytics_GetPlatformIndex_m70BF020DFA32B16EC570D94A1C4B4CA329126112(NULL);
+		V_0 = L_5;
+		// GA_Wrapper.SetUnitySdkVersion("unity " + GameAnalyticsSDK.Setup.Settings.VERSION);
+		il2cpp_codegen_runtime_class_init_inline(Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865_il2cpp_TypeInfo_var);
+		String_t* L_6 = ((Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865_StaticFields*)il2cpp_codegen_static_fields_for(Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865_il2cpp_TypeInfo_var))->___VERSION_4;
+		String_t* L_7;
+		L_7 = String_Concat_mAF2CE02CC0CB7460753D0A1A91CCF2B1E9804C5D(_stringLiteralAF791AA29DF7AD583B2956FD7FDEC091E1544F38, L_6, NULL);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_SetUnitySdkVersion_m7DAE400363175129CAF706E57BDE992A4928E568(L_7, NULL);
+		// GA_Wrapper.SetUnityEngineVersion("unity " + GetUnityVersion());
+		String_t* L_8;
+		L_8 = GameAnalytics_GetUnityVersion_m5A5F559C5F8E46C795824D6EA38BCECD48F58004(NULL);
+		String_t* L_9;
+		L_9 = String_Concat_mAF2CE02CC0CB7460753D0A1A91CCF2B1E9804C5D(_stringLiteralAF791AA29DF7AD583B2956FD7FDEC091E1544F38, L_8, NULL);
+		GA_Wrapper_SetUnityEngineVersion_m06EEA206DEB727F9088ABF7896D1D79DC30C42E7(L_9, NULL);
+		// if(platformIndex >= 0)
+		int32_t L_10 = V_0;
+		if ((((int32_t)L_10) < ((int32_t)0)))
+		{
+			goto IL_0121;
+		}
+	}
+	{
+		// if (GameAnalytics.SettingsGA.UsePlayerSettingsBuildNumber) {
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_11;
+		L_11 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_11);
+		bool L_12 = L_11->___UsePlayerSettingsBuildNumber_84;
+		if (!L_12)
+		{
+			goto IL_010c;
+		}
+	}
+	{
+		// for (int i = 0; i < GameAnalytics.SettingsGA.Platforms.Count; ++i) {
+		V_1 = 0;
+		goto IL_00b4;
+	}
+
+IL_0074:
+	{
+		// if (GameAnalytics.SettingsGA.Platforms [i] == RuntimePlatform.Android || GameAnalytics.SettingsGA.Platforms [i] == RuntimePlatform.IPhonePlayer) {
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_13;
+		L_13 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_13);
+		List_1_tD25B27535A2152F2A5071985C3699F183881E0EA* L_14 = L_13->___Platforms_64;
+		int32_t L_15 = V_1;
+		NullCheck(L_14);
+		int32_t L_16;
+		L_16 = List_1_get_Item_m3C7D8CF2CA8023512F7E90C34D8F03DAD9131967(L_14, L_15, List_1_get_Item_m3C7D8CF2CA8023512F7E90C34D8F03DAD9131967_RuntimeMethod_var);
+		if ((((int32_t)L_16) == ((int32_t)((int32_t)11))))
+		{
+			goto IL_009b;
+		}
+	}
+	{
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_17;
+		L_17 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_17);
+		List_1_tD25B27535A2152F2A5071985C3699F183881E0EA* L_18 = L_17->___Platforms_64;
+		int32_t L_19 = V_1;
+		NullCheck(L_18);
+		int32_t L_20;
+		L_20 = List_1_get_Item_m3C7D8CF2CA8023512F7E90C34D8F03DAD9131967(L_18, L_19, List_1_get_Item_m3C7D8CF2CA8023512F7E90C34D8F03DAD9131967_RuntimeMethod_var);
+		if ((!(((uint32_t)L_20) == ((uint32_t)8))))
+		{
+			goto IL_00b0;
+		}
+	}
+
+IL_009b:
+	{
+		// GameAnalytics.SettingsGA.Build [i] = Application.version;
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_21;
+		L_21 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_21);
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_22 = L_21->___Build_21;
+		int32_t L_23 = V_1;
+		String_t* L_24;
+		L_24 = Application_get_version_mD6AC9813ABCAD4D2A1F764F99E26068CA5B830F2(NULL);
+		NullCheck(L_22);
+		List_1_set_Item_m6A72B7648178616800F05C13DB492E4EDB866B7C(L_22, L_23, L_24, List_1_set_Item_m6A72B7648178616800F05C13DB492E4EDB866B7C_RuntimeMethod_var);
+	}
+
+IL_00b0:
+	{
+		// for (int i = 0; i < GameAnalytics.SettingsGA.Platforms.Count; ++i) {
+		int32_t L_25 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_25, 1));
+	}
+
+IL_00b4:
+	{
+		// for (int i = 0; i < GameAnalytics.SettingsGA.Platforms.Count; ++i) {
+		int32_t L_26 = V_1;
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_27;
+		L_27 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_27);
+		List_1_tD25B27535A2152F2A5071985C3699F183881E0EA* L_28 = L_27->___Platforms_64;
+		NullCheck(L_28);
+		int32_t L_29;
+		L_29 = List_1_get_Count_m7EBA68835A29E1BD52A0CD20FD87A06DB0904AE5_inline(L_28, List_1_get_Count_m7EBA68835A29E1BD52A0CD20FD87A06DB0904AE5_RuntimeMethod_var);
+		if ((((int32_t)L_26) < ((int32_t)L_29)))
+		{
+			goto IL_0074;
+		}
+	}
+	{
+		// if (GameAnalytics.SettingsGA.Platforms [platformIndex] == RuntimePlatform.Android || GameAnalytics.SettingsGA.Platforms [platformIndex] == RuntimePlatform.IPhonePlayer)
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_30;
+		L_30 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_30);
+		List_1_tD25B27535A2152F2A5071985C3699F183881E0EA* L_31 = L_30->___Platforms_64;
+		int32_t L_32 = V_0;
+		NullCheck(L_31);
+		int32_t L_33;
+		L_33 = List_1_get_Item_m3C7D8CF2CA8023512F7E90C34D8F03DAD9131967(L_31, L_32, List_1_get_Item_m3C7D8CF2CA8023512F7E90C34D8F03DAD9131967_RuntimeMethod_var);
+		if ((((int32_t)L_33) == ((int32_t)((int32_t)11))))
+		{
+			goto IL_00ed;
+		}
+	}
+	{
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_34;
+		L_34 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_34);
+		List_1_tD25B27535A2152F2A5071985C3699F183881E0EA* L_35 = L_34->___Platforms_64;
+		int32_t L_36 = V_0;
+		NullCheck(L_35);
+		int32_t L_37;
+		L_37 = List_1_get_Item_m3C7D8CF2CA8023512F7E90C34D8F03DAD9131967(L_35, L_36, List_1_get_Item_m3C7D8CF2CA8023512F7E90C34D8F03DAD9131967_RuntimeMethod_var);
+		if ((!(((uint32_t)L_37) == ((uint32_t)8))))
+		{
+			goto IL_00f5;
+		}
+	}
+
+IL_00ed:
+	{
+		// GA_Wrapper.SetAutoDetectAppVersion(true);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_SetAutoDetectAppVersion_mCB44FF2BD8F9F0A43DF7F1C844ABCEE83FAA7B06((bool)1, NULL);
+		goto IL_0121;
+	}
+
+IL_00f5:
+	{
+		// GA_Wrapper.SetBuild (SettingsGA.Build [platformIndex]);
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_38;
+		L_38 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_38);
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_39 = L_38->___Build_21;
+		int32_t L_40 = V_0;
+		NullCheck(L_39);
+		String_t* L_41;
+		L_41 = List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8(L_39, L_40, List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8_RuntimeMethod_var);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_SetBuild_mB3C649A6F93C39A8205CBFECF78706167F1A429B(L_41, NULL);
+		goto IL_0121;
+	}
+
+IL_010c:
+	{
+		// GA_Wrapper.SetBuild (SettingsGA.Build [platformIndex]);
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_42;
+		L_42 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_42);
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_43 = L_42->___Build_21;
+		int32_t L_44 = V_0;
+		NullCheck(L_43);
+		String_t* L_45;
+		L_45 = List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8(L_43, L_44, List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8_RuntimeMethod_var);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_SetBuild_mB3C649A6F93C39A8205CBFECF78706167F1A429B(L_45, NULL);
+	}
+
+IL_0121:
+	{
+		// if(SettingsGA.CustomDimensions01.Count > 0)
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_46;
+		L_46 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_46);
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_47 = L_46->___CustomDimensions01_58;
+		NullCheck(L_47);
+		int32_t L_48;
+		L_48 = List_1_get_Count_mB63183A9151F4345A9DD444A7CBE0D6E03F77C7C_inline(L_47, List_1_get_Count_mB63183A9151F4345A9DD444A7CBE0D6E03F77C7C_RuntimeMethod_var);
+		if ((((int32_t)L_48) <= ((int32_t)0)))
+		{
+			goto IL_0142;
+		}
+	}
+	{
+		// GA_Setup.SetAvailableCustomDimensions01(SettingsGA.CustomDimensions01);
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_49;
+		L_49 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_49);
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_50 = L_49->___CustomDimensions01_58;
+		GA_Setup_SetAvailableCustomDimensions01_m8D79A52D6BD37D804C7D40184E662DCD106C9EDD(L_50, NULL);
+	}
+
+IL_0142:
+	{
+		// if(SettingsGA.CustomDimensions02.Count > 0)
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_51;
+		L_51 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_51);
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_52 = L_51->___CustomDimensions02_59;
+		NullCheck(L_52);
+		int32_t L_53;
+		L_53 = List_1_get_Count_mB63183A9151F4345A9DD444A7CBE0D6E03F77C7C_inline(L_52, List_1_get_Count_mB63183A9151F4345A9DD444A7CBE0D6E03F77C7C_RuntimeMethod_var);
+		if ((((int32_t)L_53) <= ((int32_t)0)))
+		{
+			goto IL_0163;
+		}
+	}
+	{
+		// GA_Setup.SetAvailableCustomDimensions02(SettingsGA.CustomDimensions02);
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_54;
+		L_54 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_54);
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_55 = L_54->___CustomDimensions02_59;
+		GA_Setup_SetAvailableCustomDimensions02_mCBEE994E4321273EB2689027F2C0025C811DD181(L_55, NULL);
+	}
+
+IL_0163:
+	{
+		// if(SettingsGA.CustomDimensions03.Count > 0)
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_56;
+		L_56 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_56);
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_57 = L_56->___CustomDimensions03_60;
+		NullCheck(L_57);
+		int32_t L_58;
+		L_58 = List_1_get_Count_mB63183A9151F4345A9DD444A7CBE0D6E03F77C7C_inline(L_57, List_1_get_Count_mB63183A9151F4345A9DD444A7CBE0D6E03F77C7C_RuntimeMethod_var);
+		if ((((int32_t)L_58) <= ((int32_t)0)))
+		{
+			goto IL_0184;
+		}
+	}
+	{
+		// GA_Setup.SetAvailableCustomDimensions03(SettingsGA.CustomDimensions03);
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_59;
+		L_59 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_59);
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_60 = L_59->___CustomDimensions03_60;
+		GA_Setup_SetAvailableCustomDimensions03_mF8A3983345E1B69D0302BBBBB3CAEB3B69E5CB7F(L_60, NULL);
+	}
+
+IL_0184:
+	{
+		// if(SettingsGA.ResourceItemTypes.Count > 0)
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_61;
+		L_61 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_61);
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_62 = L_61->___ResourceItemTypes_61;
+		NullCheck(L_62);
+		int32_t L_63;
+		L_63 = List_1_get_Count_mB63183A9151F4345A9DD444A7CBE0D6E03F77C7C_inline(L_62, List_1_get_Count_mB63183A9151F4345A9DD444A7CBE0D6E03F77C7C_RuntimeMethod_var);
+		if ((((int32_t)L_63) <= ((int32_t)0)))
+		{
+			goto IL_01a5;
+		}
+	}
+	{
+		// GA_Setup.SetAvailableResourceItemTypes(SettingsGA.ResourceItemTypes);
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_64;
+		L_64 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_64);
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_65 = L_64->___ResourceItemTypes_61;
+		GA_Setup_SetAvailableResourceItemTypes_mD322B78F31694A6FDDD7A3D4DD275C3D36327C05(L_65, NULL);
+	}
+
+IL_01a5:
+	{
+		// if(SettingsGA.ResourceCurrencies.Count > 0)
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_66;
+		L_66 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_66);
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_67 = L_66->___ResourceCurrencies_62;
+		NullCheck(L_67);
+		int32_t L_68;
+		L_68 = List_1_get_Count_mB63183A9151F4345A9DD444A7CBE0D6E03F77C7C_inline(L_67, List_1_get_Count_mB63183A9151F4345A9DD444A7CBE0D6E03F77C7C_RuntimeMethod_var);
+		if ((((int32_t)L_68) <= ((int32_t)0)))
+		{
+			goto IL_01c6;
+		}
+	}
+	{
+		// GA_Setup.SetAvailableResourceCurrencies(SettingsGA.ResourceCurrencies);
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_69;
+		L_69 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_69);
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_70 = L_69->___ResourceCurrencies_62;
+		GA_Setup_SetAvailableResourceCurrencies_m2C6C9CF7AF4A6CF6029787A0BB849CC575AC9418(L_70, NULL);
+	}
+
+IL_01c6:
+	{
+		// if(SettingsGA.UseManualSessionHandling)
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_71;
+		L_71 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_71);
+		bool L_72 = L_71->___UseManualSessionHandling_48;
+		if (!L_72)
+		{
+			goto IL_01d8;
+		}
+	}
+	{
+		// SetEnabledManualSessionHandling(true);
+		GameAnalytics_SetEnabledManualSessionHandling_mFEC606F51130A9FF475AAF9744CB0DC932BFECAA((bool)1, NULL);
+	}
+
+IL_01d8:
+	{
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::Initialize()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_Initialize_m4AB5957E748310FCC114EEA0D245B4C9BAC7051F (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RuntimePlatform_t9A8AAF204603076FCAAECCCC05DA386AEE7BF66E_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Type_t_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral173E9F027A568C97C840160C0E87D77E29898D5C);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* G_B3_0 = NULL;
+	EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* G_B2_0 = NULL;
+	EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* G_B6_0 = NULL;
+	EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* G_B5_0 = NULL;
+	{
+		// InternalInitialize();
+		GameAnalytics_InternalInitialize_m64553926683017D4131B77A3548C6DE7D3DB367E(NULL);
+		// int platformIndex = GetPlatformIndex();
+		int32_t L_0;
+		L_0 = GameAnalytics_GetPlatformIndex_m70BF020DFA32B16EC570D94A1C4B4CA329126112(NULL);
+		V_0 = L_0;
+		// if(platformIndex >= 0)
+		int32_t L_1 = V_0;
+		if ((((int32_t)L_1) < ((int32_t)0)))
+		{
+			goto IL_004b;
+		}
+	}
+	{
+		// GA_Wrapper.Initialize (SettingsGA.GetGameKey (platformIndex), SettingsGA.GetSecretKey (platformIndex));
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_2;
+		L_2 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		int32_t L_3 = V_0;
+		NullCheck(L_2);
+		String_t* L_4;
+		L_4 = Settings_GetGameKey_m44F8716E038EC882CC7B2CF44121071A3E61D6B2(L_2, L_3, NULL);
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_5;
+		L_5 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		int32_t L_6 = V_0;
+		NullCheck(L_5);
+		String_t* L_7;
+		L_7 = Settings_GetSecretKey_m166001BA509BE52B2B7C48B6CA3CC8C3F63F7B94(L_5, L_6, NULL);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_Initialize_mB24C51151B599B8290D6BB7363A7CEB40D391CF4(L_4, L_7, NULL);
+		// GameAnalytics._hasInitializeBeenCalled = true;
+		((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____hasInitializeBeenCalled_6 = (bool)1;
+		// onInitialize?.Invoke(typeof(GameAnalytics), true);
+		EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* L_8 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->___onInitialize_7;
+		EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* L_9 = L_8;
+		G_B2_0 = L_9;
+		if (L_9)
+		{
+			G_B3_0 = L_9;
+			goto IL_003a;
+		}
+	}
+	{
+		return;
+	}
+
+IL_003a:
+	{
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_10 = { reinterpret_cast<intptr_t> (GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_0_0_0_var) };
+		il2cpp_codegen_runtime_class_init_inline(Type_t_il2cpp_TypeInfo_var);
+		Type_t* L_11;
+		L_11 = Type_GetTypeFromHandle_m2570A2A5B32A5E9D9F0F38B37459DA18736C823E(L_10, NULL);
+		NullCheck(G_B3_0);
+		EventHandler_1_Invoke_m680AF98DA8F16DD6E710334925D78952FEF469BA_inline(G_B3_0, L_11, (bool)1, NULL);
+		return;
+	}
+
+IL_004b:
+	{
+		// GameAnalytics._hasInitializeBeenCalled = true;
+		((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____hasInitializeBeenCalled_6 = (bool)1;
+		// Debug.LogWarning("GameAnalytics: Unsupported platform (events will not be sent in editor; or missing platform in settings): " + Application.platform);
+		int32_t L_12;
+		L_12 = Application_get_platform_m1AB34E71D9885B120F6021EB2B11DCB28CD6008D(NULL);
+		V_1 = L_12;
+		Il2CppFakeBox<int32_t> L_13(RuntimePlatform_t9A8AAF204603076FCAAECCCC05DA386AEE7BF66E_il2cpp_TypeInfo_var, (&V_1));
+		String_t* L_14;
+		L_14 = Enum_ToString_m946B0B83C4470457D0FF555D862022C72BB55741((Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2*)(&L_13), NULL);
+		String_t* L_15;
+		L_15 = String_Concat_mAF2CE02CC0CB7460753D0A1A91CCF2B1E9804C5D(_stringLiteral173E9F027A568C97C840160C0E87D77E29898D5C, L_14, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogWarning_mEF15C6B17CE4E1FA7E379CDB82CE40FCD89A3F28(L_15, NULL);
+		// onInitialize?.Invoke(typeof(GameAnalytics), false);
+		EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* L_16 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->___onInitialize_7;
+		EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* L_17 = L_16;
+		G_B5_0 = L_17;
+		if (L_17)
+		{
+			G_B6_0 = L_17;
+			goto IL_007d;
+		}
+	}
+	{
+		return;
+	}
+
+IL_007d:
+	{
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_18 = { reinterpret_cast<intptr_t> (GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_0_0_0_var) };
+		il2cpp_codegen_runtime_class_init_inline(Type_t_il2cpp_TypeInfo_var);
+		Type_t* L_19;
+		L_19 = Type_GetTypeFromHandle_m2570A2A5B32A5E9D9F0F38B37459DA18736C823E(L_18, NULL);
+		NullCheck(G_B6_0);
+		EventHandler_1_Invoke_m680AF98DA8F16DD6E710334925D78952FEF469BA_inline(G_B6_0, L_19, (bool)0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::NewBusinessEvent(System.String,System.Int32,System.String,System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_NewBusinessEvent_m8E3F7315C5134C5EA0D2772EE09FCF50C0003FC7 (String_t* ___currency0, int32_t ___amount1, String_t* ___itemType2, String_t* ___itemId3, String_t* ___cartType4, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if(!GameAnalytics._hasInitializeBeenCalled)
+		bool L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____hasInitializeBeenCalled_6;
+		if (L_0)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		// Debug.LogError("GameAnalytics: REMEMBER THE SDK NEEDS TO BE MANUALLY INITIALIZED NOW");
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogError_m059825802BB6AF7EA9693FEBEEB0D85F59A3E38E(_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8, NULL);
+		// return;
+		return;
+	}
+
+IL_0012:
+	{
+		// GA_Business.NewEvent(currency, amount, itemType, itemId, cartType, null, false);
+		String_t* L_1 = ___currency0;
+		int32_t L_2 = ___amount1;
+		String_t* L_3 = ___itemType2;
+		String_t* L_4 = ___itemId3;
+		String_t* L_5 = ___cartType4;
+		GA_Business_NewEvent_m17EBA335543795E528B0E370C5F973DF8769FBC3(L_1, L_2, L_3, L_4, L_5, (RuntimeObject*)NULL, (bool)0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::NewBusinessEvent(System.String,System.Int32,System.String,System.String,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_NewBusinessEvent_mD73F6F51C080FF5E1C4F5F7DB372B3AA19893A4C (String_t* ___currency0, int32_t ___amount1, String_t* ___itemType2, String_t* ___itemId3, String_t* ___cartType4, RuntimeObject* ___customFields5, bool ___mergeFields6, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if(!GameAnalytics._hasInitializeBeenCalled)
+		bool L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____hasInitializeBeenCalled_6;
+		if (L_0)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		// Debug.LogError("GameAnalytics: REMEMBER THE SDK NEEDS TO BE MANUALLY INITIALIZED NOW");
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogError_m059825802BB6AF7EA9693FEBEEB0D85F59A3E38E(_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8, NULL);
+		// return;
+		return;
+	}
+
+IL_0012:
+	{
+		// GA_Business.NewEvent(currency, amount, itemType, itemId, cartType, customFields, mergeFields);
+		String_t* L_1 = ___currency0;
+		int32_t L_2 = ___amount1;
+		String_t* L_3 = ___itemType2;
+		String_t* L_4 = ___itemId3;
+		String_t* L_5 = ___cartType4;
+		RuntimeObject* L_6 = ___customFields5;
+		bool L_7 = ___mergeFields6;
+		GA_Business_NewEvent_m17EBA335543795E528B0E370C5F973DF8769FBC3(L_1, L_2, L_3, L_4, L_5, L_6, L_7, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::NewBusinessEventGooglePlay(System.String,System.Int32,System.String,System.String,System.String,System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_NewBusinessEventGooglePlay_mC324E2C1C0463A000C83B82F036B43B299E28FC3 (String_t* ___currency0, int32_t ___amount1, String_t* ___itemType2, String_t* ___itemId3, String_t* ___cartType4, String_t* ___receipt5, String_t* ___signature6, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if(!GameAnalytics._hasInitializeBeenCalled)
+		bool L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____hasInitializeBeenCalled_6;
+		if (L_0)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		// Debug.LogError("GameAnalytics: REMEMBER THE SDK NEEDS TO BE MANUALLY INITIALIZED NOW");
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogError_m059825802BB6AF7EA9693FEBEEB0D85F59A3E38E(_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8, NULL);
+		// return;
+		return;
+	}
+
+IL_0012:
+	{
+		// GA_Business.NewEventGooglePlay(currency, amount, itemType, itemId, cartType, receipt, signature, null, false);
+		String_t* L_1 = ___currency0;
+		int32_t L_2 = ___amount1;
+		String_t* L_3 = ___itemType2;
+		String_t* L_4 = ___itemId3;
+		String_t* L_5 = ___cartType4;
+		String_t* L_6 = ___receipt5;
+		String_t* L_7 = ___signature6;
+		GA_Business_NewEventGooglePlay_m7380EC72317BE8961A577321AD4641A20A3A023C(L_1, L_2, L_3, L_4, L_5, L_6, L_7, (RuntimeObject*)NULL, (bool)0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::NewBusinessEventGooglePlay(System.String,System.Int32,System.String,System.String,System.String,System.String,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_NewBusinessEventGooglePlay_m10B4CC28628F0769226B8870C9709D0E8F19190A (String_t* ___currency0, int32_t ___amount1, String_t* ___itemType2, String_t* ___itemId3, String_t* ___cartType4, String_t* ___receipt5, String_t* ___signature6, RuntimeObject* ___customFields7, bool ___mergeFields8, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if (!GameAnalytics._hasInitializeBeenCalled)
+		bool L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____hasInitializeBeenCalled_6;
+		if (L_0)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		// Debug.LogError("GameAnalytics: REMEMBER THE SDK NEEDS TO BE MANUALLY INITIALIZED NOW");
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogError_m059825802BB6AF7EA9693FEBEEB0D85F59A3E38E(_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8, NULL);
+		// return;
+		return;
+	}
+
+IL_0012:
+	{
+		// GA_Business.NewEventGooglePlay(currency, amount, itemType, itemId, cartType, receipt, signature, customFields, mergeFields);
+		String_t* L_1 = ___currency0;
+		int32_t L_2 = ___amount1;
+		String_t* L_3 = ___itemType2;
+		String_t* L_4 = ___itemId3;
+		String_t* L_5 = ___cartType4;
+		String_t* L_6 = ___receipt5;
+		String_t* L_7 = ___signature6;
+		RuntimeObject* L_8 = ___customFields7;
+		bool L_9 = ___mergeFields8;
+		GA_Business_NewEventGooglePlay_m7380EC72317BE8961A577321AD4641A20A3A023C(L_1, L_2, L_3, L_4, L_5, L_6, L_7, L_8, L_9, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::NewDesignEvent(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_NewDesignEvent_m1F96D2B91EC48CC21F85163570271C34AA8A7CCB (String_t* ___eventName0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if(!GameAnalytics._hasInitializeBeenCalled)
+		bool L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____hasInitializeBeenCalled_6;
+		if (L_0)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		// Debug.LogError("GameAnalytics: REMEMBER THE SDK NEEDS TO BE MANUALLY INITIALIZED NOW");
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogError_m059825802BB6AF7EA9693FEBEEB0D85F59A3E38E(_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8, NULL);
+		// return;
+		return;
+	}
+
+IL_0012:
+	{
+		// GA_Design.NewEvent(eventName, null, false);
+		String_t* L_1 = ___eventName0;
+		GA_Design_NewEvent_m68CF4001CCBFB75E66A72002F037309EE1B54353(L_1, (RuntimeObject*)NULL, (bool)0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::NewDesignEvent(System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_NewDesignEvent_m302DBD7EA0B6BD4AE7DE0CC4A4FA9D86C9491FAA (String_t* ___eventName0, RuntimeObject* ___customFields1, bool ___mergeFields2, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if (!GameAnalytics._hasInitializeBeenCalled)
+		bool L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____hasInitializeBeenCalled_6;
+		if (L_0)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		// Debug.LogError("GameAnalytics: REMEMBER THE SDK NEEDS TO BE MANUALLY INITIALIZED NOW");
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogError_m059825802BB6AF7EA9693FEBEEB0D85F59A3E38E(_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8, NULL);
+		// return;
+		return;
+	}
+
+IL_0012:
+	{
+		// GA_Design.NewEvent(eventName, customFields, mergeFields);
+		String_t* L_1 = ___eventName0;
+		RuntimeObject* L_2 = ___customFields1;
+		bool L_3 = ___mergeFields2;
+		GA_Design_NewEvent_m68CF4001CCBFB75E66A72002F037309EE1B54353(L_1, L_2, L_3, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::NewDesignEvent(System.String,System.Single)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_NewDesignEvent_mA9CDF95675A5868924040D1785F9C8FD01371072 (String_t* ___eventName0, float ___eventValue1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if(!GameAnalytics._hasInitializeBeenCalled)
+		bool L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____hasInitializeBeenCalled_6;
+		if (L_0)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		// Debug.LogError("GameAnalytics: REMEMBER THE SDK NEEDS TO BE MANUALLY INITIALIZED NOW");
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogError_m059825802BB6AF7EA9693FEBEEB0D85F59A3E38E(_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8, NULL);
+		// return;
+		return;
+	}
+
+IL_0012:
+	{
+		// GA_Design.NewEvent(eventName, eventValue, null, false);
+		String_t* L_1 = ___eventName0;
+		float L_2 = ___eventValue1;
+		GA_Design_NewEvent_mB8BC77008BA62892ACBDDD1586D7611366BCDC95(L_1, L_2, (RuntimeObject*)NULL, (bool)0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::NewDesignEvent(System.String,System.Single,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_NewDesignEvent_mFF2497D80440F6A25AAC6D3852F06A5A5596F9B8 (String_t* ___eventName0, float ___eventValue1, RuntimeObject* ___customFields2, bool ___mergeFields3, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if (!GameAnalytics._hasInitializeBeenCalled)
+		bool L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____hasInitializeBeenCalled_6;
+		if (L_0)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		// Debug.LogError("GameAnalytics: REMEMBER THE SDK NEEDS TO BE MANUALLY INITIALIZED NOW");
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogError_m059825802BB6AF7EA9693FEBEEB0D85F59A3E38E(_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8, NULL);
+		// return;
+		return;
+	}
+
+IL_0012:
+	{
+		// GA_Design.NewEvent(eventName, eventValue, customFields, mergeFields);
+		String_t* L_1 = ___eventName0;
+		float L_2 = ___eventValue1;
+		RuntimeObject* L_3 = ___customFields2;
+		bool L_4 = ___mergeFields3;
+		GA_Design_NewEvent_mB8BC77008BA62892ACBDDD1586D7611366BCDC95(L_1, L_2, L_3, L_4, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::NewProgressionEvent(GameAnalyticsSDK.GAProgressionStatus,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_NewProgressionEvent_m800A34C7818169CF5769227C5D76AF328D6B5CD7 (int32_t ___progressionStatus0, String_t* ___progression011, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if(!GameAnalytics._hasInitializeBeenCalled)
+		bool L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____hasInitializeBeenCalled_6;
+		if (L_0)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		// Debug.LogError("GameAnalytics: REMEMBER THE SDK NEEDS TO BE MANUALLY INITIALIZED NOW");
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogError_m059825802BB6AF7EA9693FEBEEB0D85F59A3E38E(_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8, NULL);
+		// return;
+		return;
+	}
+
+IL_0012:
+	{
+		// GA_Progression.NewEvent(progressionStatus, progression01, null, false);
+		int32_t L_1 = ___progressionStatus0;
+		String_t* L_2 = ___progression011;
+		GA_Progression_NewEvent_m05222480830500E489615CC8805A86E39CB9A16A(L_1, L_2, (RuntimeObject*)NULL, (bool)0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::NewProgressionEvent(GameAnalyticsSDK.GAProgressionStatus,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_NewProgressionEvent_m3C510BAD5251AD39E570B54E737C1A29534CF08D (int32_t ___progressionStatus0, String_t* ___progression011, RuntimeObject* ___customFields2, bool ___mergeFields3, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if (!GameAnalytics._hasInitializeBeenCalled)
+		bool L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____hasInitializeBeenCalled_6;
+		if (L_0)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		// Debug.LogError("GameAnalytics: REMEMBER THE SDK NEEDS TO BE MANUALLY INITIALIZED NOW");
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogError_m059825802BB6AF7EA9693FEBEEB0D85F59A3E38E(_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8, NULL);
+		// return;
+		return;
+	}
+
+IL_0012:
+	{
+		// GA_Progression.NewEvent(progressionStatus, progression01, customFields, mergeFields);
+		int32_t L_1 = ___progressionStatus0;
+		String_t* L_2 = ___progression011;
+		RuntimeObject* L_3 = ___customFields2;
+		bool L_4 = ___mergeFields3;
+		GA_Progression_NewEvent_m05222480830500E489615CC8805A86E39CB9A16A(L_1, L_2, L_3, L_4, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::NewProgressionEvent(GameAnalyticsSDK.GAProgressionStatus,System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_NewProgressionEvent_m2B0CC9F3A11F8850D6CFBE9AB832E2D157E6D71C (int32_t ___progressionStatus0, String_t* ___progression011, String_t* ___progression022, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if(!GameAnalytics._hasInitializeBeenCalled)
+		bool L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____hasInitializeBeenCalled_6;
+		if (L_0)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		// Debug.LogError("GameAnalytics: REMEMBER THE SDK NEEDS TO BE MANUALLY INITIALIZED NOW");
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogError_m059825802BB6AF7EA9693FEBEEB0D85F59A3E38E(_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8, NULL);
+		// return;
+		return;
+	}
+
+IL_0012:
+	{
+		// GA_Progression.NewEvent(progressionStatus, progression01, progression02, null, false);
+		int32_t L_1 = ___progressionStatus0;
+		String_t* L_2 = ___progression011;
+		String_t* L_3 = ___progression022;
+		GA_Progression_NewEvent_m677BDA66DA0A2F552A445AB1B7175348508C11DF(L_1, L_2, L_3, (RuntimeObject*)NULL, (bool)0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::NewProgressionEvent(GameAnalyticsSDK.GAProgressionStatus,System.String,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_NewProgressionEvent_mC9E50B609B7036BA6F768EDB4BA4FBD358738655 (int32_t ___progressionStatus0, String_t* ___progression011, String_t* ___progression022, RuntimeObject* ___customFields3, bool ___mergeFields4, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if (!GameAnalytics._hasInitializeBeenCalled)
+		bool L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____hasInitializeBeenCalled_6;
+		if (L_0)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		// Debug.LogError("GameAnalytics: REMEMBER THE SDK NEEDS TO BE MANUALLY INITIALIZED NOW");
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogError_m059825802BB6AF7EA9693FEBEEB0D85F59A3E38E(_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8, NULL);
+		// return;
+		return;
+	}
+
+IL_0012:
+	{
+		// GA_Progression.NewEvent(progressionStatus, progression01, progression02, customFields, mergeFields);
+		int32_t L_1 = ___progressionStatus0;
+		String_t* L_2 = ___progression011;
+		String_t* L_3 = ___progression022;
+		RuntimeObject* L_4 = ___customFields3;
+		bool L_5 = ___mergeFields4;
+		GA_Progression_NewEvent_m677BDA66DA0A2F552A445AB1B7175348508C11DF(L_1, L_2, L_3, L_4, L_5, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::NewProgressionEvent(GameAnalyticsSDK.GAProgressionStatus,System.String,System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_NewProgressionEvent_m65A3C39C05F5057395094862D66A65CBB3C44A63 (int32_t ___progressionStatus0, String_t* ___progression011, String_t* ___progression022, String_t* ___progression033, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if(!GameAnalytics._hasInitializeBeenCalled)
+		bool L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____hasInitializeBeenCalled_6;
+		if (L_0)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		// Debug.LogError("GameAnalytics: REMEMBER THE SDK NEEDS TO BE MANUALLY INITIALIZED NOW");
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogError_m059825802BB6AF7EA9693FEBEEB0D85F59A3E38E(_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8, NULL);
+		// return;
+		return;
+	}
+
+IL_0012:
+	{
+		// GA_Progression.NewEvent(progressionStatus, progression01, progression02, progression03, null, false);
+		int32_t L_1 = ___progressionStatus0;
+		String_t* L_2 = ___progression011;
+		String_t* L_3 = ___progression022;
+		String_t* L_4 = ___progression033;
+		GA_Progression_NewEvent_m34454CC19E3CD8CD66A30FF3554FB48F29190CEA(L_1, L_2, L_3, L_4, (RuntimeObject*)NULL, (bool)0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::NewProgressionEvent(GameAnalyticsSDK.GAProgressionStatus,System.String,System.String,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_NewProgressionEvent_m4F23805D885DA65BA8FBDDEEDA8546714DFA88C7 (int32_t ___progressionStatus0, String_t* ___progression011, String_t* ___progression022, String_t* ___progression033, RuntimeObject* ___customFields4, bool ___mergeFields5, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if (!GameAnalytics._hasInitializeBeenCalled)
+		bool L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____hasInitializeBeenCalled_6;
+		if (L_0)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		// Debug.LogError("GameAnalytics: REMEMBER THE SDK NEEDS TO BE MANUALLY INITIALIZED NOW");
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogError_m059825802BB6AF7EA9693FEBEEB0D85F59A3E38E(_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8, NULL);
+		// return;
+		return;
+	}
+
+IL_0012:
+	{
+		// GA_Progression.NewEvent(progressionStatus, progression01, progression02, progression03, customFields, mergeFields);
+		int32_t L_1 = ___progressionStatus0;
+		String_t* L_2 = ___progression011;
+		String_t* L_3 = ___progression022;
+		String_t* L_4 = ___progression033;
+		RuntimeObject* L_5 = ___customFields4;
+		bool L_6 = ___mergeFields5;
+		GA_Progression_NewEvent_m34454CC19E3CD8CD66A30FF3554FB48F29190CEA(L_1, L_2, L_3, L_4, L_5, L_6, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::NewProgressionEvent(GameAnalyticsSDK.GAProgressionStatus,System.String,System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_NewProgressionEvent_m253FA12AA0284644283B6B20919D06961D049E40 (int32_t ___progressionStatus0, String_t* ___progression011, int32_t ___score2, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if(!GameAnalytics._hasInitializeBeenCalled)
+		bool L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____hasInitializeBeenCalled_6;
+		if (L_0)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		// Debug.LogError("GameAnalytics: REMEMBER THE SDK NEEDS TO BE MANUALLY INITIALIZED NOW");
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogError_m059825802BB6AF7EA9693FEBEEB0D85F59A3E38E(_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8, NULL);
+		// return;
+		return;
+	}
+
+IL_0012:
+	{
+		// GA_Progression.NewEvent(progressionStatus, progression01, score, null, false);
+		int32_t L_1 = ___progressionStatus0;
+		String_t* L_2 = ___progression011;
+		int32_t L_3 = ___score2;
+		GA_Progression_NewEvent_m42EE44E39EDE3EF6252E3FF2DB39717B192D5177(L_1, L_2, L_3, (RuntimeObject*)NULL, (bool)0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::NewProgressionEvent(GameAnalyticsSDK.GAProgressionStatus,System.String,System.Int32,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_NewProgressionEvent_mF0B065BD5411314373235B0642A16283DD9C593F (int32_t ___progressionStatus0, String_t* ___progression011, int32_t ___score2, RuntimeObject* ___customFields3, bool ___mergeFields4, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if (!GameAnalytics._hasInitializeBeenCalled)
+		bool L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____hasInitializeBeenCalled_6;
+		if (L_0)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		// Debug.LogError("GameAnalytics: REMEMBER THE SDK NEEDS TO BE MANUALLY INITIALIZED NOW");
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogError_m059825802BB6AF7EA9693FEBEEB0D85F59A3E38E(_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8, NULL);
+		// return;
+		return;
+	}
+
+IL_0012:
+	{
+		// GA_Progression.NewEvent(progressionStatus, progression01, score, customFields, mergeFields);
+		int32_t L_1 = ___progressionStatus0;
+		String_t* L_2 = ___progression011;
+		int32_t L_3 = ___score2;
+		RuntimeObject* L_4 = ___customFields3;
+		bool L_5 = ___mergeFields4;
+		GA_Progression_NewEvent_m42EE44E39EDE3EF6252E3FF2DB39717B192D5177(L_1, L_2, L_3, L_4, L_5, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::NewProgressionEvent(GameAnalyticsSDK.GAProgressionStatus,System.String,System.String,System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_NewProgressionEvent_m7421DDC5F3B027FED8CC8CF5842513E24C8FEE09 (int32_t ___progressionStatus0, String_t* ___progression011, String_t* ___progression022, int32_t ___score3, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if(!GameAnalytics._hasInitializeBeenCalled)
+		bool L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____hasInitializeBeenCalled_6;
+		if (L_0)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		// Debug.LogError("GameAnalytics: REMEMBER THE SDK NEEDS TO BE MANUALLY INITIALIZED NOW");
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogError_m059825802BB6AF7EA9693FEBEEB0D85F59A3E38E(_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8, NULL);
+		// return;
+		return;
+	}
+
+IL_0012:
+	{
+		// GA_Progression.NewEvent(progressionStatus, progression01, progression02, score, null, false);
+		int32_t L_1 = ___progressionStatus0;
+		String_t* L_2 = ___progression011;
+		String_t* L_3 = ___progression022;
+		int32_t L_4 = ___score3;
+		GA_Progression_NewEvent_mBCF992E77D428E5ABB3031C3611C24C10048982B(L_1, L_2, L_3, L_4, (RuntimeObject*)NULL, (bool)0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::NewProgressionEvent(GameAnalyticsSDK.GAProgressionStatus,System.String,System.String,System.Int32,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_NewProgressionEvent_m1329611C6805E967E58CD99C822395755515C4A1 (int32_t ___progressionStatus0, String_t* ___progression011, String_t* ___progression022, int32_t ___score3, RuntimeObject* ___customFields4, bool ___mergeFields5, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if (!GameAnalytics._hasInitializeBeenCalled)
+		bool L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____hasInitializeBeenCalled_6;
+		if (L_0)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		// Debug.LogError("GameAnalytics: REMEMBER THE SDK NEEDS TO BE MANUALLY INITIALIZED NOW");
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogError_m059825802BB6AF7EA9693FEBEEB0D85F59A3E38E(_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8, NULL);
+		// return;
+		return;
+	}
+
+IL_0012:
+	{
+		// GA_Progression.NewEvent(progressionStatus, progression01, progression02, score, customFields, mergeFields);
+		int32_t L_1 = ___progressionStatus0;
+		String_t* L_2 = ___progression011;
+		String_t* L_3 = ___progression022;
+		int32_t L_4 = ___score3;
+		RuntimeObject* L_5 = ___customFields4;
+		bool L_6 = ___mergeFields5;
+		GA_Progression_NewEvent_mBCF992E77D428E5ABB3031C3611C24C10048982B(L_1, L_2, L_3, L_4, L_5, L_6, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::NewProgressionEvent(GameAnalyticsSDK.GAProgressionStatus,System.String,System.String,System.String,System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_NewProgressionEvent_mC8F9FBF691DB7663E7AA6FA7F47504524E7309DA (int32_t ___progressionStatus0, String_t* ___progression011, String_t* ___progression022, String_t* ___progression033, int32_t ___score4, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if(!GameAnalytics._hasInitializeBeenCalled)
+		bool L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____hasInitializeBeenCalled_6;
+		if (L_0)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		// Debug.LogError("GameAnalytics: REMEMBER THE SDK NEEDS TO BE MANUALLY INITIALIZED NOW");
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogError_m059825802BB6AF7EA9693FEBEEB0D85F59A3E38E(_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8, NULL);
+		// return;
+		return;
+	}
+
+IL_0012:
+	{
+		// GA_Progression.NewEvent(progressionStatus, progression01, progression02, progression03, score, null, false);
+		int32_t L_1 = ___progressionStatus0;
+		String_t* L_2 = ___progression011;
+		String_t* L_3 = ___progression022;
+		String_t* L_4 = ___progression033;
+		int32_t L_5 = ___score4;
+		GA_Progression_NewEvent_mBC0B43D5AF81D541EAA19D98140E188CFBD2D7A1(L_1, L_2, L_3, L_4, L_5, (RuntimeObject*)NULL, (bool)0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::NewProgressionEvent(GameAnalyticsSDK.GAProgressionStatus,System.String,System.String,System.String,System.Int32,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_NewProgressionEvent_m311C2D83D1F4FF8344CCEDFD31691FAEF174AF6D (int32_t ___progressionStatus0, String_t* ___progression011, String_t* ___progression022, String_t* ___progression033, int32_t ___score4, RuntimeObject* ___customFields5, bool ___mergeFields6, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if (!GameAnalytics._hasInitializeBeenCalled)
+		bool L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____hasInitializeBeenCalled_6;
+		if (L_0)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		// Debug.LogError("GameAnalytics: REMEMBER THE SDK NEEDS TO BE MANUALLY INITIALIZED NOW");
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogError_m059825802BB6AF7EA9693FEBEEB0D85F59A3E38E(_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8, NULL);
+		// return;
+		return;
+	}
+
+IL_0012:
+	{
+		// GA_Progression.NewEvent(progressionStatus, progression01, progression02, progression03, score, customFields, mergeFields);
+		int32_t L_1 = ___progressionStatus0;
+		String_t* L_2 = ___progression011;
+		String_t* L_3 = ___progression022;
+		String_t* L_4 = ___progression033;
+		int32_t L_5 = ___score4;
+		RuntimeObject* L_6 = ___customFields5;
+		bool L_7 = ___mergeFields6;
+		GA_Progression_NewEvent_mBC0B43D5AF81D541EAA19D98140E188CFBD2D7A1(L_1, L_2, L_3, L_4, L_5, L_6, L_7, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::NewResourceEvent(GameAnalyticsSDK.GAResourceFlowType,System.String,System.Single,System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_NewResourceEvent_mC559BA937733CE56234762C18C258E6045632DEB (int32_t ___flowType0, String_t* ___currency1, float ___amount2, String_t* ___itemType3, String_t* ___itemId4, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if(!GameAnalytics._hasInitializeBeenCalled)
+		bool L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____hasInitializeBeenCalled_6;
+		if (L_0)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		// Debug.LogError("GameAnalytics: REMEMBER THE SDK NEEDS TO BE MANUALLY INITIALIZED NOW");
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogError_m059825802BB6AF7EA9693FEBEEB0D85F59A3E38E(_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8, NULL);
+		// return;
+		return;
+	}
+
+IL_0012:
+	{
+		// GA_Resource.NewEvent(flowType, currency, amount, itemType, itemId, null, false);
+		int32_t L_1 = ___flowType0;
+		String_t* L_2 = ___currency1;
+		float L_3 = ___amount2;
+		String_t* L_4 = ___itemType3;
+		String_t* L_5 = ___itemId4;
+		GA_Resource_NewEvent_m93298CE436EA6DD3E3671FB513EED3003638181A(L_1, L_2, L_3, L_4, L_5, (RuntimeObject*)NULL, (bool)0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::NewResourceEvent(GameAnalyticsSDK.GAResourceFlowType,System.String,System.Single,System.String,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_NewResourceEvent_m51E57F28354AFA19578A05AA2CDAFFBCCE8FCEE3 (int32_t ___flowType0, String_t* ___currency1, float ___amount2, String_t* ___itemType3, String_t* ___itemId4, RuntimeObject* ___customFields5, bool ___mergeFields6, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if (!GameAnalytics._hasInitializeBeenCalled)
+		bool L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____hasInitializeBeenCalled_6;
+		if (L_0)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		// Debug.LogError("GameAnalytics: REMEMBER THE SDK NEEDS TO BE MANUALLY INITIALIZED NOW");
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogError_m059825802BB6AF7EA9693FEBEEB0D85F59A3E38E(_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8, NULL);
+		// return;
+		return;
+	}
+
+IL_0012:
+	{
+		// GA_Resource.NewEvent(flowType, currency, amount, itemType, itemId, customFields, mergeFields);
+		int32_t L_1 = ___flowType0;
+		String_t* L_2 = ___currency1;
+		float L_3 = ___amount2;
+		String_t* L_4 = ___itemType3;
+		String_t* L_5 = ___itemId4;
+		RuntimeObject* L_6 = ___customFields5;
+		bool L_7 = ___mergeFields6;
+		GA_Resource_NewEvent_m93298CE436EA6DD3E3671FB513EED3003638181A(L_1, L_2, L_3, L_4, L_5, L_6, L_7, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::NewErrorEvent(GameAnalyticsSDK.GAErrorSeverity,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_NewErrorEvent_m88291FBFA9D554CCBD0A9700E84C70756C693E10 (int32_t ___severity0, String_t* ___message1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if(!GameAnalytics._hasInitializeBeenCalled)
+		bool L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____hasInitializeBeenCalled_6;
+		if (L_0)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		// Debug.LogError("GameAnalytics: REMEMBER THE SDK NEEDS TO BE MANUALLY INITIALIZED NOW");
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogError_m059825802BB6AF7EA9693FEBEEB0D85F59A3E38E(_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8, NULL);
+		// return;
+		return;
+	}
+
+IL_0012:
+	{
+		// GA_Error.NewEvent(severity, message, null, false);
+		int32_t L_1 = ___severity0;
+		String_t* L_2 = ___message1;
+		GA_Error_NewEvent_m2380FC7E34668A91C3D75177E4F89A025CB82F35(L_1, L_2, (RuntimeObject*)NULL, (bool)0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::NewErrorEvent(GameAnalyticsSDK.GAErrorSeverity,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_NewErrorEvent_m0E979F64268955B9FF3B70C22C059E0F629CFA55 (int32_t ___severity0, String_t* ___message1, RuntimeObject* ___customFields2, bool ___mergeFields3, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if (!GameAnalytics._hasInitializeBeenCalled)
+		bool L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____hasInitializeBeenCalled_6;
+		if (L_0)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		// Debug.LogError("GameAnalytics: REMEMBER THE SDK NEEDS TO BE MANUALLY INITIALIZED NOW");
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogError_m059825802BB6AF7EA9693FEBEEB0D85F59A3E38E(_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8, NULL);
+		// return;
+		return;
+	}
+
+IL_0012:
+	{
+		// GA_Error.NewEvent(severity, message, customFields, mergeFields);
+		int32_t L_1 = ___severity0;
+		String_t* L_2 = ___message1;
+		RuntimeObject* L_3 = ___customFields2;
+		bool L_4 = ___mergeFields3;
+		GA_Error_NewEvent_m2380FC7E34668A91C3D75177E4F89A025CB82F35(L_1, L_2, L_3, L_4, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::NewAdEvent(GameAnalyticsSDK.GAAdAction,GameAnalyticsSDK.GAAdType,System.String,System.String,System.Int64)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_NewAdEvent_mE2E4D4B0DDE45EF1E317F5D4D873ABBFE98ECBA4 (int32_t ___adAction0, int32_t ___adType1, String_t* ___adSdkName2, String_t* ___adPlacement3, int64_t ___duration4, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if(!GameAnalytics._hasInitializeBeenCalled)
+		bool L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____hasInitializeBeenCalled_6;
+		if (L_0)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		// Debug.LogError("GameAnalytics: REMEMBER THE SDK NEEDS TO BE MANUALLY INITIALIZED NOW");
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogError_m059825802BB6AF7EA9693FEBEEB0D85F59A3E38E(_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8, NULL);
+		// return;
+		return;
+	}
+
+IL_0012:
+	{
+		// GA_Ads.NewEvent(adAction, adType, adSdkName, adPlacement, duration, null, false);
+		int32_t L_1 = ___adAction0;
+		int32_t L_2 = ___adType1;
+		String_t* L_3 = ___adSdkName2;
+		String_t* L_4 = ___adPlacement3;
+		int64_t L_5 = ___duration4;
+		GA_Ads_NewEvent_m0929EE313D36A51C476677930FFC84D97451AEEE(L_1, L_2, L_3, L_4, L_5, (RuntimeObject*)NULL, (bool)0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::NewAdEvent(GameAnalyticsSDK.GAAdAction,GameAnalyticsSDK.GAAdType,System.String,System.String,System.Int64,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_NewAdEvent_m5C5198D5AA165B1FC5FEE684733B33D71011A6D7 (int32_t ___adAction0, int32_t ___adType1, String_t* ___adSdkName2, String_t* ___adPlacement3, int64_t ___duration4, RuntimeObject* ___customFields5, bool ___mergeFields6, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if (!GameAnalytics._hasInitializeBeenCalled)
+		bool L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____hasInitializeBeenCalled_6;
+		if (L_0)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		// Debug.LogError("GameAnalytics: REMEMBER THE SDK NEEDS TO BE MANUALLY INITIALIZED NOW");
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogError_m059825802BB6AF7EA9693FEBEEB0D85F59A3E38E(_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8, NULL);
+		// return;
+		return;
+	}
+
+IL_0012:
+	{
+		// GA_Ads.NewEvent(adAction, adType, adSdkName, adPlacement, duration, customFields, mergeFields);
+		int32_t L_1 = ___adAction0;
+		int32_t L_2 = ___adType1;
+		String_t* L_3 = ___adSdkName2;
+		String_t* L_4 = ___adPlacement3;
+		int64_t L_5 = ___duration4;
+		RuntimeObject* L_6 = ___customFields5;
+		bool L_7 = ___mergeFields6;
+		GA_Ads_NewEvent_m0929EE313D36A51C476677930FFC84D97451AEEE(L_1, L_2, L_3, L_4, L_5, L_6, L_7, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::NewAdEvent(GameAnalyticsSDK.GAAdAction,GameAnalyticsSDK.GAAdType,System.String,System.String,GameAnalyticsSDK.GAAdError)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_NewAdEvent_m6574B3959E8992F22B932E67085CAC17B7DBDC14 (int32_t ___adAction0, int32_t ___adType1, String_t* ___adSdkName2, String_t* ___adPlacement3, int32_t ___noAdReason4, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if (!GameAnalytics._hasInitializeBeenCalled)
+		bool L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____hasInitializeBeenCalled_6;
+		if (L_0)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		// Debug.LogError("GameAnalytics: REMEMBER THE SDK NEEDS TO BE MANUALLY INITIALIZED NOW");
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogError_m059825802BB6AF7EA9693FEBEEB0D85F59A3E38E(_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8, NULL);
+		// return;
+		return;
+	}
+
+IL_0012:
+	{
+		// GA_Ads.NewEvent(adAction, adType, adSdkName, adPlacement, noAdReason, null, false);
+		int32_t L_1 = ___adAction0;
+		int32_t L_2 = ___adType1;
+		String_t* L_3 = ___adSdkName2;
+		String_t* L_4 = ___adPlacement3;
+		int32_t L_5 = ___noAdReason4;
+		GA_Ads_NewEvent_m34F285F7F743E79446423041C7C4014D98BB890F(L_1, L_2, L_3, L_4, L_5, (RuntimeObject*)NULL, (bool)0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::NewAdEvent(GameAnalyticsSDK.GAAdAction,GameAnalyticsSDK.GAAdType,System.String,System.String,GameAnalyticsSDK.GAAdError,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_NewAdEvent_m226B8535B9086FA45ACA897D440D8254497AAEA1 (int32_t ___adAction0, int32_t ___adType1, String_t* ___adSdkName2, String_t* ___adPlacement3, int32_t ___noAdReason4, RuntimeObject* ___customFields5, bool ___mergeFields6, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if (!GameAnalytics._hasInitializeBeenCalled)
+		bool L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____hasInitializeBeenCalled_6;
+		if (L_0)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		// Debug.LogError("GameAnalytics: REMEMBER THE SDK NEEDS TO BE MANUALLY INITIALIZED NOW");
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogError_m059825802BB6AF7EA9693FEBEEB0D85F59A3E38E(_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8, NULL);
+		// return;
+		return;
+	}
+
+IL_0012:
+	{
+		// GA_Ads.NewEvent(adAction, adType, adSdkName, adPlacement, noAdReason, customFields, mergeFields);
+		int32_t L_1 = ___adAction0;
+		int32_t L_2 = ___adType1;
+		String_t* L_3 = ___adSdkName2;
+		String_t* L_4 = ___adPlacement3;
+		int32_t L_5 = ___noAdReason4;
+		RuntimeObject* L_6 = ___customFields5;
+		bool L_7 = ___mergeFields6;
+		GA_Ads_NewEvent_m34F285F7F743E79446423041C7C4014D98BB890F(L_1, L_2, L_3, L_4, L_5, L_6, L_7, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::NewAdEvent(GameAnalyticsSDK.GAAdAction,GameAnalyticsSDK.GAAdType,System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_NewAdEvent_m10E4D58A9CB6CD07466D26B14924E72EEDF0BBC5 (int32_t ___adAction0, int32_t ___adType1, String_t* ___adSdkName2, String_t* ___adPlacement3, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if (!GameAnalytics._hasInitializeBeenCalled)
+		bool L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____hasInitializeBeenCalled_6;
+		if (L_0)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		// Debug.LogError("GameAnalytics: REMEMBER THE SDK NEEDS TO BE MANUALLY INITIALIZED NOW");
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogError_m059825802BB6AF7EA9693FEBEEB0D85F59A3E38E(_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8, NULL);
+		// return;
+		return;
+	}
+
+IL_0012:
+	{
+		// GA_Ads.NewEvent(adAction, adType, adSdkName, adPlacement, null, false);
+		int32_t L_1 = ___adAction0;
+		int32_t L_2 = ___adType1;
+		String_t* L_3 = ___adSdkName2;
+		String_t* L_4 = ___adPlacement3;
+		GA_Ads_NewEvent_mFC6D3034B7C4CF71FFA7079EE8EDF2943BF515AD(L_1, L_2, L_3, L_4, (RuntimeObject*)NULL, (bool)0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::NewAdEvent(GameAnalyticsSDK.GAAdAction,GameAnalyticsSDK.GAAdType,System.String,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_NewAdEvent_m8F166179B17890F04421C924F3253FD8ACE68BD6 (int32_t ___adAction0, int32_t ___adType1, String_t* ___adSdkName2, String_t* ___adPlacement3, RuntimeObject* ___customFields4, bool ___mergeFields5, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if (!GameAnalytics._hasInitializeBeenCalled)
+		bool L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->____hasInitializeBeenCalled_6;
+		if (L_0)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		// Debug.LogError("GameAnalytics: REMEMBER THE SDK NEEDS TO BE MANUALLY INITIALIZED NOW");
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogError_m059825802BB6AF7EA9693FEBEEB0D85F59A3E38E(_stringLiteralDE832800DB0886F01DA10E454CA1BCA9ED228CE8, NULL);
+		// return;
+		return;
+	}
+
+IL_0012:
+	{
+		// GA_Ads.NewEvent(adAction, adType, adSdkName, adPlacement, customFields, mergeFields);
+		int32_t L_1 = ___adAction0;
+		int32_t L_2 = ___adType1;
+		String_t* L_3 = ___adSdkName2;
+		String_t* L_4 = ___adPlacement3;
+		RuntimeObject* L_5 = ___customFields4;
+		bool L_6 = ___mergeFields5;
+		GA_Ads_NewEvent_mFC6D3034B7C4CF71FFA7079EE8EDF2943BF515AD(L_1, L_2, L_3, L_4, L_5, L_6, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::SetCustomId(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_SetCustomId_mC4F863FE5085CE9824A911C7476E0BB0704665F4 (String_t* ___userId0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB2E926D8345A2FAA8BC7B2269613B8A1F36632E8);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Debug.Log ("Initializing with custom id: " + userId);
+		String_t* L_0 = ___userId0;
+		String_t* L_1;
+		L_1 = String_Concat_mAF2CE02CC0CB7460753D0A1A91CCF2B1E9804C5D(_stringLiteralB2E926D8345A2FAA8BC7B2269613B8A1F36632E8, L_0, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m86567BCF22BBE7809747817453CACA0E41E68219(L_1, NULL);
+		// GA_Wrapper.SetCustomUserId (userId);
+		String_t* L_2 = ___userId0;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_SetCustomUserId_mFF5861C9FBDF548140010C029D82796CB9E972AC(L_2, NULL);
+		// }
+		return;
+	}
+}
+// System.String GameAnalyticsSDK.GameAnalytics::GetUserId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GameAnalytics_GetUserId_mCCD96195531934FCFD3928932C35F3C2BF41857F (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// return GA_Wrapper.getUserId();
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		String_t* L_0;
+		L_0 = GA_Wrapper_getUserId_mAA12C240AFA99B37C763B5AA9B66B6C2B7875684(NULL);
+		return L_0;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::SetEnabledManualSessionHandling(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_SetEnabledManualSessionHandling_mFEC606F51130A9FF475AAF9744CB0DC932BFECAA (bool ___enabled0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA_Wrapper.SetEnabledManualSessionHandling(enabled);
+		bool L_0 = ___enabled0;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_SetEnabledManualSessionHandling_mB0DC78931F279113208AF57AF04BC65D162A69F1(L_0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::SetEnabledEventSubmission(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_SetEnabledEventSubmission_m5FDCD39EB7FA50596FC44B979FAD5857CA5BCB43 (bool ___enabled0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA_Wrapper.SetEnabledEventSubmission(enabled);
+		bool L_0 = ___enabled0;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_SetEnabledEventSubmission_mAB11A6FC670C593AD8942969750FBA321ED531AA(L_0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::SetEnabledEventSubmission(System.Boolean,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_SetEnabledEventSubmission_m92C0875B89E36526257D814F562A427328BCEEF1 (bool ___enabled0, bool ___doCache1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA_Wrapper.SetEnabledEventSubmission(enabled, doCache);
+		bool L_0 = ___enabled0;
+		bool L_1 = ___doCache1;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_SetEnabledEventSubmission_mB675D766787F8637DDE6BD47F48D51F093B57964(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::StartSession()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_StartSession_mD78AB7F8F035AF4C095593228A462C34B1C272F3 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA_Wrapper.StartSession();
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_StartSession_m018850664CC04B029F274D4360ACFB5513E08B8F(NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::EndSession()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_EndSession_m56E206CF4FA898FB3239A270A6E0135C2299D0AA (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA_Wrapper.EndSession();
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_EndSession_m36F1B931E48430612A3E32DFB55981175CE3391B(NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::SetCustomDimension01(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_SetCustomDimension01_m2617ADADA0F51A23A4A60303F551EA73776F9704 (String_t* ___customDimension0, const RuntimeMethod* method) 
+{
+	{
+		// GA_Setup.SetCustomDimension01(customDimension);
+		String_t* L_0 = ___customDimension0;
+		GA_Setup_SetCustomDimension01_m92F5DB10952F8AF33FA965EE7A61C4BF9B239A09(L_0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::SetCustomDimension02(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_SetCustomDimension02_m22F485691A08BA365F0FA8FCFCC7668EBD333A4D (String_t* ___customDimension0, const RuntimeMethod* method) 
+{
+	{
+		// GA_Setup.SetCustomDimension02(customDimension);
+		String_t* L_0 = ___customDimension0;
+		GA_Setup_SetCustomDimension02_mD50B85D4316F1107AEEDF877860D43D0CEC8E0AE(L_0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::SetCustomDimension03(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_SetCustomDimension03_mE71CEE9745BFC968A806AE95A9DD410B298251B0 (String_t* ___customDimension0, const RuntimeMethod* method) 
+{
+	{
+		// GA_Setup.SetCustomDimension03(customDimension);
+		String_t* L_0 = ___customDimension0;
+		GA_Setup_SetCustomDimension03_m71D7C5CADD302A872ECEB31649C681C650A9EEA2(L_0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::SetGlobalCustomEventFields(System.Collections.Generic.IDictionary`2<System.String,System.Object>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_SetGlobalCustomEventFields_m14864014EF5EFE5B25BAAE8CE90032F792DC504C (RuntimeObject* ___customFields0, const RuntimeMethod* method) 
+{
+	{
+		// GA_Setup.SetGlobalCustomEventFields(customFields);
+		RuntimeObject* L_0 = ___customFields0;
+		GA_Setup_SetGlobalCustomEventFields_mC48B9621B43761CDEA288446A9BA9BCA6AC519BF(L_0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::add_OnRemoteConfigsUpdatedEvent(System.Action)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_add_OnRemoteConfigsUpdatedEvent_m4F6D1601094B4204A48E8F9EC9354279EB6C03FA (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_0 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_1 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_2 = NULL;
+	{
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->___OnRemoteConfigsUpdatedEvent_8;
+		V_0 = L_0;
+	}
+
+IL_0006:
+	{
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_1 = V_0;
+		V_1 = L_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_2 = V_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_3 = ___value0;
+		Delegate_t* L_4;
+		L_4 = Delegate_Combine_m8B9D24CED35033C7FC56501DFE650F5CB7FF012C(L_2, L_3, NULL);
+		V_2 = ((Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)CastclassSealed((RuntimeObject*)L_4, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var));
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_5 = V_2;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_6 = V_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_7;
+		L_7 = InterlockedCompareExchangeImpl<Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*>((&((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->___OnRemoteConfigsUpdatedEvent_8), L_5, L_6);
+		V_0 = L_7;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_8 = V_0;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_9 = V_1;
+		if ((!(((RuntimeObject*)(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)L_8) == ((RuntimeObject*)(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)L_9))))
+		{
+			goto IL_0006;
+		}
+	}
+	{
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::remove_OnRemoteConfigsUpdatedEvent(System.Action)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_remove_OnRemoteConfigsUpdatedEvent_mC8B2BF567ABB1C976BDDC5D8CA674EDBFE916D8E (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_0 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_1 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_2 = NULL;
+	{
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->___OnRemoteConfigsUpdatedEvent_8;
+		V_0 = L_0;
+	}
+
+IL_0006:
+	{
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_1 = V_0;
+		V_1 = L_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_2 = V_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_3 = ___value0;
+		Delegate_t* L_4;
+		L_4 = Delegate_Remove_m40506877934EC1AD4ADAE57F5E97AF0BC0F96116(L_2, L_3, NULL);
+		V_2 = ((Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)CastclassSealed((RuntimeObject*)L_4, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var));
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_5 = V_2;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_6 = V_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_7;
+		L_7 = InterlockedCompareExchangeImpl<Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*>((&((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->___OnRemoteConfigsUpdatedEvent_8), L_5, L_6);
+		V_0 = L_7;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_8 = V_0;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_9 = V_1;
+		if ((!(((RuntimeObject*)(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)L_8) == ((RuntimeObject*)(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)L_9))))
+		{
+			goto IL_0006;
+		}
+	}
+	{
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::OnRemoteConfigsUpdated()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_OnRemoteConfigsUpdated_m5496D4D05F315F5FA49A06B36EF3989AE1D2D131 (GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if(OnRemoteConfigsUpdatedEvent != null)
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->___OnRemoteConfigsUpdatedEvent_8;
+		if (!L_0)
+		{
+			goto IL_0011;
+		}
+	}
+	{
+		// OnRemoteConfigsUpdatedEvent();
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_1 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->___OnRemoteConfigsUpdatedEvent_8;
+		NullCheck(L_1);
+		Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline(L_1, NULL);
+	}
+
+IL_0011:
+	{
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::RemoteConfigsUpdated()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_RemoteConfigsUpdated_m30D8E3002352D8383BCCE125A469D79AA5566B46 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if (OnRemoteConfigsUpdatedEvent != null)
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->___OnRemoteConfigsUpdatedEvent_8;
+		if (!L_0)
+		{
+			goto IL_0011;
+		}
+	}
+	{
+		// OnRemoteConfigsUpdatedEvent();
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_1 = ((GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_StaticFields*)il2cpp_codegen_static_fields_for(GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1_il2cpp_TypeInfo_var))->___OnRemoteConfigsUpdatedEvent_8;
+		NullCheck(L_1);
+		Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline(L_1, NULL);
+	}
+
+IL_0011:
+	{
+		// }
+		return;
+	}
+}
+// System.String GameAnalyticsSDK.GameAnalytics::GetRemoteConfigsValueAsString(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GameAnalytics_GetRemoteConfigsValueAsString_m4F3BD34708C139B26EECFD15D96FBE700F8236C2 (String_t* ___key0, const RuntimeMethod* method) 
+{
+	{
+		// return GetRemoteConfigsValueAsString(key, null);
+		String_t* L_0 = ___key0;
+		String_t* L_1;
+		L_1 = GameAnalytics_GetRemoteConfigsValueAsString_m4A809C07A5D0E9EDEBAEC0B1A217066D72B645D7(L_0, (String_t*)NULL, NULL);
+		return L_1;
+	}
+}
+// System.String GameAnalyticsSDK.GameAnalytics::GetRemoteConfigsValueAsString(System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GameAnalytics_GetRemoteConfigsValueAsString_m4A809C07A5D0E9EDEBAEC0B1A217066D72B645D7 (String_t* ___key0, String_t* ___defaultValue1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// return GA_Wrapper.GetRemoteConfigsValueAsString(key, defaultValue);
+		String_t* L_0 = ___key0;
+		String_t* L_1 = ___defaultValue1;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		String_t* L_2;
+		L_2 = GA_Wrapper_GetRemoteConfigsValueAsString_mFA8FF73D617DF0D2D33A95FEB33942D287F07F54(L_0, L_1, NULL);
+		return L_2;
+	}
+}
+// System.Boolean GameAnalyticsSDK.GameAnalytics::IsRemoteConfigsReady()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GameAnalytics_IsRemoteConfigsReady_mEC103EBDD6EAD3CACFFBD2EB0C305ECD9FD4D4B4 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// return GA_Wrapper.IsRemoteConfigsReady();
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		bool L_0;
+		L_0 = GA_Wrapper_IsRemoteConfigsReady_m9B8F12C55A1C2D8D8FE3B7763904E03C3921E587(NULL);
+		return L_0;
+	}
+}
+// System.String GameAnalyticsSDK.GameAnalytics::GetRemoteConfigsContentAsString()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GameAnalytics_GetRemoteConfigsContentAsString_mC4B7C66AB90C2D31C6305324C85FC2F5C647BF5F (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// return GA_Wrapper.GetRemoteConfigsContentAsString();
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		String_t* L_0;
+		L_0 = GA_Wrapper_GetRemoteConfigsContentAsString_m020DC58325C88FB6D8865C897FCB9CBE4246AD63(NULL);
+		return L_0;
+	}
+}
+// System.String GameAnalyticsSDK.GameAnalytics::GetABTestingId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GameAnalytics_GetABTestingId_m252389FDFFD612D0D5B1A40B7CDB39C0823604A3 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// return GA_Wrapper.GetABTestingId();
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		String_t* L_0;
+		L_0 = GA_Wrapper_GetABTestingId_m243220ADB5BF9F81C69A3FCA87CCB5BC870FF0D4(NULL);
+		return L_0;
+	}
+}
+// System.String GameAnalyticsSDK.GameAnalytics::GetABTestingVariantId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GameAnalytics_GetABTestingVariantId_m52DAB29D4B67FDBC4C488CDB546DF3C853F56BAC (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// return GA_Wrapper.GetABTestingVariantId();
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		String_t* L_0;
+		L_0 = GA_Wrapper_GetABTestingVariantId_m4020C8C3A6942A372D6A4A3582C5B2C38D09E7E8(NULL);
+		return L_0;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::StartTimer(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_StartTimer_m0D04BA9DA9D27005D8FB8E8928E60387BD41D0D5 (String_t* ___key0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA_Wrapper.StartTimer(key);
+		String_t* L_0 = ___key0;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_StartTimer_m4070E7ADF3698C523EBC9B37448E4CAE93951E47(L_0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::PauseTimer(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_PauseTimer_mC3B01356E417E566683C3E89BC87E92B555D2725 (String_t* ___key0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA_Wrapper.PauseTimer(key);
+		String_t* L_0 = ___key0;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_PauseTimer_m6A55FBCCD1ECCA81D6A4F25815BA1D59A7C92BDB(L_0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::ResumeTimer(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_ResumeTimer_m6CC74E4DA18C05995FAF37DB7B8782AFBC67F50C (String_t* ___key0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA_Wrapper.ResumeTimer(key);
+		String_t* L_0 = ___key0;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_ResumeTimer_m431C8B66DFD5C490A20450134BE48E347085BD0F(L_0, NULL);
+		// }
+		return;
+	}
+}
+// System.Int64 GameAnalyticsSDK.GameAnalytics::StopTimer(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t GameAnalytics_StopTimer_m03B90772C57F2366B75BF2D9D46CB08DE1D033A2 (String_t* ___key0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// return GA_Wrapper.StopTimer(key);
+		String_t* L_0 = ___key0;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		int64_t L_1;
+		L_1 = GA_Wrapper_StopTimer_m696ECBC2B16A500297D903834BAC4E608805C41B(L_0, NULL);
+		return L_1;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::EnableAdvertisingIdTracking(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_EnableAdvertisingIdTracking_m78B0828AD90B3BA46010D6E8633B3F0358B25C1F (bool ___flag0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA_Wrapper.enableGAIDTracking(flag);
+		bool L_0 = ___flag0;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_enableGAIDTracking_mD27897FA4EFBE0704D65D8576DBCB6B06D272C12(L_0, NULL);
+		// }
+		return;
+	}
+}
+// System.String GameAnalyticsSDK.GameAnalytics::GetUnityVersion()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GameAnalytics_GetUnityVersion_m5A5F559C5F8E46C795824D6EA38BCECD48F58004 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Regex_tE773142C2BE45C5D362B0F815AFF831707A51772_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB872283DB5BC74476350F69055D469307483ED7D);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF3E84B722399601AD7E281754E917478AA9AD48D);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* V_0 = NULL;
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* V_1 = NULL;
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* V_4 = NULL;
+	{
+		// string unityVersion = "";
+		V_0 = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		// string[] splitUnityVersion = Application.unityVersion.Split('.');
+		String_t* L_0;
+		L_0 = Application_get_unityVersion_m09F45DDCFA0A4414AA296A595FDB0B59B44F5387(NULL);
+		NullCheck(L_0);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_1;
+		L_1 = String_Split_m9530B73D02054692283BF35C3A27C8F2230946F4(L_0, ((int32_t)46), 0, NULL);
+		V_1 = L_1;
+		// for(int i = 0; i < splitUnityVersion.Length; i++)
+		V_2 = 0;
+		goto IL_0073;
+	}
+
+IL_0018:
+	{
+		// if(int.TryParse(splitUnityVersion[i], out result))
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_2 = V_1;
+		int32_t L_3 = V_2;
+		NullCheck(L_2);
+		int32_t L_4 = L_3;
+		String_t* L_5 = (L_2)->GetAt(static_cast<il2cpp_array_size_t>(L_4));
+		bool L_6;
+		L_6 = Int32_TryParse_mFC6BFCB86964E2BCA4052155B10983837A695EA4(L_5, (&V_3), NULL);
+		if (!L_6)
+		{
+			goto IL_003e;
+		}
+	}
+	{
+		// if(i == 0)
+		int32_t L_7 = V_2;
+		if (L_7)
+		{
+			goto IL_002d;
+		}
+	}
+	{
+		// unityVersion = splitUnityVersion[i];
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_8 = V_1;
+		int32_t L_9 = V_2;
+		NullCheck(L_8);
+		int32_t L_10 = L_9;
+		String_t* L_11 = (L_8)->GetAt(static_cast<il2cpp_array_size_t>(L_10));
+		V_0 = L_11;
+		goto IL_006f;
+	}
+
+IL_002d:
+	{
+		// unityVersion += "." + splitUnityVersion[i];
+		String_t* L_12 = V_0;
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_13 = V_1;
+		int32_t L_14 = V_2;
+		NullCheck(L_13);
+		int32_t L_15 = L_14;
+		String_t* L_16 = (L_13)->GetAt(static_cast<il2cpp_array_size_t>(L_15));
+		String_t* L_17;
+		L_17 = String_Concat_m9B13B47FCB3DF61144D9647DDA05F527377251B0(L_12, _stringLiteralF3E84B722399601AD7E281754E917478AA9AD48D, L_16, NULL);
+		V_0 = L_17;
+		goto IL_006f;
+	}
+
+IL_003e:
+	{
+		// string[] regexVersion = System.Text.RegularExpressions.Regex.Split(splitUnityVersion[i], "[^\\d]+");
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_18 = V_1;
+		int32_t L_19 = V_2;
+		NullCheck(L_18);
+		int32_t L_20 = L_19;
+		String_t* L_21 = (L_18)->GetAt(static_cast<il2cpp_array_size_t>(L_20));
+		il2cpp_codegen_runtime_class_init_inline(Regex_tE773142C2BE45C5D362B0F815AFF831707A51772_il2cpp_TypeInfo_var);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_22;
+		L_22 = Regex_Split_m01D4D38E8257BB18BFBC08D2D8DCB7F32FB0D018(L_21, _stringLiteralB872283DB5BC74476350F69055D469307483ED7D, NULL);
+		V_4 = L_22;
+		// if(regexVersion.Length > 0 && int.TryParse(regexVersion[0], out result))
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_23 = V_4;
+		NullCheck(L_23);
+		if (!(((RuntimeArray*)L_23)->max_length))
+		{
+			goto IL_006f;
+		}
+	}
+	{
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_24 = V_4;
+		NullCheck(L_24);
+		int32_t L_25 = 0;
+		String_t* L_26 = (L_24)->GetAt(static_cast<il2cpp_array_size_t>(L_25));
+		bool L_27;
+		L_27 = Int32_TryParse_mFC6BFCB86964E2BCA4052155B10983837A695EA4(L_26, (&V_3), NULL);
+		if (!L_27)
+		{
+			goto IL_006f;
+		}
+	}
+	{
+		// unityVersion += "." + regexVersion[0];
+		String_t* L_28 = V_0;
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_29 = V_4;
+		NullCheck(L_29);
+		int32_t L_30 = 0;
+		String_t* L_31 = (L_29)->GetAt(static_cast<il2cpp_array_size_t>(L_30));
+		String_t* L_32;
+		L_32 = String_Concat_m9B13B47FCB3DF61144D9647DDA05F527377251B0(L_28, _stringLiteralF3E84B722399601AD7E281754E917478AA9AD48D, L_31, NULL);
+		V_0 = L_32;
+	}
+
+IL_006f:
+	{
+		// for(int i = 0; i < splitUnityVersion.Length; i++)
+		int32_t L_33 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_33, 1));
+	}
+
+IL_0073:
+	{
+		// for(int i = 0; i < splitUnityVersion.Length; i++)
+		int32_t L_34 = V_2;
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_35 = V_1;
+		NullCheck(L_35);
+		if ((((int32_t)L_34) < ((int32_t)((int32_t)(((RuntimeArray*)L_35)->max_length)))))
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		// return unityVersion;
+		String_t* L_36 = V_0;
+		return L_36;
+	}
+}
+// System.Int32 GameAnalyticsSDK.GameAnalytics::GetPlatformIndex()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GameAnalytics_GetPlatformIndex_m70BF020DFA32B16EC570D94A1C4B4CA329126112 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Contains_mCC1DF00335ECC0520B9FD7A9E551F6CE8D8CD02F_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_IndexOf_m81A921518F53F703EC47F2B3BFFB266E506A61ED_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	{
+		// int result = -1;
+		V_0 = (-1);
+		// RuntimePlatform platform = Application.platform;
+		int32_t L_0;
+		L_0 = Application_get_platform_m1AB34E71D9885B120F6021EB2B11DCB28CD6008D(NULL);
+		V_1 = L_0;
+		// if(platform == RuntimePlatform.IPhonePlayer)
+		int32_t L_1 = V_1;
+		if ((!(((uint32_t)L_1) == ((uint32_t)8))))
+		{
+			goto IL_004b;
+		}
+	}
+	{
+		// if(!SettingsGA.Platforms.Contains(platform))
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_2;
+		L_2 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_2);
+		List_1_tD25B27535A2152F2A5071985C3699F183881E0EA* L_3 = L_2->___Platforms_64;
+		int32_t L_4 = V_1;
+		NullCheck(L_3);
+		bool L_5;
+		L_5 = List_1_Contains_mCC1DF00335ECC0520B9FD7A9E551F6CE8D8CD02F(L_3, L_4, List_1_Contains_mCC1DF00335ECC0520B9FD7A9E551F6CE8D8CD02F_RuntimeMethod_var);
+		if (L_5)
+		{
+			goto IL_0035;
+		}
+	}
+	{
+		// result = SettingsGA.Platforms.IndexOf(RuntimePlatform.tvOS);
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_6;
+		L_6 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_6);
+		List_1_tD25B27535A2152F2A5071985C3699F183881E0EA* L_7 = L_6->___Platforms_64;
+		NullCheck(L_7);
+		int32_t L_8;
+		L_8 = List_1_IndexOf_m81A921518F53F703EC47F2B3BFFB266E506A61ED(L_7, ((int32_t)31), List_1_IndexOf_m81A921518F53F703EC47F2B3BFFB266E506A61ED_RuntimeMethod_var);
+		V_0 = L_8;
+		goto IL_00cb;
+	}
+
+IL_0035:
+	{
+		// result = SettingsGA.Platforms.IndexOf(platform);
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_9;
+		L_9 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_9);
+		List_1_tD25B27535A2152F2A5071985C3699F183881E0EA* L_10 = L_9->___Platforms_64;
+		int32_t L_11 = V_1;
+		NullCheck(L_10);
+		int32_t L_12;
+		L_12 = List_1_IndexOf_m81A921518F53F703EC47F2B3BFFB266E506A61ED(L_10, L_11, List_1_IndexOf_m81A921518F53F703EC47F2B3BFFB266E506A61ED_RuntimeMethod_var);
+		V_0 = L_12;
+		goto IL_00cb;
+	}
+
+IL_004b:
+	{
+		// else if(platform == RuntimePlatform.tvOS)
+		int32_t L_13 = V_1;
+		if ((!(((uint32_t)L_13) == ((uint32_t)((int32_t)31)))))
+		{
+			goto IL_0088;
+		}
+	}
+	{
+		// if(!SettingsGA.Platforms.Contains(platform))
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_14;
+		L_14 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_14);
+		List_1_tD25B27535A2152F2A5071985C3699F183881E0EA* L_15 = L_14->___Platforms_64;
+		int32_t L_16 = V_1;
+		NullCheck(L_15);
+		bool L_17;
+		L_17 = List_1_Contains_mCC1DF00335ECC0520B9FD7A9E551F6CE8D8CD02F(L_15, L_16, List_1_Contains_mCC1DF00335ECC0520B9FD7A9E551F6CE8D8CD02F_RuntimeMethod_var);
+		if (L_17)
+		{
+			goto IL_0075;
+		}
+	}
+	{
+		// result = SettingsGA.Platforms.IndexOf(RuntimePlatform.IPhonePlayer);
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_18;
+		L_18 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_18);
+		List_1_tD25B27535A2152F2A5071985C3699F183881E0EA* L_19 = L_18->___Platforms_64;
+		NullCheck(L_19);
+		int32_t L_20;
+		L_20 = List_1_IndexOf_m81A921518F53F703EC47F2B3BFFB266E506A61ED(L_19, 8, List_1_IndexOf_m81A921518F53F703EC47F2B3BFFB266E506A61ED_RuntimeMethod_var);
+		V_0 = L_20;
+		goto IL_00cb;
+	}
+
+IL_0075:
+	{
+		// result = SettingsGA.Platforms.IndexOf(platform);
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_21;
+		L_21 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_21);
+		List_1_tD25B27535A2152F2A5071985C3699F183881E0EA* L_22 = L_21->___Platforms_64;
+		int32_t L_23 = V_1;
+		NullCheck(L_22);
+		int32_t L_24;
+		L_24 = List_1_IndexOf_m81A921518F53F703EC47F2B3BFFB266E506A61ED(L_22, L_23, List_1_IndexOf_m81A921518F53F703EC47F2B3BFFB266E506A61ED_RuntimeMethod_var);
+		V_0 = L_24;
+		goto IL_00cb;
+	}
+
+IL_0088:
+	{
+		// else if (platform == RuntimePlatform.WSAPlayerARM || platform == RuntimePlatform.WSAPlayerX64 || platform == RuntimePlatform.WSAPlayerX86 ||
+		//     ((int)platform == (int)RuntimePlatform.WSAPlayerARM) || ((int)platform == (int)RuntimePlatform.WSAPlayerX64) || ((int)platform == (int)RuntimePlatform.WSAPlayerX86))
+		int32_t L_25 = V_1;
+		if ((((int32_t)L_25) == ((int32_t)((int32_t)20))))
+		{
+			goto IL_00a6;
+		}
+	}
+	{
+		int32_t L_26 = V_1;
+		if ((((int32_t)L_26) == ((int32_t)((int32_t)19))))
+		{
+			goto IL_00a6;
+		}
+	}
+	{
+		int32_t L_27 = V_1;
+		if ((((int32_t)L_27) == ((int32_t)((int32_t)18))))
+		{
+			goto IL_00a6;
+		}
+	}
+	{
+		int32_t L_28 = V_1;
+		if ((((int32_t)L_28) == ((int32_t)((int32_t)20))))
+		{
+			goto IL_00a6;
+		}
+	}
+	{
+		int32_t L_29 = V_1;
+		if ((((int32_t)L_29) == ((int32_t)((int32_t)19))))
+		{
+			goto IL_00a6;
+		}
+	}
+	{
+		int32_t L_30 = V_1;
+		if ((!(((uint32_t)L_30) == ((uint32_t)((int32_t)18)))))
+		{
+			goto IL_00ba;
+		}
+	}
+
+IL_00a6:
+	{
+		// result = SettingsGA.Platforms.IndexOf(RuntimePlatform.WSAPlayerARM);
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_31;
+		L_31 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_31);
+		List_1_tD25B27535A2152F2A5071985C3699F183881E0EA* L_32 = L_31->___Platforms_64;
+		NullCheck(L_32);
+		int32_t L_33;
+		L_33 = List_1_IndexOf_m81A921518F53F703EC47F2B3BFFB266E506A61ED(L_32, ((int32_t)20), List_1_IndexOf_m81A921518F53F703EC47F2B3BFFB266E506A61ED_RuntimeMethod_var);
+		V_0 = L_33;
+		goto IL_00cb;
+	}
+
+IL_00ba:
+	{
+		// result = SettingsGA.Platforms.IndexOf(platform);
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_34;
+		L_34 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_34);
+		List_1_tD25B27535A2152F2A5071985C3699F183881E0EA* L_35 = L_34->___Platforms_64;
+		int32_t L_36 = V_1;
+		NullCheck(L_35);
+		int32_t L_37;
+		L_37 = List_1_IndexOf_m81A921518F53F703EC47F2B3BFFB266E506A61ED(L_35, L_36, List_1_IndexOf_m81A921518F53F703EC47F2B3BFFB266E506A61ED_RuntimeMethod_var);
+		V_0 = L_37;
+	}
+
+IL_00cb:
+	{
+		// return result;
+		int32_t L_38 = V_0;
+		return L_38;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::SetBuildAllPlatforms(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics_SetBuildAllPlatforms_m16C4DCFE3F81FC0370969A1671048A3FDC95FBE2 (String_t* ___build0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Count_mB63183A9151F4345A9DD444A7CBE0D6E03F77C7C_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_set_Item_m6A72B7648178616800F05C13DB492E4EDB866B7C_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	{
+		// for (int i = 0; i < GameAnalytics.SettingsGA.Build.Count; i++)
+		V_0 = 0;
+		goto IL_0019;
+	}
+
+IL_0004:
+	{
+		// GameAnalytics.SettingsGA.Build[i] = build;
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_0;
+		L_0 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_0);
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_1 = L_0->___Build_21;
+		int32_t L_2 = V_0;
+		String_t* L_3 = ___build0;
+		NullCheck(L_1);
+		List_1_set_Item_m6A72B7648178616800F05C13DB492E4EDB866B7C(L_1, L_2, L_3, List_1_set_Item_m6A72B7648178616800F05C13DB492E4EDB866B7C_RuntimeMethod_var);
+		// for (int i = 0; i < GameAnalytics.SettingsGA.Build.Count; i++)
+		int32_t L_4 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_4, 1));
+	}
+
+IL_0019:
+	{
+		// for (int i = 0; i < GameAnalytics.SettingsGA.Build.Count; i++)
+		int32_t L_5 = V_0;
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_6;
+		L_6 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_6);
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_7 = L_6->___Build_21;
+		NullCheck(L_7);
+		int32_t L_8;
+		L_8 = List_1_get_Count_mB63183A9151F4345A9DD444A7CBE0D6E03F77C7C_inline(L_7, List_1_get_Count_mB63183A9151F4345A9DD444A7CBE0D6E03F77C7C_RuntimeMethod_var);
+		if ((((int32_t)L_5) < ((int32_t)L_8)))
+		{
+			goto IL_0004;
+		}
+	}
+	{
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.GameAnalytics::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameAnalytics__ctor_m8F3D7D456641025ABE0BDBFEEFCF2E4C569674E6 (GameAnalytics_tD6E29CCECEE0E2D5CEF575295C8F6A6FF4BD16B1* __this, const RuntimeMethod* method) 
+{
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::configureAvailableCustomDimensions01(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_configureAvailableCustomDimensions01_mA9A29D834278DDEFBBC9D1C6420B480D6AD355A1 (String_t* ___list0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerable_1_tF95C9E01A913DD50575531C8305932628663D9E9_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerator_1_t43D2E4BA9246755F293DFA74F001FB1A70A648FD_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IList_1_t6EE90D273EFCF5E7E4C37FAB712E70BB6F1B4BFF_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&String_t_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Type_t_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral8D337DD50CE8E825EB1CF1DB1E10E09C30167C63);
+		s_Il2CppMethodInitialized = true;
+	}
+	ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A* V_0 = NULL;
+	RuntimeObject* V_1 = NULL;
+	RuntimeObject* V_2 = NULL;
+	{
+		// IList<object> iList = GA_MiniJSON.Deserialize(list) as IList<object>;
+		String_t* L_0 = ___list0;
+		RuntimeObject* L_1;
+		L_1 = GA_MiniJSON_Deserialize_m04E1F75F2CB034592D2B36C0BCC0EF0E534F17B5(L_0, NULL);
+		// ArrayList array = new ArrayList();
+		ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A* L_2 = (ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A*)il2cpp_codegen_object_new(ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A_il2cpp_TypeInfo_var);
+		NullCheck(L_2);
+		ArrayList__ctor_m07DC369002304B483B9FC41DBDAF4A25AC3C9F80(L_2, NULL);
+		V_0 = L_2;
+		// foreach(object entry in iList)
+		NullCheck(((RuntimeObject*)IsInst((RuntimeObject*)L_1, IList_1_t6EE90D273EFCF5E7E4C37FAB712E70BB6F1B4BFF_il2cpp_TypeInfo_var)));
+		RuntimeObject* L_3;
+		L_3 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0 /* System.Collections.Generic.IEnumerator`1<T> System.Collections.Generic.IEnumerable`1<System.Object>::GetEnumerator() */, IEnumerable_1_tF95C9E01A913DD50575531C8305932628663D9E9_il2cpp_TypeInfo_var, ((RuntimeObject*)IsInst((RuntimeObject*)L_1, IList_1_t6EE90D273EFCF5E7E4C37FAB712E70BB6F1B4BFF_il2cpp_TypeInfo_var)));
+		V_1 = L_3;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0032:
+			{// begin finally (depth: 1)
+				{
+					RuntimeObject* L_4 = V_1;
+					if (!L_4)
+					{
+						goto IL_003b;
+					}
+				}
+				{
+					RuntimeObject* L_5 = V_1;
+					NullCheck(L_5);
+					InterfaceActionInvoker0::Invoke(0 /* System.Void System.IDisposable::Dispose() */, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_5);
+				}
+
+IL_003b:
+				{
+					return;
+				}
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				goto IL_0028_1;
+			}
+
+IL_0019_1:
+			{
+				// foreach(object entry in iList)
+				RuntimeObject* L_6 = V_1;
+				NullCheck(L_6);
+				RuntimeObject* L_7;
+				L_7 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0 /* T System.Collections.Generic.IEnumerator`1<System.Object>::get_Current() */, IEnumerator_1_t43D2E4BA9246755F293DFA74F001FB1A70A648FD_il2cpp_TypeInfo_var, L_6);
+				V_2 = L_7;
+				// array.Add(entry);
+				ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A* L_8 = V_0;
+				RuntimeObject* L_9 = V_2;
+				NullCheck(L_8);
+				int32_t L_10;
+				L_10 = VirtualFuncInvoker1< int32_t, RuntimeObject* >::Invoke(29 /* System.Int32 System.Collections.ArrayList::Add(System.Object) */, L_8, L_9);
+			}
+
+IL_0028_1:
+			{
+				// foreach(object entry in iList)
+				RuntimeObject* L_11 = V_1;
+				NullCheck(L_11);
+				bool L_12;
+				L_12 = InterfaceFuncInvoker0< bool >::Invoke(0 /* System.Boolean System.Collections.IEnumerator::MoveNext() */, IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var, L_11);
+				if (L_12)
+				{
+					goto IL_0019_1;
+				}
+			}
+			{
+				goto IL_003c;
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_003c:
+	{
+		// GA.CallStatic("configureAvailableCustomDimensions01", array.ToArray(typeof(string)));
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_13 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_14 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_15 = L_14;
+		ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A* L_16 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_17 = { reinterpret_cast<intptr_t> (String_t_0_0_0_var) };
+		il2cpp_codegen_runtime_class_init_inline(Type_t_il2cpp_TypeInfo_var);
+		Type_t* L_18;
+		L_18 = Type_GetTypeFromHandle_m2570A2A5B32A5E9D9F0F38B37459DA18736C823E(L_17, NULL);
+		NullCheck(L_16);
+		RuntimeArray* L_19;
+		L_19 = VirtualFuncInvoker1< RuntimeArray*, Type_t* >::Invoke(47 /* System.Array System.Collections.ArrayList::ToArray(System.Type) */, L_16, L_18);
+		NullCheck(L_15);
+		ArrayElementTypeCheck (L_15, L_19);
+		(L_15)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_19);
+		NullCheck(L_13);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_13, _stringLiteral8D337DD50CE8E825EB1CF1DB1E10E09C30167C63, L_15, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::configureAvailableCustomDimensions02(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_configureAvailableCustomDimensions02_m94A0DC5E7614862A93F6496C5B7345493DF6C68F (String_t* ___list0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerable_1_tF95C9E01A913DD50575531C8305932628663D9E9_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerator_1_t43D2E4BA9246755F293DFA74F001FB1A70A648FD_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IList_1_t6EE90D273EFCF5E7E4C37FAB712E70BB6F1B4BFF_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&String_t_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Type_t_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2A2F3A3E9B45C8B761739706BA96D2C5F9CC4D2B);
+		s_Il2CppMethodInitialized = true;
+	}
+	ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A* V_0 = NULL;
+	RuntimeObject* V_1 = NULL;
+	RuntimeObject* V_2 = NULL;
+	{
+		// IList<object> iList = GA_MiniJSON.Deserialize(list) as IList<object>;
+		String_t* L_0 = ___list0;
+		RuntimeObject* L_1;
+		L_1 = GA_MiniJSON_Deserialize_m04E1F75F2CB034592D2B36C0BCC0EF0E534F17B5(L_0, NULL);
+		// ArrayList array = new ArrayList();
+		ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A* L_2 = (ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A*)il2cpp_codegen_object_new(ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A_il2cpp_TypeInfo_var);
+		NullCheck(L_2);
+		ArrayList__ctor_m07DC369002304B483B9FC41DBDAF4A25AC3C9F80(L_2, NULL);
+		V_0 = L_2;
+		// foreach(object entry in iList)
+		NullCheck(((RuntimeObject*)IsInst((RuntimeObject*)L_1, IList_1_t6EE90D273EFCF5E7E4C37FAB712E70BB6F1B4BFF_il2cpp_TypeInfo_var)));
+		RuntimeObject* L_3;
+		L_3 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0 /* System.Collections.Generic.IEnumerator`1<T> System.Collections.Generic.IEnumerable`1<System.Object>::GetEnumerator() */, IEnumerable_1_tF95C9E01A913DD50575531C8305932628663D9E9_il2cpp_TypeInfo_var, ((RuntimeObject*)IsInst((RuntimeObject*)L_1, IList_1_t6EE90D273EFCF5E7E4C37FAB712E70BB6F1B4BFF_il2cpp_TypeInfo_var)));
+		V_1 = L_3;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0032:
+			{// begin finally (depth: 1)
+				{
+					RuntimeObject* L_4 = V_1;
+					if (!L_4)
+					{
+						goto IL_003b;
+					}
+				}
+				{
+					RuntimeObject* L_5 = V_1;
+					NullCheck(L_5);
+					InterfaceActionInvoker0::Invoke(0 /* System.Void System.IDisposable::Dispose() */, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_5);
+				}
+
+IL_003b:
+				{
+					return;
+				}
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				goto IL_0028_1;
+			}
+
+IL_0019_1:
+			{
+				// foreach(object entry in iList)
+				RuntimeObject* L_6 = V_1;
+				NullCheck(L_6);
+				RuntimeObject* L_7;
+				L_7 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0 /* T System.Collections.Generic.IEnumerator`1<System.Object>::get_Current() */, IEnumerator_1_t43D2E4BA9246755F293DFA74F001FB1A70A648FD_il2cpp_TypeInfo_var, L_6);
+				V_2 = L_7;
+				// array.Add(entry);
+				ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A* L_8 = V_0;
+				RuntimeObject* L_9 = V_2;
+				NullCheck(L_8);
+				int32_t L_10;
+				L_10 = VirtualFuncInvoker1< int32_t, RuntimeObject* >::Invoke(29 /* System.Int32 System.Collections.ArrayList::Add(System.Object) */, L_8, L_9);
+			}
+
+IL_0028_1:
+			{
+				// foreach(object entry in iList)
+				RuntimeObject* L_11 = V_1;
+				NullCheck(L_11);
+				bool L_12;
+				L_12 = InterfaceFuncInvoker0< bool >::Invoke(0 /* System.Boolean System.Collections.IEnumerator::MoveNext() */, IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var, L_11);
+				if (L_12)
+				{
+					goto IL_0019_1;
+				}
+			}
+			{
+				goto IL_003c;
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_003c:
+	{
+		// GA.CallStatic("configureAvailableCustomDimensions02", array.ToArray(typeof(string)));
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_13 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_14 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_15 = L_14;
+		ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A* L_16 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_17 = { reinterpret_cast<intptr_t> (String_t_0_0_0_var) };
+		il2cpp_codegen_runtime_class_init_inline(Type_t_il2cpp_TypeInfo_var);
+		Type_t* L_18;
+		L_18 = Type_GetTypeFromHandle_m2570A2A5B32A5E9D9F0F38B37459DA18736C823E(L_17, NULL);
+		NullCheck(L_16);
+		RuntimeArray* L_19;
+		L_19 = VirtualFuncInvoker1< RuntimeArray*, Type_t* >::Invoke(47 /* System.Array System.Collections.ArrayList::ToArray(System.Type) */, L_16, L_18);
+		NullCheck(L_15);
+		ArrayElementTypeCheck (L_15, L_19);
+		(L_15)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_19);
+		NullCheck(L_13);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_13, _stringLiteral2A2F3A3E9B45C8B761739706BA96D2C5F9CC4D2B, L_15, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::configureAvailableCustomDimensions03(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_configureAvailableCustomDimensions03_m7161C4D2EDAA86BA7155B20B4088C7EB7A387E20 (String_t* ___list0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerable_1_tF95C9E01A913DD50575531C8305932628663D9E9_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerator_1_t43D2E4BA9246755F293DFA74F001FB1A70A648FD_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IList_1_t6EE90D273EFCF5E7E4C37FAB712E70BB6F1B4BFF_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&String_t_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Type_t_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral03BA346A51342448BFF67D8F97468F7B22F3051C);
+		s_Il2CppMethodInitialized = true;
+	}
+	ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A* V_0 = NULL;
+	RuntimeObject* V_1 = NULL;
+	RuntimeObject* V_2 = NULL;
+	{
+		// IList<object> iList = GA_MiniJSON.Deserialize(list) as IList<object>;
+		String_t* L_0 = ___list0;
+		RuntimeObject* L_1;
+		L_1 = GA_MiniJSON_Deserialize_m04E1F75F2CB034592D2B36C0BCC0EF0E534F17B5(L_0, NULL);
+		// ArrayList array = new ArrayList();
+		ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A* L_2 = (ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A*)il2cpp_codegen_object_new(ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A_il2cpp_TypeInfo_var);
+		NullCheck(L_2);
+		ArrayList__ctor_m07DC369002304B483B9FC41DBDAF4A25AC3C9F80(L_2, NULL);
+		V_0 = L_2;
+		// foreach(object entry in iList)
+		NullCheck(((RuntimeObject*)IsInst((RuntimeObject*)L_1, IList_1_t6EE90D273EFCF5E7E4C37FAB712E70BB6F1B4BFF_il2cpp_TypeInfo_var)));
+		RuntimeObject* L_3;
+		L_3 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0 /* System.Collections.Generic.IEnumerator`1<T> System.Collections.Generic.IEnumerable`1<System.Object>::GetEnumerator() */, IEnumerable_1_tF95C9E01A913DD50575531C8305932628663D9E9_il2cpp_TypeInfo_var, ((RuntimeObject*)IsInst((RuntimeObject*)L_1, IList_1_t6EE90D273EFCF5E7E4C37FAB712E70BB6F1B4BFF_il2cpp_TypeInfo_var)));
+		V_1 = L_3;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0032:
+			{// begin finally (depth: 1)
+				{
+					RuntimeObject* L_4 = V_1;
+					if (!L_4)
+					{
+						goto IL_003b;
+					}
+				}
+				{
+					RuntimeObject* L_5 = V_1;
+					NullCheck(L_5);
+					InterfaceActionInvoker0::Invoke(0 /* System.Void System.IDisposable::Dispose() */, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_5);
+				}
+
+IL_003b:
+				{
+					return;
+				}
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				goto IL_0028_1;
+			}
+
+IL_0019_1:
+			{
+				// foreach(object entry in iList)
+				RuntimeObject* L_6 = V_1;
+				NullCheck(L_6);
+				RuntimeObject* L_7;
+				L_7 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0 /* T System.Collections.Generic.IEnumerator`1<System.Object>::get_Current() */, IEnumerator_1_t43D2E4BA9246755F293DFA74F001FB1A70A648FD_il2cpp_TypeInfo_var, L_6);
+				V_2 = L_7;
+				// array.Add(entry);
+				ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A* L_8 = V_0;
+				RuntimeObject* L_9 = V_2;
+				NullCheck(L_8);
+				int32_t L_10;
+				L_10 = VirtualFuncInvoker1< int32_t, RuntimeObject* >::Invoke(29 /* System.Int32 System.Collections.ArrayList::Add(System.Object) */, L_8, L_9);
+			}
+
+IL_0028_1:
+			{
+				// foreach(object entry in iList)
+				RuntimeObject* L_11 = V_1;
+				NullCheck(L_11);
+				bool L_12;
+				L_12 = InterfaceFuncInvoker0< bool >::Invoke(0 /* System.Boolean System.Collections.IEnumerator::MoveNext() */, IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var, L_11);
+				if (L_12)
+				{
+					goto IL_0019_1;
+				}
+			}
+			{
+				goto IL_003c;
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_003c:
+	{
+		// GA.CallStatic("configureAvailableCustomDimensions03", array.ToArray(typeof(string)));
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_13 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_14 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_15 = L_14;
+		ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A* L_16 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_17 = { reinterpret_cast<intptr_t> (String_t_0_0_0_var) };
+		il2cpp_codegen_runtime_class_init_inline(Type_t_il2cpp_TypeInfo_var);
+		Type_t* L_18;
+		L_18 = Type_GetTypeFromHandle_m2570A2A5B32A5E9D9F0F38B37459DA18736C823E(L_17, NULL);
+		NullCheck(L_16);
+		RuntimeArray* L_19;
+		L_19 = VirtualFuncInvoker1< RuntimeArray*, Type_t* >::Invoke(47 /* System.Array System.Collections.ArrayList::ToArray(System.Type) */, L_16, L_18);
+		NullCheck(L_15);
+		ArrayElementTypeCheck (L_15, L_19);
+		(L_15)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_19);
+		NullCheck(L_13);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_13, _stringLiteral03BA346A51342448BFF67D8F97468F7B22F3051C, L_15, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::configureAvailableResourceCurrencies(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_configureAvailableResourceCurrencies_mEDFE9F40AF77096B668094F1B846C7D290A95ABB (String_t* ___list0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerable_1_tF95C9E01A913DD50575531C8305932628663D9E9_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerator_1_t43D2E4BA9246755F293DFA74F001FB1A70A648FD_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IList_1_t6EE90D273EFCF5E7E4C37FAB712E70BB6F1B4BFF_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&String_t_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Type_t_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral48A071A3185CBE7021C6C1D4B5CFC96A0B2D22C1);
+		s_Il2CppMethodInitialized = true;
+	}
+	ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A* V_0 = NULL;
+	RuntimeObject* V_1 = NULL;
+	RuntimeObject* V_2 = NULL;
+	{
+		// IList<object> iList = GA_MiniJSON.Deserialize(list) as IList<object>;
+		String_t* L_0 = ___list0;
+		RuntimeObject* L_1;
+		L_1 = GA_MiniJSON_Deserialize_m04E1F75F2CB034592D2B36C0BCC0EF0E534F17B5(L_0, NULL);
+		// ArrayList array = new ArrayList();
+		ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A* L_2 = (ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A*)il2cpp_codegen_object_new(ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A_il2cpp_TypeInfo_var);
+		NullCheck(L_2);
+		ArrayList__ctor_m07DC369002304B483B9FC41DBDAF4A25AC3C9F80(L_2, NULL);
+		V_0 = L_2;
+		// foreach(object entry in iList)
+		NullCheck(((RuntimeObject*)IsInst((RuntimeObject*)L_1, IList_1_t6EE90D273EFCF5E7E4C37FAB712E70BB6F1B4BFF_il2cpp_TypeInfo_var)));
+		RuntimeObject* L_3;
+		L_3 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0 /* System.Collections.Generic.IEnumerator`1<T> System.Collections.Generic.IEnumerable`1<System.Object>::GetEnumerator() */, IEnumerable_1_tF95C9E01A913DD50575531C8305932628663D9E9_il2cpp_TypeInfo_var, ((RuntimeObject*)IsInst((RuntimeObject*)L_1, IList_1_t6EE90D273EFCF5E7E4C37FAB712E70BB6F1B4BFF_il2cpp_TypeInfo_var)));
+		V_1 = L_3;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0032:
+			{// begin finally (depth: 1)
+				{
+					RuntimeObject* L_4 = V_1;
+					if (!L_4)
+					{
+						goto IL_003b;
+					}
+				}
+				{
+					RuntimeObject* L_5 = V_1;
+					NullCheck(L_5);
+					InterfaceActionInvoker0::Invoke(0 /* System.Void System.IDisposable::Dispose() */, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_5);
+				}
+
+IL_003b:
+				{
+					return;
+				}
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				goto IL_0028_1;
+			}
+
+IL_0019_1:
+			{
+				// foreach(object entry in iList)
+				RuntimeObject* L_6 = V_1;
+				NullCheck(L_6);
+				RuntimeObject* L_7;
+				L_7 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0 /* T System.Collections.Generic.IEnumerator`1<System.Object>::get_Current() */, IEnumerator_1_t43D2E4BA9246755F293DFA74F001FB1A70A648FD_il2cpp_TypeInfo_var, L_6);
+				V_2 = L_7;
+				// array.Add(entry);
+				ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A* L_8 = V_0;
+				RuntimeObject* L_9 = V_2;
+				NullCheck(L_8);
+				int32_t L_10;
+				L_10 = VirtualFuncInvoker1< int32_t, RuntimeObject* >::Invoke(29 /* System.Int32 System.Collections.ArrayList::Add(System.Object) */, L_8, L_9);
+			}
+
+IL_0028_1:
+			{
+				// foreach(object entry in iList)
+				RuntimeObject* L_11 = V_1;
+				NullCheck(L_11);
+				bool L_12;
+				L_12 = InterfaceFuncInvoker0< bool >::Invoke(0 /* System.Boolean System.Collections.IEnumerator::MoveNext() */, IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var, L_11);
+				if (L_12)
+				{
+					goto IL_0019_1;
+				}
+			}
+			{
+				goto IL_003c;
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_003c:
+	{
+		// GA.CallStatic("configureAvailableResourceCurrencies", array.ToArray(typeof(string)));
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_13 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_14 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_15 = L_14;
+		ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A* L_16 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_17 = { reinterpret_cast<intptr_t> (String_t_0_0_0_var) };
+		il2cpp_codegen_runtime_class_init_inline(Type_t_il2cpp_TypeInfo_var);
+		Type_t* L_18;
+		L_18 = Type_GetTypeFromHandle_m2570A2A5B32A5E9D9F0F38B37459DA18736C823E(L_17, NULL);
+		NullCheck(L_16);
+		RuntimeArray* L_19;
+		L_19 = VirtualFuncInvoker1< RuntimeArray*, Type_t* >::Invoke(47 /* System.Array System.Collections.ArrayList::ToArray(System.Type) */, L_16, L_18);
+		NullCheck(L_15);
+		ArrayElementTypeCheck (L_15, L_19);
+		(L_15)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_19);
+		NullCheck(L_13);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_13, _stringLiteral48A071A3185CBE7021C6C1D4B5CFC96A0B2D22C1, L_15, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::configureAvailableResourceItemTypes(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_configureAvailableResourceItemTypes_m02C078A30B56F77B17B360BDCB8B6001FC54C003 (String_t* ___list0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerable_1_tF95C9E01A913DD50575531C8305932628663D9E9_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerator_1_t43D2E4BA9246755F293DFA74F001FB1A70A648FD_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IList_1_t6EE90D273EFCF5E7E4C37FAB712E70BB6F1B4BFF_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&String_t_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Type_t_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral493C60DDF25CCF1E830E07FC2385034EE70D02A5);
+		s_Il2CppMethodInitialized = true;
+	}
+	ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A* V_0 = NULL;
+	RuntimeObject* V_1 = NULL;
+	RuntimeObject* V_2 = NULL;
+	{
+		// IList<object> iList = GA_MiniJSON.Deserialize(list) as IList<object>;
+		String_t* L_0 = ___list0;
+		RuntimeObject* L_1;
+		L_1 = GA_MiniJSON_Deserialize_m04E1F75F2CB034592D2B36C0BCC0EF0E534F17B5(L_0, NULL);
+		// ArrayList array = new ArrayList();
+		ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A* L_2 = (ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A*)il2cpp_codegen_object_new(ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A_il2cpp_TypeInfo_var);
+		NullCheck(L_2);
+		ArrayList__ctor_m07DC369002304B483B9FC41DBDAF4A25AC3C9F80(L_2, NULL);
+		V_0 = L_2;
+		// foreach(object entry in iList)
+		NullCheck(((RuntimeObject*)IsInst((RuntimeObject*)L_1, IList_1_t6EE90D273EFCF5E7E4C37FAB712E70BB6F1B4BFF_il2cpp_TypeInfo_var)));
+		RuntimeObject* L_3;
+		L_3 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0 /* System.Collections.Generic.IEnumerator`1<T> System.Collections.Generic.IEnumerable`1<System.Object>::GetEnumerator() */, IEnumerable_1_tF95C9E01A913DD50575531C8305932628663D9E9_il2cpp_TypeInfo_var, ((RuntimeObject*)IsInst((RuntimeObject*)L_1, IList_1_t6EE90D273EFCF5E7E4C37FAB712E70BB6F1B4BFF_il2cpp_TypeInfo_var)));
+		V_1 = L_3;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0032:
+			{// begin finally (depth: 1)
+				{
+					RuntimeObject* L_4 = V_1;
+					if (!L_4)
+					{
+						goto IL_003b;
+					}
+				}
+				{
+					RuntimeObject* L_5 = V_1;
+					NullCheck(L_5);
+					InterfaceActionInvoker0::Invoke(0 /* System.Void System.IDisposable::Dispose() */, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_5);
+				}
+
+IL_003b:
+				{
+					return;
+				}
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				goto IL_0028_1;
+			}
+
+IL_0019_1:
+			{
+				// foreach(object entry in iList)
+				RuntimeObject* L_6 = V_1;
+				NullCheck(L_6);
+				RuntimeObject* L_7;
+				L_7 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0 /* T System.Collections.Generic.IEnumerator`1<System.Object>::get_Current() */, IEnumerator_1_t43D2E4BA9246755F293DFA74F001FB1A70A648FD_il2cpp_TypeInfo_var, L_6);
+				V_2 = L_7;
+				// array.Add(entry);
+				ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A* L_8 = V_0;
+				RuntimeObject* L_9 = V_2;
+				NullCheck(L_8);
+				int32_t L_10;
+				L_10 = VirtualFuncInvoker1< int32_t, RuntimeObject* >::Invoke(29 /* System.Int32 System.Collections.ArrayList::Add(System.Object) */, L_8, L_9);
+			}
+
+IL_0028_1:
+			{
+				// foreach(object entry in iList)
+				RuntimeObject* L_11 = V_1;
+				NullCheck(L_11);
+				bool L_12;
+				L_12 = InterfaceFuncInvoker0< bool >::Invoke(0 /* System.Boolean System.Collections.IEnumerator::MoveNext() */, IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var, L_11);
+				if (L_12)
+				{
+					goto IL_0019_1;
+				}
+			}
+			{
+				goto IL_003c;
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_003c:
+	{
+		// GA.CallStatic("configureAvailableResourceItemTypes", array.ToArray(typeof(string)));
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_13 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_14 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_15 = L_14;
+		ArrayList_t7A8E5AF0C4378015B5731ABE2BED8F2782FEEF8A* L_16 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_17 = { reinterpret_cast<intptr_t> (String_t_0_0_0_var) };
+		il2cpp_codegen_runtime_class_init_inline(Type_t_il2cpp_TypeInfo_var);
+		Type_t* L_18;
+		L_18 = Type_GetTypeFromHandle_m2570A2A5B32A5E9D9F0F38B37459DA18736C823E(L_17, NULL);
+		NullCheck(L_16);
+		RuntimeArray* L_19;
+		L_19 = VirtualFuncInvoker1< RuntimeArray*, Type_t* >::Invoke(47 /* System.Array System.Collections.ArrayList::ToArray(System.Type) */, L_16, L_18);
+		NullCheck(L_15);
+		ArrayElementTypeCheck (L_15, L_19);
+		(L_15)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_19);
+		NullCheck(L_13);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_13, _stringLiteral493C60DDF25CCF1E830E07FC2385034EE70D02A5, L_15, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::configureSdkGameEngineVersion(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_configureSdkGameEngineVersion_m65CA415F51159BBB0C50BA0ED773BBDA6C547145 (String_t* ___unitySdkVersion0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral5AD5C47DD0F328ECFB5AFAFD43623FCCD0251101);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA.CallStatic("configureSdkGameEngineVersion", unitySdkVersion);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = L_1;
+		String_t* L_3 = ___unitySdkVersion0;
+		NullCheck(L_2);
+		ArrayElementTypeCheck (L_2, L_3);
+		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_3);
+		NullCheck(L_0);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_0, _stringLiteral5AD5C47DD0F328ECFB5AFAFD43623FCCD0251101, L_2, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::configureGameEngineVersion(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_configureGameEngineVersion_mBFA8926E3E623D1B4241970F978D00E6BE52EAB4 (String_t* ___unityEngineVersion0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF2E34F6A095A3F7D2E6D8BE30EBA6980544BE57C);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA.CallStatic("configureGameEngineVersion", unityEngineVersion);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = L_1;
+		String_t* L_3 = ___unityEngineVersion0;
+		NullCheck(L_2);
+		ArrayElementTypeCheck (L_2, L_3);
+		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_3);
+		NullCheck(L_0);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_0, _stringLiteralF2E34F6A095A3F7D2E6D8BE30EBA6980544BE57C, L_2, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::configureBuild(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_configureBuild_m23188E5DCC62CDB90C3ACC5BE551D7D56D8CAA2B (String_t* ___build0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB9694D53AB0B2B205E2F78263F893E138E008828);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA.CallStatic("configureBuild", build);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = L_1;
+		String_t* L_3 = ___build0;
+		NullCheck(L_2);
+		ArrayElementTypeCheck (L_2, L_3);
+		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_3);
+		NullCheck(L_0);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_0, _stringLiteralB9694D53AB0B2B205E2F78263F893E138E008828, L_2, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::configureUserId(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_configureUserId_m6D95CA57FB5ED0DE2DFEE5E3F29C7B21A5F42F25 (String_t* ___userId0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC562BC0F448C07691CFBDE22EAD87A873701634C);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA.CallStatic("configureUserId", userId);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = L_1;
+		String_t* L_3 = ___userId0;
+		NullCheck(L_2);
+		ArrayElementTypeCheck (L_2, L_3);
+		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_3);
+		NullCheck(L_0);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_0, _stringLiteralC562BC0F448C07691CFBDE22EAD87A873701634C, L_2, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::configureAutoDetectAppVersion(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_configureAutoDetectAppVersion_m57FDF8B3605AE35CE380D01A38FCD3682DC9CB0B (bool ___flag0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral74E445839FFCDFEE33DEDBE87463DE4E6E5DF4DF);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA.CallStatic("configureAutoDetectAppVersion", flag);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = L_1;
+		bool L_3 = ___flag0;
+		bool L_4 = L_3;
+		RuntimeObject* L_5 = Box(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var, &L_4);
+		NullCheck(L_2);
+		ArrayElementTypeCheck (L_2, L_5);
+		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_5);
+		NullCheck(L_0);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_0, _stringLiteral74E445839FFCDFEE33DEDBE87463DE4E6E5DF4DF, L_2, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::initialize(System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_initialize_mD4A7BC0C6EF9B99409905F482751FE5401D578DB (String_t* ___gamekey0, String_t* ___gamesecret1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AndroidJavaObject_GetStatic_TisAndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_mD7D192A35EB2B2DA3775FAB081958B72088251DD_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Array_Empty_TisRuntimeObject_m55011E8360A8199FB239A5787BA8631CDD6116FC_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral4D613657609485AE586A3379BA0E3FC13C1E1078);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral8056BE3C3CE15CE6A4170179539B588F4E93424B);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC4D54753A909546453B1B7891EBB0653041BBB09);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralD289A15F06D391673864A3B5CEDBFF42865743C1);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralFB4AE4F77150C3A8E8E4F8B23E734E0C7277B7D9);
+		s_Il2CppMethodInitialized = true;
+	}
+	AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* V_0 = NULL;
+	{
+		// UNITY_GA.CallStatic("initialize");
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___UNITY_GA_1;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1;
+		L_1 = Array_Empty_TisRuntimeObject_m55011E8360A8199FB239A5787BA8631CDD6116FC_inline(Array_Empty_TisRuntimeObject_m55011E8360A8199FB239A5787BA8631CDD6116FC_RuntimeMethod_var);
+		NullCheck(L_0);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_0, _stringLiteralD289A15F06D391673864A3B5CEDBFF42865743C1, L_1, NULL);
+		// AndroidJavaClass jc = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_2 = (AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03*)il2cpp_codegen_object_new(AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03_il2cpp_TypeInfo_var);
+		NullCheck(L_2);
+		AndroidJavaClass__ctor_mB5466169E1151B8CC44C8FED234D79984B431389(L_2, _stringLiteral4D613657609485AE586A3379BA0E3FC13C1E1078, NULL);
+		// AndroidJavaObject activity = jc.GetStatic<AndroidJavaObject>("currentActivity");
+		NullCheck(L_2);
+		AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_3;
+		L_3 = AndroidJavaObject_GetStatic_TisAndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_mD7D192A35EB2B2DA3775FAB081958B72088251DD(L_2, _stringLiteralFB4AE4F77150C3A8E8E4F8B23E734E0C7277B7D9, AndroidJavaObject_GetStatic_TisAndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_mD7D192A35EB2B2DA3775FAB081958B72088251DD_RuntimeMethod_var);
+		V_0 = L_3;
+		// GA.CallStatic("setEnabledErrorReporting", GameAnalytics.SettingsGA.NativeErrorReporting);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_4 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_5 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_6 = L_5;
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_7;
+		L_7 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_7);
+		bool L_8 = L_7->___NativeErrorReporting_86;
+		bool L_9 = L_8;
+		RuntimeObject* L_10 = Box(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var, &L_9);
+		NullCheck(L_6);
+		ArrayElementTypeCheck (L_6, L_10);
+		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_10);
+		NullCheck(L_4);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_4, _stringLiteral8056BE3C3CE15CE6A4170179539B588F4E93424B, L_6, NULL);
+		// AndroidJavaClass ga = new AndroidJavaClass("com.gameanalytics.sdk.GAPlatform");
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_11 = (AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03*)il2cpp_codegen_object_new(AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03_il2cpp_TypeInfo_var);
+		NullCheck(L_11);
+		AndroidJavaClass__ctor_mB5466169E1151B8CC44C8FED234D79984B431389(L_11, _stringLiteralC4D54753A909546453B1B7891EBB0653041BBB09, NULL);
+		// ga.CallStatic("initialize", activity);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_12 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_13 = L_12;
+		AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_14 = V_0;
+		NullCheck(L_13);
+		ArrayElementTypeCheck (L_13, L_14);
+		(L_13)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_14);
+		NullCheck(L_11);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_11, _stringLiteralD289A15F06D391673864A3B5CEDBFF42865743C1, L_13, NULL);
+		// GA.CallStatic("initialize", gamekey, gamesecret);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_15 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_16 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)2);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_17 = L_16;
+		String_t* L_18 = ___gamekey0;
+		NullCheck(L_17);
+		ArrayElementTypeCheck (L_17, L_18);
+		(L_17)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_18);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_19 = L_17;
+		String_t* L_20 = ___gamesecret1;
+		NullCheck(L_19);
+		ArrayElementTypeCheck (L_19, L_20);
+		(L_19)->SetAt(static_cast<il2cpp_array_size_t>(1), (RuntimeObject*)L_20);
+		NullCheck(L_15);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_15, _stringLiteralD289A15F06D391673864A3B5CEDBFF42865743C1, L_19, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::setCustomDimension01(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_setCustomDimension01_m8398DC6927130B5C52DB51D2A59009896F5CCDE1 (String_t* ___customDimension0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral31285D195F16DD74005A6E7B4C0B6AF34A0832EE);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA.CallStatic("setCustomDimension01", customDimension);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = L_1;
+		String_t* L_3 = ___customDimension0;
+		NullCheck(L_2);
+		ArrayElementTypeCheck (L_2, L_3);
+		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_3);
+		NullCheck(L_0);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_0, _stringLiteral31285D195F16DD74005A6E7B4C0B6AF34A0832EE, L_2, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::setCustomDimension02(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_setCustomDimension02_m0346D8BD201C5B68037636448E08E37989F655DA (String_t* ___customDimension0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralAB67F9C199D48C32FA24767A9FEE727A002DF641);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA.CallStatic("setCustomDimension02", customDimension);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = L_1;
+		String_t* L_3 = ___customDimension0;
+		NullCheck(L_2);
+		ArrayElementTypeCheck (L_2, L_3);
+		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_3);
+		NullCheck(L_0);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_0, _stringLiteralAB67F9C199D48C32FA24767A9FEE727A002DF641, L_2, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::setCustomDimension03(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_setCustomDimension03_m1BCA2DA727547DB219E480B6A39AF05047C1B997 (String_t* ___customDimension0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralBEDAD582733560845F58E8F0B84EE9617798F42F);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA.CallStatic("setCustomDimension03", customDimension);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = L_1;
+		String_t* L_3 = ___customDimension0;
+		NullCheck(L_2);
+		ArrayElementTypeCheck (L_2, L_3);
+		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_3);
+		NullCheck(L_0);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_0, _stringLiteralBEDAD582733560845F58E8F0B84EE9617798F42F, L_2, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::setGlobalCustomEventFields(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_setGlobalCustomEventFields_mB97D4143452A9C5AFFF67095650FDC98FA9D9BDD (String_t* ___customFields0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralFCC59019D73A67A24483CAF7E98A785E1BE6EE0C);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA.CallStatic("setGlobalCustomEventFields", customFields);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = L_1;
+		String_t* L_3 = ___customFields0;
+		NullCheck(L_2);
+		ArrayElementTypeCheck (L_2, L_3);
+		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_3);
+		NullCheck(L_0);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_0, _stringLiteralFCC59019D73A67A24483CAF7E98A785E1BE6EE0C, L_2, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::addBusinessEvent(System.String,System.Int32,System.String,System.String,System.String,System.String,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_addBusinessEvent_m6F80BFA3EF7BEE5375A66E16C22506BC703B8ABF (String_t* ___currency0, int32_t ___amount1, String_t* ___itemType2, String_t* ___itemId3, String_t* ___cartType4, String_t* ___fields5, bool ___mergeFields6, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2B23B138A3154846E1B588AF964F5A7270A455D9);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA.CallStatic("addBusinessEvent", currency, amount, itemType, itemId, cartType, fields, mergeFields);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)7);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = L_1;
+		String_t* L_3 = ___currency0;
+		NullCheck(L_2);
+		ArrayElementTypeCheck (L_2, L_3);
+		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_3);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_4 = L_2;
+		int32_t L_5 = ___amount1;
+		int32_t L_6 = L_5;
+		RuntimeObject* L_7 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_6);
+		NullCheck(L_4);
+		ArrayElementTypeCheck (L_4, L_7);
+		(L_4)->SetAt(static_cast<il2cpp_array_size_t>(1), (RuntimeObject*)L_7);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_8 = L_4;
+		String_t* L_9 = ___itemType2;
+		NullCheck(L_8);
+		ArrayElementTypeCheck (L_8, L_9);
+		(L_8)->SetAt(static_cast<il2cpp_array_size_t>(2), (RuntimeObject*)L_9);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_10 = L_8;
+		String_t* L_11 = ___itemId3;
+		NullCheck(L_10);
+		ArrayElementTypeCheck (L_10, L_11);
+		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(3), (RuntimeObject*)L_11);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_12 = L_10;
+		String_t* L_13 = ___cartType4;
+		NullCheck(L_12);
+		ArrayElementTypeCheck (L_12, L_13);
+		(L_12)->SetAt(static_cast<il2cpp_array_size_t>(4), (RuntimeObject*)L_13);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_14 = L_12;
+		String_t* L_15 = ___fields5;
+		NullCheck(L_14);
+		ArrayElementTypeCheck (L_14, L_15);
+		(L_14)->SetAt(static_cast<il2cpp_array_size_t>(5), (RuntimeObject*)L_15);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_16 = L_14;
+		bool L_17 = ___mergeFields6;
+		bool L_18 = L_17;
+		RuntimeObject* L_19 = Box(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var, &L_18);
+		NullCheck(L_16);
+		ArrayElementTypeCheck (L_16, L_19);
+		(L_16)->SetAt(static_cast<il2cpp_array_size_t>(6), (RuntimeObject*)L_19);
+		NullCheck(L_0);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_0, _stringLiteral2B23B138A3154846E1B588AF964F5A7270A455D9, L_16, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::addBusinessEventWithReceipt(System.String,System.Int32,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_addBusinessEventWithReceipt_m8783B6E5E24786B6006D1CB3563C22E60AE320FD (String_t* ___currency0, int32_t ___amount1, String_t* ___itemType2, String_t* ___itemId3, String_t* ___cartType4, String_t* ___receipt5, String_t* ___store6, String_t* ___signature7, String_t* ___fields8, bool ___mergeFields9, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2B23B138A3154846E1B588AF964F5A7270A455D9);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA.CallStatic("addBusinessEvent", currency, amount, itemType, itemId, cartType, receipt, store, signature, fields, mergeFields);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)((int32_t)10));
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = L_1;
+		String_t* L_3 = ___currency0;
+		NullCheck(L_2);
+		ArrayElementTypeCheck (L_2, L_3);
+		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_3);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_4 = L_2;
+		int32_t L_5 = ___amount1;
+		int32_t L_6 = L_5;
+		RuntimeObject* L_7 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_6);
+		NullCheck(L_4);
+		ArrayElementTypeCheck (L_4, L_7);
+		(L_4)->SetAt(static_cast<il2cpp_array_size_t>(1), (RuntimeObject*)L_7);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_8 = L_4;
+		String_t* L_9 = ___itemType2;
+		NullCheck(L_8);
+		ArrayElementTypeCheck (L_8, L_9);
+		(L_8)->SetAt(static_cast<il2cpp_array_size_t>(2), (RuntimeObject*)L_9);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_10 = L_8;
+		String_t* L_11 = ___itemId3;
+		NullCheck(L_10);
+		ArrayElementTypeCheck (L_10, L_11);
+		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(3), (RuntimeObject*)L_11);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_12 = L_10;
+		String_t* L_13 = ___cartType4;
+		NullCheck(L_12);
+		ArrayElementTypeCheck (L_12, L_13);
+		(L_12)->SetAt(static_cast<il2cpp_array_size_t>(4), (RuntimeObject*)L_13);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_14 = L_12;
+		String_t* L_15 = ___receipt5;
+		NullCheck(L_14);
+		ArrayElementTypeCheck (L_14, L_15);
+		(L_14)->SetAt(static_cast<il2cpp_array_size_t>(5), (RuntimeObject*)L_15);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_16 = L_14;
+		String_t* L_17 = ___store6;
+		NullCheck(L_16);
+		ArrayElementTypeCheck (L_16, L_17);
+		(L_16)->SetAt(static_cast<il2cpp_array_size_t>(6), (RuntimeObject*)L_17);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_18 = L_16;
+		String_t* L_19 = ___signature7;
+		NullCheck(L_18);
+		ArrayElementTypeCheck (L_18, L_19);
+		(L_18)->SetAt(static_cast<il2cpp_array_size_t>(7), (RuntimeObject*)L_19);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_20 = L_18;
+		String_t* L_21 = ___fields8;
+		NullCheck(L_20);
+		ArrayElementTypeCheck (L_20, L_21);
+		(L_20)->SetAt(static_cast<il2cpp_array_size_t>(8), (RuntimeObject*)L_21);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_22 = L_20;
+		bool L_23 = ___mergeFields9;
+		bool L_24 = L_23;
+		RuntimeObject* L_25 = Box(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var, &L_24);
+		NullCheck(L_22);
+		ArrayElementTypeCheck (L_22, L_25);
+		(L_22)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)9)), (RuntimeObject*)L_25);
+		NullCheck(L_0);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_0, _stringLiteral2B23B138A3154846E1B588AF964F5A7270A455D9, L_22, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::addResourceEvent(System.Int32,System.String,System.Single,System.String,System.String,System.String,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_addResourceEvent_mC6C0B888A1AC85EEAAD3484C8F34FCFAAAA51545 (int32_t ___flowType0, String_t* ___currency1, float ___amount2, String_t* ___itemType3, String_t* ___itemId4, String_t* ___fields5, bool ___mergeFields6, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA13289DFB71B385F47602CC834DCEB0F74D6F474);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA.CallStatic("addResourceEvent", flowType, currency, amount, itemType, itemId, fields, mergeFields);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)7);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = L_1;
+		int32_t L_3 = ___flowType0;
+		int32_t L_4 = L_3;
+		RuntimeObject* L_5 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_4);
+		NullCheck(L_2);
+		ArrayElementTypeCheck (L_2, L_5);
+		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_5);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_6 = L_2;
+		String_t* L_7 = ___currency1;
+		NullCheck(L_6);
+		ArrayElementTypeCheck (L_6, L_7);
+		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(1), (RuntimeObject*)L_7);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_8 = L_6;
+		float L_9 = ___amount2;
+		float L_10 = L_9;
+		RuntimeObject* L_11 = Box(Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_il2cpp_TypeInfo_var, &L_10);
+		NullCheck(L_8);
+		ArrayElementTypeCheck (L_8, L_11);
+		(L_8)->SetAt(static_cast<il2cpp_array_size_t>(2), (RuntimeObject*)L_11);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_12 = L_8;
+		String_t* L_13 = ___itemType3;
+		NullCheck(L_12);
+		ArrayElementTypeCheck (L_12, L_13);
+		(L_12)->SetAt(static_cast<il2cpp_array_size_t>(3), (RuntimeObject*)L_13);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_14 = L_12;
+		String_t* L_15 = ___itemId4;
+		NullCheck(L_14);
+		ArrayElementTypeCheck (L_14, L_15);
+		(L_14)->SetAt(static_cast<il2cpp_array_size_t>(4), (RuntimeObject*)L_15);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_16 = L_14;
+		String_t* L_17 = ___fields5;
+		NullCheck(L_16);
+		ArrayElementTypeCheck (L_16, L_17);
+		(L_16)->SetAt(static_cast<il2cpp_array_size_t>(5), (RuntimeObject*)L_17);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_18 = L_16;
+		bool L_19 = ___mergeFields6;
+		bool L_20 = L_19;
+		RuntimeObject* L_21 = Box(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var, &L_20);
+		NullCheck(L_18);
+		ArrayElementTypeCheck (L_18, L_21);
+		(L_18)->SetAt(static_cast<il2cpp_array_size_t>(6), (RuntimeObject*)L_21);
+		NullCheck(L_0);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_0, _stringLiteralA13289DFB71B385F47602CC834DCEB0F74D6F474, L_18, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::addProgressionEvent(System.Int32,System.String,System.String,System.String,System.String,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_addProgressionEvent_mEA2546D7BDEA6A920CE8AABB4D821C471BD39FCC (int32_t ___progressionStatus0, String_t* ___progression011, String_t* ___progression022, String_t* ___progression033, String_t* ___fields4, bool ___mergeFields5, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral96B02F84FA5F6E8DBB2F4D0A1F00394CF983A0F6);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA.CallStatic("addProgressionEvent", progressionStatus, progression01, progression02, progression03, fields, mergeFields);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)6);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = L_1;
+		int32_t L_3 = ___progressionStatus0;
+		int32_t L_4 = L_3;
+		RuntimeObject* L_5 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_4);
+		NullCheck(L_2);
+		ArrayElementTypeCheck (L_2, L_5);
+		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_5);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_6 = L_2;
+		String_t* L_7 = ___progression011;
+		NullCheck(L_6);
+		ArrayElementTypeCheck (L_6, L_7);
+		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(1), (RuntimeObject*)L_7);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_8 = L_6;
+		String_t* L_9 = ___progression022;
+		NullCheck(L_8);
+		ArrayElementTypeCheck (L_8, L_9);
+		(L_8)->SetAt(static_cast<il2cpp_array_size_t>(2), (RuntimeObject*)L_9);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_10 = L_8;
+		String_t* L_11 = ___progression033;
+		NullCheck(L_10);
+		ArrayElementTypeCheck (L_10, L_11);
+		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(3), (RuntimeObject*)L_11);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_12 = L_10;
+		String_t* L_13 = ___fields4;
+		NullCheck(L_12);
+		ArrayElementTypeCheck (L_12, L_13);
+		(L_12)->SetAt(static_cast<il2cpp_array_size_t>(4), (RuntimeObject*)L_13);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_14 = L_12;
+		bool L_15 = ___mergeFields5;
+		bool L_16 = L_15;
+		RuntimeObject* L_17 = Box(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var, &L_16);
+		NullCheck(L_14);
+		ArrayElementTypeCheck (L_14, L_17);
+		(L_14)->SetAt(static_cast<il2cpp_array_size_t>(5), (RuntimeObject*)L_17);
+		NullCheck(L_0);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_0, _stringLiteral96B02F84FA5F6E8DBB2F4D0A1F00394CF983A0F6, L_14, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::addProgressionEventWithScore(System.Int32,System.String,System.String,System.String,System.Int32,System.String,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_addProgressionEventWithScore_m8747B331CD1F6DD4C9A3D3D2B95672D31E53DD28 (int32_t ___progressionStatus0, String_t* ___progression011, String_t* ___progression022, String_t* ___progression033, int32_t ___score4, String_t* ___fields5, bool ___mergeFields6, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral96B02F84FA5F6E8DBB2F4D0A1F00394CF983A0F6);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA.CallStatic("addProgressionEvent", progressionStatus, progression01, progression02, progression03, (double)score, fields, mergeFields);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)7);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = L_1;
+		int32_t L_3 = ___progressionStatus0;
+		int32_t L_4 = L_3;
+		RuntimeObject* L_5 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_4);
+		NullCheck(L_2);
+		ArrayElementTypeCheck (L_2, L_5);
+		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_5);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_6 = L_2;
+		String_t* L_7 = ___progression011;
+		NullCheck(L_6);
+		ArrayElementTypeCheck (L_6, L_7);
+		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(1), (RuntimeObject*)L_7);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_8 = L_6;
+		String_t* L_9 = ___progression022;
+		NullCheck(L_8);
+		ArrayElementTypeCheck (L_8, L_9);
+		(L_8)->SetAt(static_cast<il2cpp_array_size_t>(2), (RuntimeObject*)L_9);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_10 = L_8;
+		String_t* L_11 = ___progression033;
+		NullCheck(L_10);
+		ArrayElementTypeCheck (L_10, L_11);
+		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(3), (RuntimeObject*)L_11);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_12 = L_10;
+		int32_t L_13 = ___score4;
+		double L_14 = ((double)L_13);
+		RuntimeObject* L_15 = Box(Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_il2cpp_TypeInfo_var, &L_14);
+		NullCheck(L_12);
+		ArrayElementTypeCheck (L_12, L_15);
+		(L_12)->SetAt(static_cast<il2cpp_array_size_t>(4), (RuntimeObject*)L_15);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_16 = L_12;
+		String_t* L_17 = ___fields5;
+		NullCheck(L_16);
+		ArrayElementTypeCheck (L_16, L_17);
+		(L_16)->SetAt(static_cast<il2cpp_array_size_t>(5), (RuntimeObject*)L_17);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_18 = L_16;
+		bool L_19 = ___mergeFields6;
+		bool L_20 = L_19;
+		RuntimeObject* L_21 = Box(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var, &L_20);
+		NullCheck(L_18);
+		ArrayElementTypeCheck (L_18, L_21);
+		(L_18)->SetAt(static_cast<il2cpp_array_size_t>(6), (RuntimeObject*)L_21);
+		NullCheck(L_0);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_0, _stringLiteral96B02F84FA5F6E8DBB2F4D0A1F00394CF983A0F6, L_18, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::addDesignEvent(System.String,System.String,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_addDesignEvent_mAA721152B5F32EC29C03FF585D04BD701811C806 (String_t* ___eventId0, String_t* ___fields1, bool ___mergeFields2, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral015CCB2CD38BBF6E6E56CFDDBBB340EF2654C4BB);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA.CallStatic("addDesignEvent", eventId, fields, mergeFields);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)3);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = L_1;
+		String_t* L_3 = ___eventId0;
+		NullCheck(L_2);
+		ArrayElementTypeCheck (L_2, L_3);
+		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_3);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_4 = L_2;
+		String_t* L_5 = ___fields1;
+		NullCheck(L_4);
+		ArrayElementTypeCheck (L_4, L_5);
+		(L_4)->SetAt(static_cast<il2cpp_array_size_t>(1), (RuntimeObject*)L_5);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_6 = L_4;
+		bool L_7 = ___mergeFields2;
+		bool L_8 = L_7;
+		RuntimeObject* L_9 = Box(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var, &L_8);
+		NullCheck(L_6);
+		ArrayElementTypeCheck (L_6, L_9);
+		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(2), (RuntimeObject*)L_9);
+		NullCheck(L_0);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_0, _stringLiteral015CCB2CD38BBF6E6E56CFDDBBB340EF2654C4BB, L_6, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::addDesignEventWithValue(System.String,System.Single,System.String,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_addDesignEventWithValue_m031571528EB2EFDF6B4652C163122C3C92844D29 (String_t* ___eventId0, float ___value1, String_t* ___fields2, bool ___mergeFields3, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral015CCB2CD38BBF6E6E56CFDDBBB340EF2654C4BB);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA.CallStatic("addDesignEvent", eventId, (double)value, fields, mergeFields);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)4);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = L_1;
+		String_t* L_3 = ___eventId0;
+		NullCheck(L_2);
+		ArrayElementTypeCheck (L_2, L_3);
+		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_3);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_4 = L_2;
+		float L_5 = ___value1;
+		double L_6 = ((double)L_5);
+		RuntimeObject* L_7 = Box(Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_il2cpp_TypeInfo_var, &L_6);
+		NullCheck(L_4);
+		ArrayElementTypeCheck (L_4, L_7);
+		(L_4)->SetAt(static_cast<il2cpp_array_size_t>(1), (RuntimeObject*)L_7);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_8 = L_4;
+		String_t* L_9 = ___fields2;
+		NullCheck(L_8);
+		ArrayElementTypeCheck (L_8, L_9);
+		(L_8)->SetAt(static_cast<il2cpp_array_size_t>(2), (RuntimeObject*)L_9);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_10 = L_8;
+		bool L_11 = ___mergeFields3;
+		bool L_12 = L_11;
+		RuntimeObject* L_13 = Box(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var, &L_12);
+		NullCheck(L_10);
+		ArrayElementTypeCheck (L_10, L_13);
+		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(3), (RuntimeObject*)L_13);
+		NullCheck(L_0);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_0, _stringLiteral015CCB2CD38BBF6E6E56CFDDBBB340EF2654C4BB, L_10, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::addErrorEvent(System.Int32,System.String,System.String,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_addErrorEvent_m634981537902843A0501DB5F3BDCE0D19E48554A (int32_t ___severity0, String_t* ___message1, String_t* ___fields2, bool ___mergeFields3, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral8441CEC71F290BBCA8EC14A87537F8ADF3304911);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA.CallStatic("addErrorEvent", severity, message, fields, mergeFields);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)4);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = L_1;
+		int32_t L_3 = ___severity0;
+		int32_t L_4 = L_3;
+		RuntimeObject* L_5 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_4);
+		NullCheck(L_2);
+		ArrayElementTypeCheck (L_2, L_5);
+		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_5);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_6 = L_2;
+		String_t* L_7 = ___message1;
+		NullCheck(L_6);
+		ArrayElementTypeCheck (L_6, L_7);
+		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(1), (RuntimeObject*)L_7);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_8 = L_6;
+		String_t* L_9 = ___fields2;
+		NullCheck(L_8);
+		ArrayElementTypeCheck (L_8, L_9);
+		(L_8)->SetAt(static_cast<il2cpp_array_size_t>(2), (RuntimeObject*)L_9);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_10 = L_8;
+		bool L_11 = ___mergeFields3;
+		bool L_12 = L_11;
+		RuntimeObject* L_13 = Box(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var, &L_12);
+		NullCheck(L_10);
+		ArrayElementTypeCheck (L_10, L_13);
+		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(3), (RuntimeObject*)L_13);
+		NullCheck(L_0);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_0, _stringLiteral8441CEC71F290BBCA8EC14A87537F8ADF3304911, L_10, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::addAdEventWithDuration(System.Int32,System.Int32,System.String,System.String,System.Int64,System.String,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_addAdEventWithDuration_m3DFBBDCBFD86CDB2D1A310C4D823CCB51E46AC6D (int32_t ___adAction0, int32_t ___adType1, String_t* ___adSdkName2, String_t* ___adPlacement3, int64_t ___duration4, String_t* ___fields5, bool ___mergeFields6, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral7ECAD1D48B0772028633E9CBEC73902F9D699DB8);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA.CallStatic("addAdEvent", adAction, adType, adSdkName, adPlacement, duration, fields, mergeFields);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)7);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = L_1;
+		int32_t L_3 = ___adAction0;
+		int32_t L_4 = L_3;
+		RuntimeObject* L_5 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_4);
+		NullCheck(L_2);
+		ArrayElementTypeCheck (L_2, L_5);
+		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_5);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_6 = L_2;
+		int32_t L_7 = ___adType1;
+		int32_t L_8 = L_7;
+		RuntimeObject* L_9 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_8);
+		NullCheck(L_6);
+		ArrayElementTypeCheck (L_6, L_9);
+		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(1), (RuntimeObject*)L_9);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_10 = L_6;
+		String_t* L_11 = ___adSdkName2;
+		NullCheck(L_10);
+		ArrayElementTypeCheck (L_10, L_11);
+		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(2), (RuntimeObject*)L_11);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_12 = L_10;
+		String_t* L_13 = ___adPlacement3;
+		NullCheck(L_12);
+		ArrayElementTypeCheck (L_12, L_13);
+		(L_12)->SetAt(static_cast<il2cpp_array_size_t>(3), (RuntimeObject*)L_13);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_14 = L_12;
+		int64_t L_15 = ___duration4;
+		int64_t L_16 = L_15;
+		RuntimeObject* L_17 = Box(Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_il2cpp_TypeInfo_var, &L_16);
+		NullCheck(L_14);
+		ArrayElementTypeCheck (L_14, L_17);
+		(L_14)->SetAt(static_cast<il2cpp_array_size_t>(4), (RuntimeObject*)L_17);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_18 = L_14;
+		String_t* L_19 = ___fields5;
+		NullCheck(L_18);
+		ArrayElementTypeCheck (L_18, L_19);
+		(L_18)->SetAt(static_cast<il2cpp_array_size_t>(5), (RuntimeObject*)L_19);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_20 = L_18;
+		bool L_21 = ___mergeFields6;
+		bool L_22 = L_21;
+		RuntimeObject* L_23 = Box(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var, &L_22);
+		NullCheck(L_20);
+		ArrayElementTypeCheck (L_20, L_23);
+		(L_20)->SetAt(static_cast<il2cpp_array_size_t>(6), (RuntimeObject*)L_23);
+		NullCheck(L_0);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_0, _stringLiteral7ECAD1D48B0772028633E9CBEC73902F9D699DB8, L_20, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::addAdEventWithReason(System.Int32,System.Int32,System.String,System.String,System.Int32,System.String,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_addAdEventWithReason_m43528F829CB40B6464343C7958FDFFBBBC943394 (int32_t ___adAction0, int32_t ___adType1, String_t* ___adSdkName2, String_t* ___adPlacement3, int32_t ___noAdReason4, String_t* ___fields5, bool ___mergeFields6, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral7ECAD1D48B0772028633E9CBEC73902F9D699DB8);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA.CallStatic("addAdEvent", adAction, adType, adSdkName, adPlacement, noAdReason, fields, mergeFields);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)7);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = L_1;
+		int32_t L_3 = ___adAction0;
+		int32_t L_4 = L_3;
+		RuntimeObject* L_5 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_4);
+		NullCheck(L_2);
+		ArrayElementTypeCheck (L_2, L_5);
+		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_5);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_6 = L_2;
+		int32_t L_7 = ___adType1;
+		int32_t L_8 = L_7;
+		RuntimeObject* L_9 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_8);
+		NullCheck(L_6);
+		ArrayElementTypeCheck (L_6, L_9);
+		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(1), (RuntimeObject*)L_9);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_10 = L_6;
+		String_t* L_11 = ___adSdkName2;
+		NullCheck(L_10);
+		ArrayElementTypeCheck (L_10, L_11);
+		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(2), (RuntimeObject*)L_11);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_12 = L_10;
+		String_t* L_13 = ___adPlacement3;
+		NullCheck(L_12);
+		ArrayElementTypeCheck (L_12, L_13);
+		(L_12)->SetAt(static_cast<il2cpp_array_size_t>(3), (RuntimeObject*)L_13);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_14 = L_12;
+		int32_t L_15 = ___noAdReason4;
+		int32_t L_16 = L_15;
+		RuntimeObject* L_17 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_16);
+		NullCheck(L_14);
+		ArrayElementTypeCheck (L_14, L_17);
+		(L_14)->SetAt(static_cast<il2cpp_array_size_t>(4), (RuntimeObject*)L_17);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_18 = L_14;
+		String_t* L_19 = ___fields5;
+		NullCheck(L_18);
+		ArrayElementTypeCheck (L_18, L_19);
+		(L_18)->SetAt(static_cast<il2cpp_array_size_t>(5), (RuntimeObject*)L_19);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_20 = L_18;
+		bool L_21 = ___mergeFields6;
+		bool L_22 = L_21;
+		RuntimeObject* L_23 = Box(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var, &L_22);
+		NullCheck(L_20);
+		ArrayElementTypeCheck (L_20, L_23);
+		(L_20)->SetAt(static_cast<il2cpp_array_size_t>(6), (RuntimeObject*)L_23);
+		NullCheck(L_0);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_0, _stringLiteral7ECAD1D48B0772028633E9CBEC73902F9D699DB8, L_20, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::addAdEvent(System.Int32,System.Int32,System.String,System.String,System.String,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_addAdEvent_mDE7384A9E010ADDB46BE41C6482ABA931FD8DFB6 (int32_t ___adAction0, int32_t ___adType1, String_t* ___adSdkName2, String_t* ___adPlacement3, String_t* ___fields4, bool ___mergeFields5, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral7ECAD1D48B0772028633E9CBEC73902F9D699DB8);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA.CallStatic("addAdEvent", adAction, adType, adSdkName, adPlacement, fields, mergeFields);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)6);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = L_1;
+		int32_t L_3 = ___adAction0;
+		int32_t L_4 = L_3;
+		RuntimeObject* L_5 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_4);
+		NullCheck(L_2);
+		ArrayElementTypeCheck (L_2, L_5);
+		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_5);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_6 = L_2;
+		int32_t L_7 = ___adType1;
+		int32_t L_8 = L_7;
+		RuntimeObject* L_9 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_8);
+		NullCheck(L_6);
+		ArrayElementTypeCheck (L_6, L_9);
+		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(1), (RuntimeObject*)L_9);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_10 = L_6;
+		String_t* L_11 = ___adSdkName2;
+		NullCheck(L_10);
+		ArrayElementTypeCheck (L_10, L_11);
+		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(2), (RuntimeObject*)L_11);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_12 = L_10;
+		String_t* L_13 = ___adPlacement3;
+		NullCheck(L_12);
+		ArrayElementTypeCheck (L_12, L_13);
+		(L_12)->SetAt(static_cast<il2cpp_array_size_t>(3), (RuntimeObject*)L_13);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_14 = L_12;
+		String_t* L_15 = ___fields4;
+		NullCheck(L_14);
+		ArrayElementTypeCheck (L_14, L_15);
+		(L_14)->SetAt(static_cast<il2cpp_array_size_t>(4), (RuntimeObject*)L_15);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_16 = L_14;
+		bool L_17 = ___mergeFields5;
+		bool L_18 = L_17;
+		RuntimeObject* L_19 = Box(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var, &L_18);
+		NullCheck(L_16);
+		ArrayElementTypeCheck (L_16, L_19);
+		(L_16)->SetAt(static_cast<il2cpp_array_size_t>(5), (RuntimeObject*)L_19);
+		NullCheck(L_0);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_0, _stringLiteral7ECAD1D48B0772028633E9CBEC73902F9D699DB8, L_16, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::setEnabledInfoLog(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_setEnabledInfoLog_m546544B22CDB5B817BDFE971350F802900CB000D (bool ___enabled0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF15EF878E01CA04ACE5F6380226D7B7A2968446C);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA.CallStatic("setEnabledInfoLog", enabled);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = L_1;
+		bool L_3 = ___enabled0;
+		bool L_4 = L_3;
+		RuntimeObject* L_5 = Box(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var, &L_4);
+		NullCheck(L_2);
+		ArrayElementTypeCheck (L_2, L_5);
+		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_5);
+		NullCheck(L_0);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_0, _stringLiteralF15EF878E01CA04ACE5F6380226D7B7A2968446C, L_2, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::setEnabledVerboseLog(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_setEnabledVerboseLog_m3E420457D90FD9F4BE7B64BBE0175ACC47410668 (bool ___enabled0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral08388D377C0BD04E3F1B2F96CE9C31E779E49DD9);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA.CallStatic("setEnabledVerboseLog", enabled);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = L_1;
+		bool L_3 = ___enabled0;
+		bool L_4 = L_3;
+		RuntimeObject* L_5 = Box(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var, &L_4);
+		NullCheck(L_2);
+		ArrayElementTypeCheck (L_2, L_5);
+		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_5);
+		NullCheck(L_0);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_0, _stringLiteral08388D377C0BD04E3F1B2F96CE9C31E779E49DD9, L_2, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::setManualSessionHandling(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_setManualSessionHandling_m08681092424CDAB0F4DDC4393FFB99FC6758AD4B (bool ___enabled0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral4E53329DE4E527EDC303CC21D56534B896B2F9EE);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA.CallStatic("setEnabledManualSessionHandling", enabled);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = L_1;
+		bool L_3 = ___enabled0;
+		bool L_4 = L_3;
+		RuntimeObject* L_5 = Box(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var, &L_4);
+		NullCheck(L_2);
+		ArrayElementTypeCheck (L_2, L_5);
+		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_5);
+		NullCheck(L_0);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_0, _stringLiteral4E53329DE4E527EDC303CC21D56534B896B2F9EE, L_2, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::setEventSubmission(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_setEventSubmission_m2CB64E00A5A4C3E23813B3FDB66199A565AA883A (bool ___enabled0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral79CB71CEF575489D26140DB7BB4D3F77FF65EA19);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA.CallStatic("setEnabledEventSubmission", enabled);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = L_1;
+		bool L_3 = ___enabled0;
+		bool L_4 = L_3;
+		RuntimeObject* L_5 = Box(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var, &L_4);
+		NullCheck(L_2);
+		ArrayElementTypeCheck (L_2, L_5);
+		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_5);
+		NullCheck(L_0);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_0, _stringLiteral79CB71CEF575489D26140DB7BB4D3F77FF65EA19, L_2, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::setEventSubmission(System.Boolean,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_setEventSubmission_m053BC411541852C5D64AE6D024A1584BAC773C96 (bool ___enabled0, bool ___doCacheLocally1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral79CB71CEF575489D26140DB7BB4D3F77FF65EA19);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA.CallStatic("setEnabledEventSubmission", enabled, doCacheLocally);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)2);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = L_1;
+		bool L_3 = ___enabled0;
+		bool L_4 = L_3;
+		RuntimeObject* L_5 = Box(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var, &L_4);
+		NullCheck(L_2);
+		ArrayElementTypeCheck (L_2, L_5);
+		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_5);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_6 = L_2;
+		bool L_7 = ___doCacheLocally1;
+		bool L_8 = L_7;
+		RuntimeObject* L_9 = Box(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var, &L_8);
+		NullCheck(L_6);
+		ArrayElementTypeCheck (L_6, L_9);
+		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(1), (RuntimeObject*)L_9);
+		NullCheck(L_0);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_0, _stringLiteral79CB71CEF575489D26140DB7BB4D3F77FF65EA19, L_6, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::gameAnalyticsStartSession()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_gameAnalyticsStartSession_mB2B4F8B2BF627FFDB7D28208F6DF706AF193B8C1 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Array_Empty_TisRuntimeObject_m55011E8360A8199FB239A5787BA8631CDD6116FC_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral4820E8CDC32B30E1D130C11A2BF25A3E31B6997F);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA.CallStatic("startSession");
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1;
+		L_1 = Array_Empty_TisRuntimeObject_m55011E8360A8199FB239A5787BA8631CDD6116FC_inline(Array_Empty_TisRuntimeObject_m55011E8360A8199FB239A5787BA8631CDD6116FC_RuntimeMethod_var);
+		NullCheck(L_0);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_0, _stringLiteral4820E8CDC32B30E1D130C11A2BF25A3E31B6997F, L_1, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::gameAnalyticsEndSession()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_gameAnalyticsEndSession_m1F1DF07F0E0EE687C83489FB9D2E1F62AAD9F1E7 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Array_Empty_TisRuntimeObject_m55011E8360A8199FB239A5787BA8631CDD6116FC_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF2953CA0E62385162E3A664B9CE361C31C7DEB0A);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA.CallStatic("endSession");
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1;
+		L_1 = Array_Empty_TisRuntimeObject_m55011E8360A8199FB239A5787BA8631CDD6116FC_inline(Array_Empty_TisRuntimeObject_m55011E8360A8199FB239A5787BA8631CDD6116FC_RuntimeMethod_var);
+		NullCheck(L_0);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_0, _stringLiteralF2953CA0E62385162E3A664B9CE361C31C7DEB0A, L_1, NULL);
+		// }
+		return;
+	}
+}
+// System.String GameAnalyticsSDK.Wrapper.GA_Wrapper::getRemoteConfigsValueAsString(System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GA_Wrapper_getRemoteConfigsValueAsString_m1F17792DA7A4927441B07A3AB693AC2B75298022 (String_t* ___key0, String_t* ___defaultValue1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AndroidJavaObject_CallStatic_TisString_t_mB5DC41208BD7C326A089C20F4F1C2B8B2444ACC3_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral65FAF8D90B5CCEF5B5CCCF01ACF17925A1A582C7);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// return GA.CallStatic<string>("getRemoteConfigsValueAsString", key, defaultValue);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)2);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = L_1;
+		String_t* L_3 = ___key0;
+		NullCheck(L_2);
+		ArrayElementTypeCheck (L_2, L_3);
+		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_3);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_4 = L_2;
+		String_t* L_5 = ___defaultValue1;
+		NullCheck(L_4);
+		ArrayElementTypeCheck (L_4, L_5);
+		(L_4)->SetAt(static_cast<il2cpp_array_size_t>(1), (RuntimeObject*)L_5);
+		NullCheck(L_0);
+		String_t* L_6;
+		L_6 = AndroidJavaObject_CallStatic_TisString_t_mB5DC41208BD7C326A089C20F4F1C2B8B2444ACC3(L_0, _stringLiteral65FAF8D90B5CCEF5B5CCCF01ACF17925A1A582C7, L_4, AndroidJavaObject_CallStatic_TisString_t_mB5DC41208BD7C326A089C20F4F1C2B8B2444ACC3_RuntimeMethod_var);
+		return L_6;
+	}
+}
+// System.Boolean GameAnalyticsSDK.Wrapper.GA_Wrapper::isRemoteConfigsReady()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GA_Wrapper_isRemoteConfigsReady_m19C0565843FB509AD355180887FD92DE7BB69678 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AndroidJavaObject_CallStatic_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mE956BC9A30BEC746DE593C53C1B8DB6A685185A6_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Array_Empty_TisRuntimeObject_m55011E8360A8199FB239A5787BA8631CDD6116FC_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral9F664AE78A9B4FEFE4CF96252F02E532313E7AC5);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// return GA.CallStatic<bool>("isRemoteConfigsReady");
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1;
+		L_1 = Array_Empty_TisRuntimeObject_m55011E8360A8199FB239A5787BA8631CDD6116FC_inline(Array_Empty_TisRuntimeObject_m55011E8360A8199FB239A5787BA8631CDD6116FC_RuntimeMethod_var);
+		NullCheck(L_0);
+		bool L_2;
+		L_2 = AndroidJavaObject_CallStatic_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mE956BC9A30BEC746DE593C53C1B8DB6A685185A6(L_0, _stringLiteral9F664AE78A9B4FEFE4CF96252F02E532313E7AC5, L_1, AndroidJavaObject_CallStatic_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mE956BC9A30BEC746DE593C53C1B8DB6A685185A6_RuntimeMethod_var);
+		return L_2;
+	}
+}
+// System.String GameAnalyticsSDK.Wrapper.GA_Wrapper::getRemoteConfigsContentAsString()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GA_Wrapper_getRemoteConfigsContentAsString_m1A20AA49FDE36DE5B95DAAFACC83D0EB7787FF76 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AndroidJavaObject_CallStatic_TisString_t_mB5DC41208BD7C326A089C20F4F1C2B8B2444ACC3_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Array_Empty_TisRuntimeObject_m55011E8360A8199FB239A5787BA8631CDD6116FC_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2E0449FA707BC9768E10EA50D55BE65D7AF8EAB8);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// return GA.CallStatic<string>("getRemoteConfigsContentAsString");
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1;
+		L_1 = Array_Empty_TisRuntimeObject_m55011E8360A8199FB239A5787BA8631CDD6116FC_inline(Array_Empty_TisRuntimeObject_m55011E8360A8199FB239A5787BA8631CDD6116FC_RuntimeMethod_var);
+		NullCheck(L_0);
+		String_t* L_2;
+		L_2 = AndroidJavaObject_CallStatic_TisString_t_mB5DC41208BD7C326A089C20F4F1C2B8B2444ACC3(L_0, _stringLiteral2E0449FA707BC9768E10EA50D55BE65D7AF8EAB8, L_1, AndroidJavaObject_CallStatic_TisString_t_mB5DC41208BD7C326A089C20F4F1C2B8B2444ACC3_RuntimeMethod_var);
+		return L_2;
+	}
+}
+// System.String GameAnalyticsSDK.Wrapper.GA_Wrapper::getABTestingId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GA_Wrapper_getABTestingId_m34686C70383EED6E3C8A152D7F559E0019508C8F (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AndroidJavaObject_CallStatic_TisString_t_mB5DC41208BD7C326A089C20F4F1C2B8B2444ACC3_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Array_Empty_TisRuntimeObject_m55011E8360A8199FB239A5787BA8631CDD6116FC_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral27E957AADF1C70CC51E628168C425AAB88D16126);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// return GA.CallStatic<string>("getABTestingId");
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1;
+		L_1 = Array_Empty_TisRuntimeObject_m55011E8360A8199FB239A5787BA8631CDD6116FC_inline(Array_Empty_TisRuntimeObject_m55011E8360A8199FB239A5787BA8631CDD6116FC_RuntimeMethod_var);
+		NullCheck(L_0);
+		String_t* L_2;
+		L_2 = AndroidJavaObject_CallStatic_TisString_t_mB5DC41208BD7C326A089C20F4F1C2B8B2444ACC3(L_0, _stringLiteral27E957AADF1C70CC51E628168C425AAB88D16126, L_1, AndroidJavaObject_CallStatic_TisString_t_mB5DC41208BD7C326A089C20F4F1C2B8B2444ACC3_RuntimeMethod_var);
+		return L_2;
+	}
+}
+// System.String GameAnalyticsSDK.Wrapper.GA_Wrapper::getABTestingVariantId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GA_Wrapper_getABTestingVariantId_m353325510E6251C64E6E337E69F8CAD90C0085A4 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AndroidJavaObject_CallStatic_TisString_t_mB5DC41208BD7C326A089C20F4F1C2B8B2444ACC3_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Array_Empty_TisRuntimeObject_m55011E8360A8199FB239A5787BA8631CDD6116FC_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE9BC1A3D21351F39B3E432D0B658756E48615E11);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// return GA.CallStatic<string>("getABTestingVariantId");
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1;
+		L_1 = Array_Empty_TisRuntimeObject_m55011E8360A8199FB239A5787BA8631CDD6116FC_inline(Array_Empty_TisRuntimeObject_m55011E8360A8199FB239A5787BA8631CDD6116FC_RuntimeMethod_var);
+		NullCheck(L_0);
+		String_t* L_2;
+		L_2 = AndroidJavaObject_CallStatic_TisString_t_mB5DC41208BD7C326A089C20F4F1C2B8B2444ACC3(L_0, _stringLiteralE9BC1A3D21351F39B3E432D0B658756E48615E11, L_1, AndroidJavaObject_CallStatic_TisString_t_mB5DC41208BD7C326A089C20F4F1C2B8B2444ACC3_RuntimeMethod_var);
+		return L_2;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::startTimer(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_startTimer_m53191BD1D6DE7A7861D4B93771B5EEEF7620952F (String_t* ___key0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE94D874FD37A697F10914D313F46F3F3000D49E6);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA.CallStatic("startTimer", key);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = L_1;
+		String_t* L_3 = ___key0;
+		NullCheck(L_2);
+		ArrayElementTypeCheck (L_2, L_3);
+		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_3);
+		NullCheck(L_0);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_0, _stringLiteralE94D874FD37A697F10914D313F46F3F3000D49E6, L_2, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::pauseTimer(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_pauseTimer_m8B880B4F5697B7529DAC6C68AFB46E48C0576E66 (String_t* ___key0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral10A0F5DFA3E846ECABECD683BEA957DE1CF520AE);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA.CallStatic("pauseTimer", key);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = L_1;
+		String_t* L_3 = ___key0;
+		NullCheck(L_2);
+		ArrayElementTypeCheck (L_2, L_3);
+		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_3);
+		NullCheck(L_0);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_0, _stringLiteral10A0F5DFA3E846ECABECD683BEA957DE1CF520AE, L_2, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::resumeTimer(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_resumeTimer_m7E5693B442B1EB5153F1D083999B0A14621C8620 (String_t* ___key0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralAB6F2E0DB1FB0C1AFD8616720A485A4C069DF70F);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA.CallStatic("resumeTimer", key);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = L_1;
+		String_t* L_3 = ___key0;
+		NullCheck(L_2);
+		ArrayElementTypeCheck (L_2, L_3);
+		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_3);
+		NullCheck(L_0);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_0, _stringLiteralAB6F2E0DB1FB0C1AFD8616720A485A4C069DF70F, L_2, NULL);
+		// }
+		return;
+	}
+}
+// System.Int64 GameAnalyticsSDK.Wrapper.GA_Wrapper::stopTimer(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t GA_Wrapper_stopTimer_m6A67AD63F152648A65B7E542F64EF2B17CCD4DAB (String_t* ___key0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AndroidJavaObject_CallStatic_TisInt64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_m2FC8ACAFE956D789EAA03558DC9E281FA48D6243_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralD65752316C699F245DF688CFE74146D9BEC98B5F);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// return GA.CallStatic<long>("stopTimer", key);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = L_1;
+		String_t* L_3 = ___key0;
+		NullCheck(L_2);
+		ArrayElementTypeCheck (L_2, L_3);
+		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_3);
+		NullCheck(L_0);
+		int64_t L_4;
+		L_4 = AndroidJavaObject_CallStatic_TisInt64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_m2FC8ACAFE956D789EAA03558DC9E281FA48D6243(L_0, _stringLiteralD65752316C699F245DF688CFE74146D9BEC98B5F, L_2, AndroidJavaObject_CallStatic_TisInt64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_m2FC8ACAFE956D789EAA03558DC9E281FA48D6243_RuntimeMethod_var);
+		return L_4;
+	}
+}
+// System.String GameAnalyticsSDK.Wrapper.GA_Wrapper::getUserId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GA_Wrapper_getUserId_mAA12C240AFA99B37C763B5AA9B66B6C2B7875684 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AndroidJavaObject_CallStatic_TisString_t_mB5DC41208BD7C326A089C20F4F1C2B8B2444ACC3_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Array_Empty_TisRuntimeObject_m55011E8360A8199FB239A5787BA8631CDD6116FC_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral66665E2BEFC686BD3D1F687AAD015E67612E9FD8);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// return GA.CallStatic<string>("getUserId");
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1;
+		L_1 = Array_Empty_TisRuntimeObject_m55011E8360A8199FB239A5787BA8631CDD6116FC_inline(Array_Empty_TisRuntimeObject_m55011E8360A8199FB239A5787BA8631CDD6116FC_RuntimeMethod_var);
+		NullCheck(L_0);
+		String_t* L_2;
+		L_2 = AndroidJavaObject_CallStatic_TisString_t_mB5DC41208BD7C326A089C20F4F1C2B8B2444ACC3(L_0, _stringLiteral66665E2BEFC686BD3D1F687AAD015E67612E9FD8, L_1, AndroidJavaObject_CallStatic_TisString_t_mB5DC41208BD7C326A089C20F4F1C2B8B2444ACC3_RuntimeMethod_var);
+		return L_2;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::enableGAIDTracking(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_enableGAIDTracking_mD27897FA4EFBE0704D65D8576DBCB6B06D272C12 (bool ___flag0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral1B27A9ECD18C9941158F6F9DF02F3D3D74038208);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA.CallStatic("setGAIDTracking", flag);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = L_1;
+		bool L_3 = ___flag0;
+		bool L_4 = L_3;
+		RuntimeObject* L_5 = Box(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var, &L_4);
+		NullCheck(L_2);
+		ArrayElementTypeCheck (L_2, L_5);
+		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_5);
+		NullCheck(L_0);
+		AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C(L_0, _stringLiteral1B27A9ECD18C9941158F6F9DF02F3D3D74038208, L_2, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetAvailableCustomDimensions01(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetAvailableCustomDimensions01_mB2916A6C4C386D0CA0F6973239813CD2E6AEDC70 (String_t* ___list0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// configureAvailableCustomDimensions01 (list);
+		String_t* L_0 = ___list0;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_configureAvailableCustomDimensions01_mA9A29D834278DDEFBBC9D1C6420B480D6AD355A1(L_0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetAvailableCustomDimensions02(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetAvailableCustomDimensions02_m34839687B2D589C9EAB4450BC3D5996312A9BB50 (String_t* ___list0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// configureAvailableCustomDimensions02 (list);
+		String_t* L_0 = ___list0;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_configureAvailableCustomDimensions02_m94A0DC5E7614862A93F6496C5B7345493DF6C68F(L_0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetAvailableCustomDimensions03(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetAvailableCustomDimensions03_m88F6C5FD2FBFA70009C476066B270114CE07C362 (String_t* ___list0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// configureAvailableCustomDimensions03 (list);
+		String_t* L_0 = ___list0;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_configureAvailableCustomDimensions03_m7161C4D2EDAA86BA7155B20B4088C7EB7A387E20(L_0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetAvailableResourceCurrencies(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetAvailableResourceCurrencies_m0CCA57E42250ED4D7954DFE683FECAF2CBF5D8B0 (String_t* ___list0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// configureAvailableResourceCurrencies (list);
+		String_t* L_0 = ___list0;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_configureAvailableResourceCurrencies_mEDFE9F40AF77096B668094F1B846C7D290A95ABB(L_0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetAvailableResourceItemTypes(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetAvailableResourceItemTypes_m3A80294D38391DF4C2532E6A1C147A846ACB91CF (String_t* ___list0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// configureAvailableResourceItemTypes (list);
+		String_t* L_0 = ___list0;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_configureAvailableResourceItemTypes_m02C078A30B56F77B17B360BDCB8B6001FC54C003(L_0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetUnitySdkVersion(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetUnitySdkVersion_m7DAE400363175129CAF706E57BDE992A4928E568 (String_t* ___unitySdkVersion0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// configureSdkGameEngineVersion (unitySdkVersion);
+		String_t* L_0 = ___unitySdkVersion0;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_configureSdkGameEngineVersion_m65CA415F51159BBB0C50BA0ED773BBDA6C547145(L_0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetUnityEngineVersion(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetUnityEngineVersion_m06EEA206DEB727F9088ABF7896D1D79DC30C42E7 (String_t* ___unityEngineVersion0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// configureGameEngineVersion (unityEngineVersion);
+		String_t* L_0 = ___unityEngineVersion0;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_configureGameEngineVersion_mBFA8926E3E623D1B4241970F978D00E6BE52EAB4(L_0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetBuild(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetBuild_mB3C649A6F93C39A8205CBFECF78706167F1A429B (String_t* ___build0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// configureBuild (build);
+		String_t* L_0 = ___build0;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_configureBuild_m23188E5DCC62CDB90C3ACC5BE551D7D56D8CAA2B(L_0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetCustomUserId(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetCustomUserId_mFF5861C9FBDF548140010C029D82796CB9E972AC (String_t* ___userId0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// configureUserId (userId);
+		String_t* L_0 = ___userId0;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_configureUserId_m6D95CA57FB5ED0DE2DFEE5E3F29C7B21A5F42F25(L_0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetEnabledManualSessionHandling(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetEnabledManualSessionHandling_mB0DC78931F279113208AF57AF04BC65D162A69F1 (bool ___enabled0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// setManualSessionHandling (enabled);
+		bool L_0 = ___enabled0;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_setManualSessionHandling_m08681092424CDAB0F4DDC4393FFB99FC6758AD4B(L_0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetEnabledEventSubmission(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetEnabledEventSubmission_mAB11A6FC670C593AD8942969750FBA321ED531AA (bool ___enabled0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// setEventSubmission (enabled);
+		bool L_0 = ___enabled0;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_setEventSubmission_m2CB64E00A5A4C3E23813B3FDB66199A565AA883A(L_0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetEnabledEventSubmission(System.Boolean,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetEnabledEventSubmission_mB675D766787F8637DDE6BD47F48D51F093B57964 (bool ___enabled0, bool ___doCache1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// setEventSubmission (enabled, doCache);
+		bool L_0 = ___enabled0;
+		bool L_1 = ___doCache1;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_setEventSubmission_m053BC411541852C5D64AE6D024A1584BAC773C96(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetAutoDetectAppVersion(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetAutoDetectAppVersion_mCB44FF2BD8F9F0A43DF7F1C844ABCEE83FAA7B06 (bool ___flag0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// configureAutoDetectAppVersion (flag);
+		bool L_0 = ___flag0;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_configureAutoDetectAppVersion_m57FDF8B3605AE35CE380D01A38FCD3682DC9CB0B(L_0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::StartSession()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_StartSession_m018850664CC04B029F274D4360ACFB5513E08B8F (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral02B4E2501F93BE4E04E1772DF693AC404C40FD2C);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if (GameAnalyticsSDK.State.GAState.IsManualSessionHandlingEnabled()) {
+		bool L_0;
+		L_0 = GAState_IsManualSessionHandlingEnabled_mC5668A64BE36530FDDD6F98D26CF2CE4A246A1C0(NULL);
+		if (!L_0)
+		{
+			goto IL_000d;
+		}
+	}
+	{
+		// gameAnalyticsStartSession ();
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_gameAnalyticsStartSession_mB2B4F8B2BF627FFDB7D28208F6DF706AF193B8C1(NULL);
+		return;
+	}
+
+IL_000d:
+	{
+		// Debug.Log ("Manual session handling is not enabled. \nPlease check the \"Use manual session handling\" option in the \"Advanced\" section of the Settings object.");
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m86567BCF22BBE7809747817453CACA0E41E68219(_stringLiteral02B4E2501F93BE4E04E1772DF693AC404C40FD2C, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::EndSession()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_EndSession_m36F1B931E48430612A3E32DFB55981175CE3391B (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral02B4E2501F93BE4E04E1772DF693AC404C40FD2C);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if (GameAnalyticsSDK.State.GAState.IsManualSessionHandlingEnabled()) {
+		bool L_0;
+		L_0 = GAState_IsManualSessionHandlingEnabled_mC5668A64BE36530FDDD6F98D26CF2CE4A246A1C0(NULL);
+		if (!L_0)
+		{
+			goto IL_000d;
+		}
+	}
+	{
+		// gameAnalyticsEndSession ();
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_gameAnalyticsEndSession_m1F1DF07F0E0EE687C83489FB9D2E1F62AAD9F1E7(NULL);
+		return;
+	}
+
+IL_000d:
+	{
+		// Debug.Log ("Manual session handling is not enabled. \nPlease check the \"Use manual session handling\" option in the \"Advanced\" section of the Settings object.");
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m86567BCF22BBE7809747817453CACA0E41E68219(_stringLiteral02B4E2501F93BE4E04E1772DF693AC404C40FD2C, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::Initialize(System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_Initialize_mB24C51151B599B8290D6BB7363A7CEB40D391CF4 (String_t* ___gamekey0, String_t* ___gamesecret1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// initialize (gamekey, gamesecret);
+		String_t* L_0 = ___gamekey0;
+		String_t* L_1 = ___gamesecret1;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_initialize_mD4A7BC0C6EF9B99409905F482751FE5401D578DB(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetCustomDimension01(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetCustomDimension01_mDA83933451EC7C24E9BC50344BA9816BCB9F43F1 (String_t* ___customDimension0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// setCustomDimension01 (customDimension);
+		String_t* L_0 = ___customDimension0;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_setCustomDimension01_m8398DC6927130B5C52DB51D2A59009896F5CCDE1(L_0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetCustomDimension02(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetCustomDimension02_m623BBD4E7205D3727EADD3D18B14AD08F5505D27 (String_t* ___customDimension0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// setCustomDimension02 (customDimension);
+		String_t* L_0 = ___customDimension0;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_setCustomDimension02_m0346D8BD201C5B68037636448E08E37989F655DA(L_0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetCustomDimension03(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetCustomDimension03_m3B7628E47B27FF0407E694026B224A3D155F5A6F (String_t* ___customDimension0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// setCustomDimension03 (customDimension);
+		String_t* L_0 = ___customDimension0;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_setCustomDimension03_m1BCA2DA727547DB219E480B6A39AF05047C1B997(L_0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetGlobalCustomEventFields(System.Collections.Generic.IDictionary`2<System.String,System.Object>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetGlobalCustomEventFields_m238A0F0F4F661005B8F6934298172D3B2F0F1C94 (RuntimeObject* ___customFields0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// string fieldsAsString = DictionaryToJsonString(customFields);
+		RuntimeObject* L_0 = ___customFields0;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		String_t* L_1;
+		L_1 = GA_Wrapper_DictionaryToJsonString_m5A9EA249CB82587ACC4350A0C0E44FB90E7B38E3(L_0, NULL);
+		// setGlobalCustomEventFields(fieldsAsString);
+		GA_Wrapper_setGlobalCustomEventFields_mB97D4143452A9C5AFFF67095650FDC98FA9D9BDD(L_1, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::AddBusinessEventWithReceipt(System.String,System.Int32,System.String,System.String,System.String,System.String,System.String,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_AddBusinessEventWithReceipt_m966A9004B995744575E045CD61EB152F78E6F3C1 (String_t* ___currency0, int32_t ___amount1, String_t* ___itemType2, String_t* ___itemId3, String_t* ___cartType4, String_t* ___receipt5, String_t* ___store6, String_t* ___signature7, RuntimeObject* ___fields8, bool ___mergeFields9, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* V_0 = NULL;
+	{
+		// string fieldsAsString = DictionaryToJsonString(fields);
+		RuntimeObject* L_0 = ___fields8;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		String_t* L_1;
+		L_1 = GA_Wrapper_DictionaryToJsonString_m5A9EA249CB82587ACC4350A0C0E44FB90E7B38E3(L_0, NULL);
+		V_0 = L_1;
+		// addBusinessEventWithReceipt(currency, amount, itemType, itemId, cartType, receipt, store, signature, fieldsAsString, mergeFields);
+		String_t* L_2 = ___currency0;
+		int32_t L_3 = ___amount1;
+		String_t* L_4 = ___itemType2;
+		String_t* L_5 = ___itemId3;
+		String_t* L_6 = ___cartType4;
+		String_t* L_7 = ___receipt5;
+		String_t* L_8 = ___store6;
+		String_t* L_9 = ___signature7;
+		String_t* L_10 = V_0;
+		bool L_11 = ___mergeFields9;
+		GA_Wrapper_addBusinessEventWithReceipt_m8783B6E5E24786B6006D1CB3563C22E60AE320FD(L_2, L_3, L_4, L_5, L_6, L_7, L_8, L_9, L_10, L_11, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::AddBusinessEvent(System.String,System.Int32,System.String,System.String,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_AddBusinessEvent_mEECF3BFA4B90A76B4B7A4388D9B7D224360E5514 (String_t* ___currency0, int32_t ___amount1, String_t* ___itemType2, String_t* ___itemId3, String_t* ___cartType4, RuntimeObject* ___fields5, bool ___mergeFields6, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* V_0 = NULL;
+	{
+		// string fieldsAsString = DictionaryToJsonString(fields);
+		RuntimeObject* L_0 = ___fields5;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		String_t* L_1;
+		L_1 = GA_Wrapper_DictionaryToJsonString_m5A9EA249CB82587ACC4350A0C0E44FB90E7B38E3(L_0, NULL);
+		V_0 = L_1;
+		// addBusinessEvent (currency, amount, itemType, itemId, cartType, fieldsAsString, mergeFields);
+		String_t* L_2 = ___currency0;
+		int32_t L_3 = ___amount1;
+		String_t* L_4 = ___itemType2;
+		String_t* L_5 = ___itemId3;
+		String_t* L_6 = ___cartType4;
+		String_t* L_7 = V_0;
+		bool L_8 = ___mergeFields6;
+		GA_Wrapper_addBusinessEvent_m6F80BFA3EF7BEE5375A66E16C22506BC703B8ABF(L_2, L_3, L_4, L_5, L_6, L_7, L_8, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::AddResourceEvent(GameAnalyticsSDK.GAResourceFlowType,System.String,System.Single,System.String,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_AddResourceEvent_m4D8A9BDEFC6CB53FFE63C09CB5786C51F6282C97 (int32_t ___flowType0, String_t* ___currency1, float ___amount2, String_t* ___itemType3, String_t* ___itemId4, RuntimeObject* ___fields5, bool ___mergeFields6, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* V_0 = NULL;
+	{
+		// string fieldsAsString = DictionaryToJsonString(fields);
+		RuntimeObject* L_0 = ___fields5;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		String_t* L_1;
+		L_1 = GA_Wrapper_DictionaryToJsonString_m5A9EA249CB82587ACC4350A0C0E44FB90E7B38E3(L_0, NULL);
+		V_0 = L_1;
+		// addResourceEvent ((int)flowType, currency, amount, itemType, itemId, fieldsAsString, mergeFields);
+		int32_t L_2 = ___flowType0;
+		String_t* L_3 = ___currency1;
+		float L_4 = ___amount2;
+		String_t* L_5 = ___itemType3;
+		String_t* L_6 = ___itemId4;
+		String_t* L_7 = V_0;
+		bool L_8 = ___mergeFields6;
+		GA_Wrapper_addResourceEvent_mC6C0B888A1AC85EEAAD3484C8F34FCFAAAA51545(L_2, L_3, L_4, L_5, L_6, L_7, L_8, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::AddProgressionEvent(GameAnalyticsSDK.GAProgressionStatus,System.String,System.String,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_AddProgressionEvent_m6A5237FE20A430C747166B5556FB9858F170F1B6 (int32_t ___progressionStatus0, String_t* ___progression011, String_t* ___progression022, String_t* ___progression033, RuntimeObject* ___fields4, bool ___mergeFields5, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* V_0 = NULL;
+	{
+		// string fieldsAsString = DictionaryToJsonString(fields);
+		RuntimeObject* L_0 = ___fields4;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		String_t* L_1;
+		L_1 = GA_Wrapper_DictionaryToJsonString_m5A9EA249CB82587ACC4350A0C0E44FB90E7B38E3(L_0, NULL);
+		V_0 = L_1;
+		// addProgressionEvent ((int)progressionStatus, progression01, progression02, progression03, fieldsAsString, mergeFields);
+		int32_t L_2 = ___progressionStatus0;
+		String_t* L_3 = ___progression011;
+		String_t* L_4 = ___progression022;
+		String_t* L_5 = ___progression033;
+		String_t* L_6 = V_0;
+		bool L_7 = ___mergeFields5;
+		GA_Wrapper_addProgressionEvent_mEA2546D7BDEA6A920CE8AABB4D821C471BD39FCC(L_2, L_3, L_4, L_5, L_6, L_7, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::AddProgressionEventWithScore(GameAnalyticsSDK.GAProgressionStatus,System.String,System.String,System.String,System.Int32,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_AddProgressionEventWithScore_m978AD2D2DB8ADCD2380F5B56ABDFEC93EDDBA955 (int32_t ___progressionStatus0, String_t* ___progression011, String_t* ___progression022, String_t* ___progression033, int32_t ___score4, RuntimeObject* ___fields5, bool ___mergeFields6, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* V_0 = NULL;
+	{
+		// string fieldsAsString = DictionaryToJsonString(fields);
+		RuntimeObject* L_0 = ___fields5;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		String_t* L_1;
+		L_1 = GA_Wrapper_DictionaryToJsonString_m5A9EA249CB82587ACC4350A0C0E44FB90E7B38E3(L_0, NULL);
+		V_0 = L_1;
+		// addProgressionEventWithScore ((int)progressionStatus, progression01, progression02, progression03, score, fieldsAsString, mergeFields);
+		int32_t L_2 = ___progressionStatus0;
+		String_t* L_3 = ___progression011;
+		String_t* L_4 = ___progression022;
+		String_t* L_5 = ___progression033;
+		int32_t L_6 = ___score4;
+		String_t* L_7 = V_0;
+		bool L_8 = ___mergeFields6;
+		GA_Wrapper_addProgressionEventWithScore_m8747B331CD1F6DD4C9A3D3D2B95672D31E53DD28(L_2, L_3, L_4, L_5, L_6, L_7, L_8, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::AddDesignEvent(System.String,System.Single,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_AddDesignEvent_m2BA36CF964549AA165B63BB45CC0AEC2B25025A2 (String_t* ___eventID0, float ___eventValue1, RuntimeObject* ___fields2, bool ___mergeFields3, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* V_0 = NULL;
+	{
+		// string fieldsAsString = DictionaryToJsonString(fields);
+		RuntimeObject* L_0 = ___fields2;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		String_t* L_1;
+		L_1 = GA_Wrapper_DictionaryToJsonString_m5A9EA249CB82587ACC4350A0C0E44FB90E7B38E3(L_0, NULL);
+		V_0 = L_1;
+		// addDesignEventWithValue (eventID, eventValue, fieldsAsString, mergeFields);
+		String_t* L_2 = ___eventID0;
+		float L_3 = ___eventValue1;
+		String_t* L_4 = V_0;
+		bool L_5 = ___mergeFields3;
+		GA_Wrapper_addDesignEventWithValue_m031571528EB2EFDF6B4652C163122C3C92844D29(L_2, L_3, L_4, L_5, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::AddDesignEvent(System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_AddDesignEvent_mEF6229E547E4E4759BB1735B7BCF97B1FD3B5237 (String_t* ___eventID0, RuntimeObject* ___fields1, bool ___mergeFields2, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* V_0 = NULL;
+	{
+		// string fieldsAsString = DictionaryToJsonString(fields);
+		RuntimeObject* L_0 = ___fields1;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		String_t* L_1;
+		L_1 = GA_Wrapper_DictionaryToJsonString_m5A9EA249CB82587ACC4350A0C0E44FB90E7B38E3(L_0, NULL);
+		V_0 = L_1;
+		// addDesignEvent (eventID, fieldsAsString, mergeFields);
+		String_t* L_2 = ___eventID0;
+		String_t* L_3 = V_0;
+		bool L_4 = ___mergeFields2;
+		GA_Wrapper_addDesignEvent_mAA721152B5F32EC29C03FF585D04BD701811C806(L_2, L_3, L_4, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::AddErrorEvent(GameAnalyticsSDK.GAErrorSeverity,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_AddErrorEvent_m797286E56336E23328302E032C503D2789F39120 (int32_t ___severity0, String_t* ___message1, RuntimeObject* ___fields2, bool ___mergeFields3, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* V_0 = NULL;
+	{
+		// string fieldsAsString = DictionaryToJsonString(fields);
+		RuntimeObject* L_0 = ___fields2;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		String_t* L_1;
+		L_1 = GA_Wrapper_DictionaryToJsonString_m5A9EA249CB82587ACC4350A0C0E44FB90E7B38E3(L_0, NULL);
+		V_0 = L_1;
+		// addErrorEvent ((int)severity, message, fieldsAsString, mergeFields);
+		int32_t L_2 = ___severity0;
+		String_t* L_3 = ___message1;
+		String_t* L_4 = V_0;
+		bool L_5 = ___mergeFields3;
+		GA_Wrapper_addErrorEvent_m634981537902843A0501DB5F3BDCE0D19E48554A(L_2, L_3, L_4, L_5, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::AddAdEventWithDuration(GameAnalyticsSDK.GAAdAction,GameAnalyticsSDK.GAAdType,System.String,System.String,System.Int64,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_AddAdEventWithDuration_m6B0D34DDE0DE01D6EFDC04DDBF9EA6C8C5AC1DD0 (int32_t ___adAction0, int32_t ___adType1, String_t* ___adSdkName2, String_t* ___adPlacement3, int64_t ___duration4, RuntimeObject* ___fields5, bool ___mergeFields6, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* V_0 = NULL;
+	{
+		// string fieldsAsString = DictionaryToJsonString(fields);
+		RuntimeObject* L_0 = ___fields5;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		String_t* L_1;
+		L_1 = GA_Wrapper_DictionaryToJsonString_m5A9EA249CB82587ACC4350A0C0E44FB90E7B38E3(L_0, NULL);
+		V_0 = L_1;
+		// addAdEventWithDuration((int)adAction, (int)adType, adSdkName, adPlacement, duration, fieldsAsString, mergeFields);
+		int32_t L_2 = ___adAction0;
+		int32_t L_3 = ___adType1;
+		String_t* L_4 = ___adSdkName2;
+		String_t* L_5 = ___adPlacement3;
+		int64_t L_6 = ___duration4;
+		String_t* L_7 = V_0;
+		bool L_8 = ___mergeFields6;
+		GA_Wrapper_addAdEventWithDuration_m3DFBBDCBFD86CDB2D1A310C4D823CCB51E46AC6D(L_2, L_3, L_4, L_5, L_6, L_7, L_8, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::AddAdEventWithReason(GameAnalyticsSDK.GAAdAction,GameAnalyticsSDK.GAAdType,System.String,System.String,GameAnalyticsSDK.GAAdError,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_AddAdEventWithReason_mF6C0D4719FDD1FF810255FFE409DC71BA3F8DEBA (int32_t ___adAction0, int32_t ___adType1, String_t* ___adSdkName2, String_t* ___adPlacement3, int32_t ___noAdReason4, RuntimeObject* ___fields5, bool ___mergeFields6, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* V_0 = NULL;
+	{
+		// string fieldsAsString = DictionaryToJsonString(fields);
+		RuntimeObject* L_0 = ___fields5;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		String_t* L_1;
+		L_1 = GA_Wrapper_DictionaryToJsonString_m5A9EA249CB82587ACC4350A0C0E44FB90E7B38E3(L_0, NULL);
+		V_0 = L_1;
+		// addAdEventWithReason((int)adAction, (int)adType, adSdkName, adPlacement, (int)noAdReason, fieldsAsString, mergeFields);
+		int32_t L_2 = ___adAction0;
+		int32_t L_3 = ___adType1;
+		String_t* L_4 = ___adSdkName2;
+		String_t* L_5 = ___adPlacement3;
+		int32_t L_6 = ___noAdReason4;
+		String_t* L_7 = V_0;
+		bool L_8 = ___mergeFields6;
+		GA_Wrapper_addAdEventWithReason_m43528F829CB40B6464343C7958FDFFBBBC943394(L_2, L_3, L_4, L_5, L_6, L_7, L_8, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::AddAdEvent(GameAnalyticsSDK.GAAdAction,GameAnalyticsSDK.GAAdType,System.String,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_AddAdEvent_m7A771EEBE29810EE14567BEB1581EDFAB59F44CC (int32_t ___adAction0, int32_t ___adType1, String_t* ___adSdkName2, String_t* ___adPlacement3, RuntimeObject* ___fields4, bool ___mergeFields5, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* V_0 = NULL;
+	{
+		// string fieldsAsString = DictionaryToJsonString(fields);
+		RuntimeObject* L_0 = ___fields4;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		String_t* L_1;
+		L_1 = GA_Wrapper_DictionaryToJsonString_m5A9EA249CB82587ACC4350A0C0E44FB90E7B38E3(L_0, NULL);
+		V_0 = L_1;
+		// addAdEvent((int)adAction, (int)adType, adSdkName, adPlacement, fieldsAsString, mergeFields);
+		int32_t L_2 = ___adAction0;
+		int32_t L_3 = ___adType1;
+		String_t* L_4 = ___adSdkName2;
+		String_t* L_5 = ___adPlacement3;
+		String_t* L_6 = V_0;
+		bool L_7 = ___mergeFields5;
+		GA_Wrapper_addAdEvent_mDE7384A9E010ADDB46BE41C6482ABA931FD8DFB6(L_2, L_3, L_4, L_5, L_6, L_7, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetInfoLog(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetInfoLog_m04B638865548EF42F6EB4B2FF2A454BAAB3897D9 (bool ___enabled0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// setEnabledInfoLog (enabled);
+		bool L_0 = ___enabled0;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_setEnabledInfoLog_m546544B22CDB5B817BDFE971350F802900CB000D(L_0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::SetVerboseLog(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_SetVerboseLog_m55867B7CD7DD4E568CE9106B5AEFC778717B7FEC (bool ___enabled0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// setEnabledVerboseLog (enabled);
+		bool L_0 = ___enabled0;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_setEnabledVerboseLog_m3E420457D90FD9F4BE7B64BBE0175ACC47410668(L_0, NULL);
+		// }
+		return;
+	}
+}
+// System.String GameAnalyticsSDK.Wrapper.GA_Wrapper::GetRemoteConfigsValueAsString(System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GA_Wrapper_GetRemoteConfigsValueAsString_mFA8FF73D617DF0D2D33A95FEB33942D287F07F54 (String_t* ___key0, String_t* ___defaultValue1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// return getRemoteConfigsValueAsString(key, defaultValue);
+		String_t* L_0 = ___key0;
+		String_t* L_1 = ___defaultValue1;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		String_t* L_2;
+		L_2 = GA_Wrapper_getRemoteConfigsValueAsString_m1F17792DA7A4927441B07A3AB693AC2B75298022(L_0, L_1, NULL);
+		return L_2;
+	}
+}
+// System.Boolean GameAnalyticsSDK.Wrapper.GA_Wrapper::IsRemoteConfigsReady()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GA_Wrapper_IsRemoteConfigsReady_m9B8F12C55A1C2D8D8FE3B7763904E03C3921E587 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// return isRemoteConfigsReady();
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		bool L_0;
+		L_0 = GA_Wrapper_isRemoteConfigsReady_m19C0565843FB509AD355180887FD92DE7BB69678(NULL);
+		return L_0;
+	}
+}
+// System.String GameAnalyticsSDK.Wrapper.GA_Wrapper::GetRemoteConfigsContentAsString()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GA_Wrapper_GetRemoteConfigsContentAsString_m020DC58325C88FB6D8865C897FCB9CBE4246AD63 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// return getRemoteConfigsContentAsString();
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		String_t* L_0;
+		L_0 = GA_Wrapper_getRemoteConfigsContentAsString_m1A20AA49FDE36DE5B95DAAFACC83D0EB7787FF76(NULL);
+		return L_0;
+	}
+}
+// System.String GameAnalyticsSDK.Wrapper.GA_Wrapper::GetABTestingId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GA_Wrapper_GetABTestingId_m243220ADB5BF9F81C69A3FCA87CCB5BC870FF0D4 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// return getABTestingId();
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		String_t* L_0;
+		L_0 = GA_Wrapper_getABTestingId_m34686C70383EED6E3C8A152D7F559E0019508C8F(NULL);
+		return L_0;
+	}
+}
+// System.String GameAnalyticsSDK.Wrapper.GA_Wrapper::GetABTestingVariantId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GA_Wrapper_GetABTestingVariantId_m4020C8C3A6942A372D6A4A3582C5B2C38D09E7E8 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// return getABTestingVariantId();
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		String_t* L_0;
+		L_0 = GA_Wrapper_getABTestingVariantId_m353325510E6251C64E6E337E69F8CAD90C0085A4(NULL);
+		return L_0;
+	}
+}
+// System.String GameAnalyticsSDK.Wrapper.GA_Wrapper::DictionaryToJsonString(System.Collections.Generic.IDictionary`2<System.String,System.Object>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GA_Wrapper_DictionaryToJsonString_m5A9EA249CB82587ACC4350A0C0E44FB90E7B38E3 (RuntimeObject* ___dict0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Hashtable_tEFC3B6496E6747787D8BB761B51F2AE3A8CFFE2D_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerable_1_t1F32F711C91AEBCFA4770668CA067447D2A4F665_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerator_1_t913F242211877D391217C9D75152235266FDAF10_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&KeyValuePair_2_get_Key_mA64FF29A08423140758B0276333D1A89C71B793A_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&KeyValuePair_2_get_Value_m2052BF44A3FDE623D98B0E6B6E227B2900034235_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Hashtable_tEFC3B6496E6747787D8BB761B51F2AE3A8CFFE2D* V_0 = NULL;
+	RuntimeObject* V_1 = NULL;
+	KeyValuePair_2_tBEE55F2A4574C64393155C322376FD98C7BFC7B9 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		// Hashtable table = new Hashtable();
+		Hashtable_tEFC3B6496E6747787D8BB761B51F2AE3A8CFFE2D* L_0 = (Hashtable_tEFC3B6496E6747787D8BB761B51F2AE3A8CFFE2D*)il2cpp_codegen_object_new(Hashtable_tEFC3B6496E6747787D8BB761B51F2AE3A8CFFE2D_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		Hashtable__ctor_mD7E2F1EB1BFD683186ECD6EDBE1708AF35C3A87D(L_0, NULL);
+		V_0 = L_0;
+		// if (dict != null)
+		RuntimeObject* L_1 = ___dict0;
+		if (!L_1)
+		{
+			goto IL_0041;
+		}
+	}
+	{
+		// foreach (KeyValuePair<string, object> pair in dict)
+		RuntimeObject* L_2 = ___dict0;
+		NullCheck(L_2);
+		RuntimeObject* L_3;
+		L_3 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0 /* System.Collections.Generic.IEnumerator`1<T> System.Collections.Generic.IEnumerable`1<System.Collections.Generic.KeyValuePair`2<System.String,System.Object>>::GetEnumerator() */, IEnumerable_1_t1F32F711C91AEBCFA4770668CA067447D2A4F665_il2cpp_TypeInfo_var, L_2);
+		V_1 = L_3;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0037:
+			{// begin finally (depth: 1)
+				{
+					RuntimeObject* L_4 = V_1;
+					if (!L_4)
+					{
+						goto IL_0040;
+					}
+				}
+				{
+					RuntimeObject* L_5 = V_1;
+					NullCheck(L_5);
+					InterfaceActionInvoker0::Invoke(0 /* System.Void System.IDisposable::Dispose() */, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_5);
+				}
+
+IL_0040:
+				{
+					return;
+				}
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				goto IL_002d_1;
+			}
+
+IL_0012_1:
+			{
+				// foreach (KeyValuePair<string, object> pair in dict)
+				RuntimeObject* L_6 = V_1;
+				NullCheck(L_6);
+				KeyValuePair_2_tBEE55F2A4574C64393155C322376FD98C7BFC7B9 L_7;
+				L_7 = InterfaceFuncInvoker0< KeyValuePair_2_tBEE55F2A4574C64393155C322376FD98C7BFC7B9 >::Invoke(0 /* T System.Collections.Generic.IEnumerator`1<System.Collections.Generic.KeyValuePair`2<System.String,System.Object>>::get_Current() */, IEnumerator_1_t913F242211877D391217C9D75152235266FDAF10_il2cpp_TypeInfo_var, L_6);
+				V_2 = L_7;
+				// table.Add(pair.Key, pair.Value);
+				Hashtable_tEFC3B6496E6747787D8BB761B51F2AE3A8CFFE2D* L_8 = V_0;
+				String_t* L_9;
+				L_9 = KeyValuePair_2_get_Key_mA64FF29A08423140758B0276333D1A89C71B793A_inline((&V_2), KeyValuePair_2_get_Key_mA64FF29A08423140758B0276333D1A89C71B793A_RuntimeMethod_var);
+				RuntimeObject* L_10;
+				L_10 = KeyValuePair_2_get_Value_m2052BF44A3FDE623D98B0E6B6E227B2900034235_inline((&V_2), KeyValuePair_2_get_Value_m2052BF44A3FDE623D98B0E6B6E227B2900034235_RuntimeMethod_var);
+				NullCheck(L_8);
+				VirtualActionInvoker2< RuntimeObject*, RuntimeObject* >::Invoke(22 /* System.Void System.Collections.Hashtable::Add(System.Object,System.Object) */, L_8, L_9, L_10);
+			}
+
+IL_002d_1:
+			{
+				// foreach (KeyValuePair<string, object> pair in dict)
+				RuntimeObject* L_11 = V_1;
+				NullCheck(L_11);
+				bool L_12;
+				L_12 = InterfaceFuncInvoker0< bool >::Invoke(0 /* System.Boolean System.Collections.IEnumerator::MoveNext() */, IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var, L_11);
+				if (L_12)
+				{
+					goto IL_0012_1;
+				}
+			}
+			{
+				goto IL_0041;
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0041:
+	{
+		// return GA_MiniJSON.Serialize(table);
+		Hashtable_tEFC3B6496E6747787D8BB761B51F2AE3A8CFFE2D* L_13 = V_0;
+		String_t* L_14;
+		L_14 = GA_MiniJSON_Serialize_m80A3612080508AC452E5AEEC3FFC94D676480D6E(L_13, NULL);
+		return L_14;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::StartTimer(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_StartTimer_m4070E7ADF3698C523EBC9B37448E4CAE93951E47 (String_t* ___key0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// startTimer(key);
+		String_t* L_0 = ___key0;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_startTimer_m53191BD1D6DE7A7861D4B93771B5EEEF7620952F(L_0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::PauseTimer(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_PauseTimer_m6A55FBCCD1ECCA81D6A4F25815BA1D59A7C92BDB (String_t* ___key0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// pauseTimer(key);
+		String_t* L_0 = ___key0;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_pauseTimer_m8B880B4F5697B7529DAC6C68AFB46E48C0576E66(L_0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::ResumeTimer(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper_ResumeTimer_m431C8B66DFD5C490A20450134BE48E347085BD0F (String_t* ___key0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// resumeTimer(key);
+		String_t* L_0 = ___key0;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_resumeTimer_m7E5693B442B1EB5153F1D083999B0A14621C8620(L_0, NULL);
+		// }
+		return;
+	}
+}
+// System.Int64 GameAnalyticsSDK.Wrapper.GA_Wrapper::StopTimer(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t GA_Wrapper_StopTimer_m696ECBC2B16A500297D903834BAC4E608805C41B (String_t* ___key0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// return stopTimer(key);
+		String_t* L_0 = ___key0;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		int64_t L_1;
+		L_1 = GA_Wrapper_stopTimer_m6A67AD63F152648A65B7E542F64EF2B17CCD4DAB(L_0, NULL);
+		return L_1;
+	}
+}
+// System.Void GameAnalyticsSDK.Wrapper.GA_Wrapper::.cctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Wrapper__cctor_m1BBAEA2A12A1AC4A45EEB07AF17079CFAC68B782 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral58453B8785945D0C5B22E9D06CA47DE4FCDAD91D);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral87AECDD73E8B4F538E29442EB0EEBA18BEB6E5B5);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// private static readonly AndroidJavaClass GA = new AndroidJavaClass("com.gameanalytics.sdk.GameAnalytics");
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = (AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03*)il2cpp_codegen_object_new(AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		AndroidJavaClass__ctor_mB5466169E1151B8CC44C8FED234D79984B431389(L_0, _stringLiteral58453B8785945D0C5B22E9D06CA47DE4FCDAD91D, NULL);
+		((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___GA_0), (void*)L_0);
+		// private static readonly AndroidJavaClass UNITY_GA = new AndroidJavaClass("com.gameanalytics.sdk.unity.UnityGameAnalytics");
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_1 = (AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03*)il2cpp_codegen_object_new(AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03_il2cpp_TypeInfo_var);
+		NullCheck(L_1);
+		AndroidJavaClass__ctor_mB5466169E1151B8CC44C8FED234D79984B431389(L_1, _stringLiteral87AECDD73E8B4F538E29442EB0EEBA18BEB6E5B5, NULL);
+		((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___UNITY_GA_1 = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&((GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_StaticFields*)il2cpp_codegen_static_fields_for(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var))->___UNITY_GA_1), (void*)L_1);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Object GameAnalyticsSDK.Utilities.GA_MiniJSON::Deserialize(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GA_MiniJSON_Deserialize_m04E1F75F2CB034592D2B36C0BCC0EF0E534F17B5 (String_t* ___json0, const RuntimeMethod* method) 
+{
+	{
+		// if (json == null)
+		String_t* L_0 = ___json0;
+		if (L_0)
+		{
+			goto IL_0005;
+		}
+	}
+	{
+		// return null;
+		return NULL;
+	}
+
+IL_0005:
+	{
+		// return Parser.Parse(json);
+		String_t* L_1 = ___json0;
+		RuntimeObject* L_2;
+		L_2 = Parser_Parse_m94BE59985F6BAD522D34A096B58C78642850BE02(L_1, NULL);
+		return L_2;
+	}
+}
+// System.String GameAnalyticsSDK.Utilities.GA_MiniJSON::Serialize(System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GA_MiniJSON_Serialize_m80A3612080508AC452E5AEEC3FFC94D676480D6E (RuntimeObject* ___obj0, const RuntimeMethod* method) 
+{
+	{
+		// return Serializer.Serialize(obj);
+		RuntimeObject* L_0 = ___obj0;
+		String_t* L_1;
+		L_1 = Serializer_Serialize_m2A1F2B59FAA6BA8E1C5A1EFACC9E03E2520B44B4(L_0, NULL);
+		return L_1;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Boolean GameAnalyticsSDK.Utilities.GA_MiniJSON/Parser::IsWordBreak(System.Char)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Parser_IsWordBreak_m18E58094E66B7F98416A83DA59D330FADA3C49C9 (Il2CppChar ___c0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral84C1E07F84B6E7BDCC02A904AFEC3BBD2CAE6EAA);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// return Char.IsWhiteSpace(c) || WORD_BREAK.IndexOf(c) != -1;
+		Il2CppChar L_0 = ___c0;
+		il2cpp_codegen_runtime_class_init_inline(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Char_IsWhiteSpace_m9CE0F6685DB2502ABE106D160F95A287EFC07EF9(L_0, NULL);
+		if (L_1)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		Il2CppChar L_2 = ___c0;
+		NullCheck(_stringLiteral84C1E07F84B6E7BDCC02A904AFEC3BBD2CAE6EAA);
+		int32_t L_3;
+		L_3 = String_IndexOf_mE21E78F35EF4A7768E385A72814C88D22B689966(_stringLiteral84C1E07F84B6E7BDCC02A904AFEC3BBD2CAE6EAA, L_2, NULL);
+		return (bool)((((int32_t)((((int32_t)L_3) == ((int32_t)(-1)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+	}
+
+IL_001a:
+	{
+		return (bool)1;
+	}
+}
+// System.Void GameAnalyticsSDK.Utilities.GA_MiniJSON/Parser::.ctor(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Parser__ctor_m06683C83ED90470E0A01BB58ECB7BF765249FC83 (Parser_t8121E82FFE96A684ED83D367BB60DF41CA6D4F0C* __this, String_t* ___jsonString0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Parser(string jsonString)
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		// json = new StringReader(jsonString);
+		String_t* L_0 = ___jsonString0;
+		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_1 = (StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8*)il2cpp_codegen_object_new(StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8_il2cpp_TypeInfo_var);
+		NullCheck(L_1);
+		StringReader__ctor_m72556EC1062F49E05CF41B0825AC7FA2DB2A81C0(L_1, L_0, NULL);
+		__this->___json_0 = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___json_0), (void*)L_1);
+		// }
+		return;
+	}
+}
+// System.Object GameAnalyticsSDK.Utilities.GA_MiniJSON/Parser::Parse(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Parser_Parse_m94BE59985F6BAD522D34A096B58C78642850BE02 (String_t* ___jsonString0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Parser_t8121E82FFE96A684ED83D367BB60DF41CA6D4F0C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Parser_t8121E82FFE96A684ED83D367BB60DF41CA6D4F0C* V_0 = NULL;
+	RuntimeObject* V_1 = NULL;
+	{
+		// using (var instance = new Parser(jsonString))
+		String_t* L_0 = ___jsonString0;
+		Parser_t8121E82FFE96A684ED83D367BB60DF41CA6D4F0C* L_1 = (Parser_t8121E82FFE96A684ED83D367BB60DF41CA6D4F0C*)il2cpp_codegen_object_new(Parser_t8121E82FFE96A684ED83D367BB60DF41CA6D4F0C_il2cpp_TypeInfo_var);
+		NullCheck(L_1);
+		Parser__ctor_m06683C83ED90470E0A01BB58ECB7BF765249FC83(L_1, L_0, NULL);
+		V_0 = L_1;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0010:
+			{// begin finally (depth: 1)
+				{
+					Parser_t8121E82FFE96A684ED83D367BB60DF41CA6D4F0C* L_2 = V_0;
+					if (!L_2)
+					{
+						goto IL_0019;
+					}
+				}
+				{
+					Parser_t8121E82FFE96A684ED83D367BB60DF41CA6D4F0C* L_3 = V_0;
+					NullCheck(L_3);
+					InterfaceActionInvoker0::Invoke(0 /* System.Void System.IDisposable::Dispose() */, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_3);
+				}
+
+IL_0019:
+				{
+					return;
+				}
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			// return instance.ParseValue();
+			Parser_t8121E82FFE96A684ED83D367BB60DF41CA6D4F0C* L_4 = V_0;
+			NullCheck(L_4);
+			RuntimeObject* L_5;
+			L_5 = Parser_ParseValue_m5A912FFA201564E1E8A4FC956DEFA8383A6E25A8(L_4, NULL);
+			V_1 = L_5;
+			goto IL_001a;
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_001a:
+	{
+		// }
+		RuntimeObject* L_6 = V_1;
+		return L_6;
+	}
+}
+// System.Void GameAnalyticsSDK.Utilities.GA_MiniJSON/Parser::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Parser_Dispose_mCB7CFCAF1910C7AEDC3B953B5505533D53EEED1C (Parser_t8121E82FFE96A684ED83D367BB60DF41CA6D4F0C* __this, const RuntimeMethod* method) 
+{
+	{
+		// json.Dispose();
+		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_0 = __this->___json_0;
+		NullCheck(L_0);
+		TextReader_Dispose_mDCB332EFA06970A9CC7EC4596FCC5220B9512616(L_0, NULL);
+		// json = null;
+		__this->___json_0 = (StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___json_0), (void*)(StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8*)NULL);
+		// }
+		return;
+	}
+}
+// System.Collections.Generic.Dictionary`2<System.String,System.Object> GameAnalyticsSDK.Utilities.GA_MiniJSON/Parser::ParseObject()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* Parser_ParseObject_m7A9570C26650C9106679862B70AE58A412CA086F (Parser_t8121E82FFE96A684ED83D367BB60DF41CA6D4F0C* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2__ctor_mC4F3DF292BAD88F4BF193C49CD689FAEBC4570A9_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_set_Item_m7CCA97075B48AFB2B97E5A072B94BC7679374341_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* V_0 = NULL;
+	String_t* V_1 = NULL;
+	int32_t V_2 = 0;
+	{
+		// Dictionary<string, object> table = new Dictionary<string, object>();
+		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_0 = (Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710*)il2cpp_codegen_object_new(Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		Dictionary_2__ctor_mC4F3DF292BAD88F4BF193C49CD689FAEBC4570A9(L_0, Dictionary_2__ctor_mC4F3DF292BAD88F4BF193C49CD689FAEBC4570A9_RuntimeMethod_var);
+		V_0 = L_0;
+		// json.Read();
+		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_1 = __this->___json_0;
+		NullCheck(L_1);
+		int32_t L_2;
+		L_2 = VirtualFuncInvoker0< int32_t >::Invoke(10 /* System.Int32 System.IO.TextReader::Read() */, L_1);
+	}
+
+IL_0012:
+	{
+		// switch (NextToken)
+		int32_t L_3;
+		L_3 = Parser_get_NextToken_m98BD18BBED1BA96AAB709BE03981D9FFF09AFB56(__this, NULL);
+		V_2 = L_3;
+		int32_t L_4 = V_2;
+		if (!L_4)
+		{
+			goto IL_0026;
+		}
+	}
+	{
+		int32_t L_5 = V_2;
+		if ((((int32_t)L_5) == ((int32_t)2)))
+		{
+			goto IL_0028;
+		}
+	}
+	{
+		int32_t L_6 = V_2;
+		if ((((int32_t)L_6) == ((int32_t)6)))
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		goto IL_002a;
+	}
+
+IL_0026:
+	{
+		// return null;
+		return (Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710*)NULL;
+	}
+
+IL_0028:
+	{
+		// return table;
+		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_7 = V_0;
+		return L_7;
+	}
+
+IL_002a:
+	{
+		// string name = ParseString();
+		String_t* L_8;
+		L_8 = Parser_ParseString_m2678A33502C40B0510146A745932DBCF8EBB1DB3(__this, NULL);
+		V_1 = L_8;
+		// if (name == null)
+		String_t* L_9 = V_1;
+		if (L_9)
+		{
+			goto IL_0036;
+		}
+	}
+	{
+		// return null;
+		return (Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710*)NULL;
+	}
+
+IL_0036:
+	{
+		// if (NextToken != TOKEN.COLON)
+		int32_t L_10;
+		L_10 = Parser_get_NextToken_m98BD18BBED1BA96AAB709BE03981D9FFF09AFB56(__this, NULL);
+		if ((((int32_t)L_10) == ((int32_t)5)))
+		{
+			goto IL_0041;
+		}
+	}
+	{
+		// return null;
+		return (Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710*)NULL;
+	}
+
+IL_0041:
+	{
+		// json.Read();
+		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_11 = __this->___json_0;
+		NullCheck(L_11);
+		int32_t L_12;
+		L_12 = VirtualFuncInvoker0< int32_t >::Invoke(10 /* System.Int32 System.IO.TextReader::Read() */, L_11);
+		// table[name] = ParseValue();
+		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_13 = V_0;
+		String_t* L_14 = V_1;
+		RuntimeObject* L_15;
+		L_15 = Parser_ParseValue_m5A912FFA201564E1E8A4FC956DEFA8383A6E25A8(__this, NULL);
+		NullCheck(L_13);
+		Dictionary_2_set_Item_m7CCA97075B48AFB2B97E5A072B94BC7679374341(L_13, L_14, L_15, Dictionary_2_set_Item_m7CCA97075B48AFB2B97E5A072B94BC7679374341_RuntimeMethod_var);
+		// break;
+		goto IL_0012;
+	}
+}
+// System.Collections.Generic.List`1<System.Object> GameAnalyticsSDK.Utilities.GA_MiniJSON/Parser::ParseArray()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* Parser_ParseArray_m932A0F8DE09D1A6C3921255AAFFBCA00539A23B4 (Parser_t8121E82FFE96A684ED83D367BB60DF41CA6D4F0C* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* V_0 = NULL;
+	bool V_1 = false;
+	int32_t V_2 = 0;
+	RuntimeObject* V_3 = NULL;
+	{
+		// List<object> array = new List<object>();
+		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_0 = (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*)il2cpp_codegen_object_new(List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690(L_0, List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690_RuntimeMethod_var);
+		V_0 = L_0;
+		// json.Read();
+		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_1 = __this->___json_0;
+		NullCheck(L_1);
+		int32_t L_2;
+		L_2 = VirtualFuncInvoker0< int32_t >::Invoke(10 /* System.Int32 System.IO.TextReader::Read() */, L_1);
+		// var parsing = true;
+		V_1 = (bool)1;
+		goto IL_003f;
+	}
+
+IL_0016:
+	{
+		// TOKEN nextToken = NextToken;
+		int32_t L_3;
+		L_3 = Parser_get_NextToken_m98BD18BBED1BA96AAB709BE03981D9FFF09AFB56(__this, NULL);
+		V_2 = L_3;
+		int32_t L_4 = V_2;
+		if (!L_4)
+		{
+			goto IL_002a;
+		}
+	}
+	{
+		int32_t L_5 = V_2;
+		if ((((int32_t)L_5) == ((int32_t)4)))
+		{
+			goto IL_002c;
+		}
+	}
+	{
+		int32_t L_6 = V_2;
+		if ((((int32_t)L_6) == ((int32_t)6)))
+		{
+			goto IL_003f;
+		}
+	}
+	{
+		goto IL_0030;
+	}
+
+IL_002a:
+	{
+		// return null;
+		return (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*)NULL;
+	}
+
+IL_002c:
+	{
+		// parsing = false;
+		V_1 = (bool)0;
+		// break;
+		goto IL_003f;
+	}
+
+IL_0030:
+	{
+		// object value = ParseByToken(nextToken);
+		int32_t L_7 = V_2;
+		RuntimeObject* L_8;
+		L_8 = Parser_ParseByToken_mA696E0941EDC75DB534C697608357E489F81D2CE(__this, L_7, NULL);
+		V_3 = L_8;
+		// array.Add(value);
+		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_9 = V_0;
+		RuntimeObject* L_10 = V_3;
+		NullCheck(L_9);
+		List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_inline(L_9, L_10, List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_RuntimeMethod_var);
+	}
+
+IL_003f:
+	{
+		// while (parsing)
+		bool L_11 = V_1;
+		if (L_11)
+		{
+			goto IL_0016;
+		}
+	}
+	{
+		// return array;
+		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_12 = V_0;
+		return L_12;
+	}
+}
+// System.Object GameAnalyticsSDK.Utilities.GA_MiniJSON/Parser::ParseValue()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Parser_ParseValue_m5A912FFA201564E1E8A4FC956DEFA8383A6E25A8 (Parser_t8121E82FFE96A684ED83D367BB60DF41CA6D4F0C* __this, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		// TOKEN nextToken = NextToken;
+		int32_t L_0;
+		L_0 = Parser_get_NextToken_m98BD18BBED1BA96AAB709BE03981D9FFF09AFB56(__this, NULL);
+		V_0 = L_0;
+		// return ParseByToken(nextToken);
+		int32_t L_1 = V_0;
+		RuntimeObject* L_2;
+		L_2 = Parser_ParseByToken_mA696E0941EDC75DB534C697608357E489F81D2CE(__this, L_1, NULL);
+		return L_2;
+	}
+}
+// System.Object GameAnalyticsSDK.Utilities.GA_MiniJSON/Parser::ParseByToken(GameAnalyticsSDK.Utilities.GA_MiniJSON/Parser/TOKEN)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Parser_ParseByToken_mA696E0941EDC75DB534C697608357E489F81D2CE (Parser_t8121E82FFE96A684ED83D367BB60DF41CA6D4F0C* __this, int32_t ___token0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		int32_t L_0 = ___token0;
+		switch (((int32_t)il2cpp_codegen_subtract((int32_t)L_0, 1)))
+		{
+			case 0:
+			{
+				goto IL_0044;
+			}
+			case 1:
+			{
+				goto IL_0062;
+			}
+			case 2:
+			{
+				goto IL_004b;
+			}
+			case 3:
+			{
+				goto IL_0062;
+			}
+			case 4:
+			{
+				goto IL_0062;
+			}
+			case 5:
+			{
+				goto IL_0062;
+			}
+			case 6:
+			{
+				goto IL_0036;
+			}
+			case 7:
+			{
+				goto IL_003d;
+			}
+			case 8:
+			{
+				goto IL_0052;
+			}
+			case 9:
+			{
+				goto IL_0059;
+			}
+			case 10:
+			{
+				goto IL_0060;
+			}
+		}
+	}
+	{
+		goto IL_0062;
+	}
+
+IL_0036:
+	{
+		// return ParseString();
+		String_t* L_1;
+		L_1 = Parser_ParseString_m2678A33502C40B0510146A745932DBCF8EBB1DB3(__this, NULL);
+		return L_1;
+	}
+
+IL_003d:
+	{
+		// return ParseNumber();
+		RuntimeObject* L_2;
+		L_2 = Parser_ParseNumber_m510E02A3F01F64E04B7D60084040B398A94644E8(__this, NULL);
+		return L_2;
+	}
+
+IL_0044:
+	{
+		// return ParseObject();
+		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_3;
+		L_3 = Parser_ParseObject_m7A9570C26650C9106679862B70AE58A412CA086F(__this, NULL);
+		return L_3;
+	}
+
+IL_004b:
+	{
+		// return ParseArray();
+		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_4;
+		L_4 = Parser_ParseArray_m932A0F8DE09D1A6C3921255AAFFBCA00539A23B4(__this, NULL);
+		return L_4;
+	}
+
+IL_0052:
+	{
+		// return true;
+		bool L_5 = ((bool)1);
+		RuntimeObject* L_6 = Box(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+
+IL_0059:
+	{
+		// return false;
+		bool L_7 = ((bool)0);
+		RuntimeObject* L_8 = Box(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var, &L_7);
+		return L_8;
+	}
+
+IL_0060:
+	{
+		// return null;
+		return NULL;
+	}
+
+IL_0062:
+	{
+		// return null;
+		return NULL;
+	}
+}
+// System.String GameAnalyticsSDK.Utilities.GA_MiniJSON/Parser::ParseString()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Parser_ParseString_m2678A33502C40B0510146A745932DBCF8EBB1DB3 (Parser_t8121E82FFE96A684ED83D367BB60DF41CA6D4F0C* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StringBuilder_t_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	StringBuilder_t* V_0 = NULL;
+	Il2CppChar V_1 = 0x0;
+	bool V_2 = false;
+	CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* V_3 = NULL;
+	int32_t V_4 = 0;
+	{
+		// StringBuilder s = new StringBuilder();
+		StringBuilder_t* L_0 = (StringBuilder_t*)il2cpp_codegen_object_new(StringBuilder_t_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		StringBuilder__ctor_m1D99713357DE05DAFA296633639DB55F8C30587D(L_0, NULL);
+		V_0 = L_0;
+		// json.Read();
+		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_1 = __this->___json_0;
+		NullCheck(L_1);
+		int32_t L_2;
+		L_2 = VirtualFuncInvoker0< int32_t >::Invoke(10 /* System.Int32 System.IO.TextReader::Read() */, L_1);
+		// bool parsing = true;
+		V_2 = (bool)1;
+		goto IL_0137;
+	}
+
+IL_0019:
+	{
+		// if (json.Peek() == -1)
+		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_3 = __this->___json_0;
+		NullCheck(L_3);
+		int32_t L_4;
+		L_4 = VirtualFuncInvoker0< int32_t >::Invoke(9 /* System.Int32 System.IO.TextReader::Peek() */, L_3);
+		if ((!(((uint32_t)L_4) == ((uint32_t)(-1)))))
+		{
+			goto IL_002e;
+		}
+	}
+	{
+		// parsing = false;
+		V_2 = (bool)0;
+		// break;
+		goto IL_013d;
+	}
+
+IL_002e:
+	{
+		// c = NextChar;
+		Il2CppChar L_5;
+		L_5 = Parser_get_NextChar_mF482EB8B64E7794A7830FDD7F2BC2EA14C62038F(__this, NULL);
+		V_1 = L_5;
+		Il2CppChar L_6 = V_1;
+		if ((((int32_t)L_6) == ((int32_t)((int32_t)34))))
+		{
+			goto IL_0044;
+		}
+	}
+	{
+		Il2CppChar L_7 = V_1;
+		if ((((int32_t)L_7) == ((int32_t)((int32_t)92))))
+		{
+			goto IL_004b;
+		}
+	}
+	{
+		goto IL_012f;
+	}
+
+IL_0044:
+	{
+		// parsing = false;
+		V_2 = (bool)0;
+		// break;
+		goto IL_0137;
+	}
+
+IL_004b:
+	{
+		// if (json.Peek() == -1)
+		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_8 = __this->___json_0;
+		NullCheck(L_8);
+		int32_t L_9;
+		L_9 = VirtualFuncInvoker0< int32_t >::Invoke(9 /* System.Int32 System.IO.TextReader::Peek() */, L_8);
+		if ((!(((uint32_t)L_9) == ((uint32_t)(-1)))))
+		{
+			goto IL_0060;
+		}
+	}
+	{
+		// parsing = false;
+		V_2 = (bool)0;
+		// break;
+		goto IL_0137;
+	}
+
+IL_0060:
+	{
+		// c = NextChar;
+		Il2CppChar L_10;
+		L_10 = Parser_get_NextChar_mF482EB8B64E7794A7830FDD7F2BC2EA14C62038F(__this, NULL);
+		V_1 = L_10;
+		Il2CppChar L_11 = V_1;
+		if ((!(((uint32_t)L_11) <= ((uint32_t)((int32_t)92)))))
+		{
+			goto IL_0080;
+		}
+	}
+	{
+		Il2CppChar L_12 = V_1;
+		if ((((int32_t)L_12) == ((int32_t)((int32_t)34))))
+		{
+			goto IL_00b7;
+		}
+	}
+	{
+		Il2CppChar L_13 = V_1;
+		if ((((int32_t)L_13) == ((int32_t)((int32_t)47))))
+		{
+			goto IL_00b7;
+		}
+	}
+	{
+		Il2CppChar L_14 = V_1;
+		if ((((int32_t)L_14) == ((int32_t)((int32_t)92))))
+		{
+			goto IL_00b7;
+		}
+	}
+	{
+		goto IL_0137;
+	}
+
+IL_0080:
+	{
+		Il2CppChar L_15 = V_1;
+		if ((!(((uint32_t)L_15) <= ((uint32_t)((int32_t)102)))))
+		{
+			goto IL_0094;
+		}
+	}
+	{
+		Il2CppChar L_16 = V_1;
+		if ((((int32_t)L_16) == ((int32_t)((int32_t)98))))
+		{
+			goto IL_00c1;
+		}
+	}
+	{
+		Il2CppChar L_17 = V_1;
+		if ((((int32_t)L_17) == ((int32_t)((int32_t)102))))
+		{
+			goto IL_00cb;
+		}
+	}
+	{
+		goto IL_0137;
+	}
+
+IL_0094:
+	{
+		Il2CppChar L_18 = V_1;
+		if ((((int32_t)L_18) == ((int32_t)((int32_t)110))))
+		{
+			goto IL_00d6;
+		}
+	}
+	{
+		Il2CppChar L_19 = V_1;
+		switch (((int32_t)il2cpp_codegen_subtract((int32_t)L_19, ((int32_t)114))))
+		{
+			case 0:
+			{
+				goto IL_00e1;
+			}
+			case 1:
+			{
+				goto IL_0137;
+			}
+			case 2:
+			{
+				goto IL_00ec;
+			}
+			case 3:
+			{
+				goto IL_00f7;
+			}
+		}
+	}
+	{
+		goto IL_0137;
+	}
+
+IL_00b7:
+	{
+		// s.Append(c);
+		StringBuilder_t* L_20 = V_0;
+		Il2CppChar L_21 = V_1;
+		NullCheck(L_20);
+		StringBuilder_t* L_22;
+		L_22 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_20, L_21, NULL);
+		// break;
+		goto IL_0137;
+	}
+
+IL_00c1:
+	{
+		// s.Append('\b');
+		StringBuilder_t* L_23 = V_0;
+		NullCheck(L_23);
+		StringBuilder_t* L_24;
+		L_24 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_23, 8, NULL);
+		// break;
+		goto IL_0137;
+	}
+
+IL_00cb:
+	{
+		// s.Append('\f');
+		StringBuilder_t* L_25 = V_0;
+		NullCheck(L_25);
+		StringBuilder_t* L_26;
+		L_26 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_25, ((int32_t)12), NULL);
+		// break;
+		goto IL_0137;
+	}
+
+IL_00d6:
+	{
+		// s.Append('\n');
+		StringBuilder_t* L_27 = V_0;
+		NullCheck(L_27);
+		StringBuilder_t* L_28;
+		L_28 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_27, ((int32_t)10), NULL);
+		// break;
+		goto IL_0137;
+	}
+
+IL_00e1:
+	{
+		// s.Append('\r');
+		StringBuilder_t* L_29 = V_0;
+		NullCheck(L_29);
+		StringBuilder_t* L_30;
+		L_30 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_29, ((int32_t)13), NULL);
+		// break;
+		goto IL_0137;
+	}
+
+IL_00ec:
+	{
+		// s.Append('\t');
+		StringBuilder_t* L_31 = V_0;
+		NullCheck(L_31);
+		StringBuilder_t* L_32;
+		L_32 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_31, ((int32_t)9), NULL);
+		// break;
+		goto IL_0137;
+	}
+
+IL_00f7:
+	{
+		// var hex = new char[4];
+		CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_33 = (CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB*)(CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB*)SZArrayNew(CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB_il2cpp_TypeInfo_var, (uint32_t)4);
+		V_3 = L_33;
+		// for (int i = 0; i < 4; i++)
+		V_4 = 0;
+		goto IL_0113;
+	}
+
+IL_0103:
+	{
+		// hex[i] = NextChar;
+		CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_34 = V_3;
+		int32_t L_35 = V_4;
+		Il2CppChar L_36;
+		L_36 = Parser_get_NextChar_mF482EB8B64E7794A7830FDD7F2BC2EA14C62038F(__this, NULL);
+		NullCheck(L_34);
+		(L_34)->SetAt(static_cast<il2cpp_array_size_t>(L_35), (Il2CppChar)L_36);
+		// for (int i = 0; i < 4; i++)
+		int32_t L_37 = V_4;
+		V_4 = ((int32_t)il2cpp_codegen_add(L_37, 1));
+	}
+
+IL_0113:
+	{
+		// for (int i = 0; i < 4; i++)
+		int32_t L_38 = V_4;
+		if ((((int32_t)L_38) < ((int32_t)4)))
+		{
+			goto IL_0103;
+		}
+	}
+	{
+		// s.Append((char)Convert.ToInt32(new string(hex), 16));
+		StringBuilder_t* L_39 = V_0;
+		CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_40 = V_3;
+		String_t* L_41;
+		L_41 = String_CreateString_mFBC28D2E3EB87D497F7E702E4FFAD65F635E44DF(NULL, L_40, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var);
+		int32_t L_42;
+		L_42 = Convert_ToInt32_m8881C26C9DC63CBE2186F7180F780706A10283F6(L_41, ((int32_t)16), NULL);
+		NullCheck(L_39);
+		StringBuilder_t* L_43;
+		L_43 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_39, ((int32_t)(uint16_t)L_42), NULL);
+		// break;
+		goto IL_0137;
+	}
+
+IL_012f:
+	{
+		// s.Append(c);
+		StringBuilder_t* L_44 = V_0;
+		Il2CppChar L_45 = V_1;
+		NullCheck(L_44);
+		StringBuilder_t* L_46;
+		L_46 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_44, L_45, NULL);
+	}
+
+IL_0137:
+	{
+		// while (parsing)
+		bool L_47 = V_2;
+		if (L_47)
+		{
+			goto IL_0019;
+		}
+	}
+
+IL_013d:
+	{
+		// return s.ToString();
+		StringBuilder_t* L_48 = V_0;
+		NullCheck(L_48);
+		String_t* L_49;
+		L_49 = VirtualFuncInvoker0< String_t* >::Invoke(3 /* System.String System.Object::ToString() */, L_48);
+		return L_49;
+	}
+}
+// System.Object GameAnalyticsSDK.Utilities.GA_MiniJSON/Parser::ParseNumber()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Parser_ParseNumber_m510E02A3F01F64E04B7D60084040B398A94644E8 (Parser_t8121E82FFE96A684ED83D367BB60DF41CA6D4F0C* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* V_0 = NULL;
+	double V_1 = 0.0;
+	int64_t V_2 = 0;
+	{
+		// string number = NextWord;
+		String_t* L_0;
+		L_0 = Parser_get_NextWord_mF12C0589B4F3E3630E9D6CC608C321A75302F2F9(__this, NULL);
+		V_0 = L_0;
+		// if (number.IndexOf('.') == -1)
+		String_t* L_1 = V_0;
+		NullCheck(L_1);
+		int32_t L_2;
+		L_2 = String_IndexOf_mE21E78F35EF4A7768E385A72814C88D22B689966(L_1, ((int32_t)46), NULL);
+		if ((!(((uint32_t)L_2) == ((uint32_t)(-1)))))
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		// Int64.TryParse(number, out parsedInt);
+		String_t* L_3 = V_0;
+		bool L_4;
+		L_4 = Int64_TryParse_m61AAE5CC4A0B716556765798C22FE12D87554986(L_3, (&V_2), NULL);
+		// return parsedInt;
+		int64_t L_5 = V_2;
+		int64_t L_6 = L_5;
+		RuntimeObject* L_7 = Box(Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_il2cpp_TypeInfo_var, &L_6);
+		return L_7;
+	}
+
+IL_0022:
+	{
+		// Double.TryParse(number, out parsedDouble);
+		String_t* L_8 = V_0;
+		bool L_9;
+		L_9 = Double_TryParse_m6939FA2B8DCF60C46E0B859746DD9622450E7DD9(L_8, (&V_1), NULL);
+		// return parsedDouble;
+		double L_10 = V_1;
+		double L_11 = L_10;
+		RuntimeObject* L_12 = Box(Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_il2cpp_TypeInfo_var, &L_11);
+		return L_12;
+	}
+}
+// System.Void GameAnalyticsSDK.Utilities.GA_MiniJSON/Parser::EatWhitespace()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Parser_EatWhitespace_m47C6C0578A592691837B7A3617DAE829A473B70D (Parser_t8121E82FFE96A684ED83D367BB60DF41CA6D4F0C* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		goto IL_001c;
+	}
+
+IL_0002:
+	{
+		// json.Read();
+		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_0 = __this->___json_0;
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = VirtualFuncInvoker0< int32_t >::Invoke(10 /* System.Int32 System.IO.TextReader::Read() */, L_0);
+		// if (json.Peek() == -1)
+		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_2 = __this->___json_0;
+		NullCheck(L_2);
+		int32_t L_3;
+		L_3 = VirtualFuncInvoker0< int32_t >::Invoke(9 /* System.Int32 System.IO.TextReader::Peek() */, L_2);
+		if ((((int32_t)L_3) == ((int32_t)(-1))))
+		{
+			goto IL_0029;
+		}
+	}
+
+IL_001c:
+	{
+		// while (Char.IsWhiteSpace(PeekChar))
+		Il2CppChar L_4;
+		L_4 = Parser_get_PeekChar_m3F14205935DD6F3A7DDCB7FB0977F559C4A5BCC5(__this, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var);
+		bool L_5;
+		L_5 = Char_IsWhiteSpace_m9CE0F6685DB2502ABE106D160F95A287EFC07EF9(L_4, NULL);
+		if (L_5)
+		{
+			goto IL_0002;
+		}
+	}
+
+IL_0029:
+	{
+		// }
+		return;
+	}
+}
+// System.Char GameAnalyticsSDK.Utilities.GA_MiniJSON/Parser::get_PeekChar()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar Parser_get_PeekChar_m3F14205935DD6F3A7DDCB7FB0977F559C4A5BCC5 (Parser_t8121E82FFE96A684ED83D367BB60DF41CA6D4F0C* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// return Convert.ToChar(json.Peek());
+		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_0 = __this->___json_0;
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = VirtualFuncInvoker0< int32_t >::Invoke(9 /* System.Int32 System.IO.TextReader::Peek() */, L_0);
+		il2cpp_codegen_runtime_class_init_inline(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var);
+		Il2CppChar L_2;
+		L_2 = Convert_ToChar_m22D0549E3F5013C6BA2E1E68B8807F20786889F1(L_1, NULL);
+		return L_2;
+	}
+}
+// System.Char GameAnalyticsSDK.Utilities.GA_MiniJSON/Parser::get_NextChar()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar Parser_get_NextChar_mF482EB8B64E7794A7830FDD7F2BC2EA14C62038F (Parser_t8121E82FFE96A684ED83D367BB60DF41CA6D4F0C* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// return Convert.ToChar(json.Read());
+		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_0 = __this->___json_0;
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = VirtualFuncInvoker0< int32_t >::Invoke(10 /* System.Int32 System.IO.TextReader::Read() */, L_0);
+		il2cpp_codegen_runtime_class_init_inline(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var);
+		Il2CppChar L_2;
+		L_2 = Convert_ToChar_m22D0549E3F5013C6BA2E1E68B8807F20786889F1(L_1, NULL);
+		return L_2;
+	}
+}
+// System.String GameAnalyticsSDK.Utilities.GA_MiniJSON/Parser::get_NextWord()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Parser_get_NextWord_mF12C0589B4F3E3630E9D6CC608C321A75302F2F9 (Parser_t8121E82FFE96A684ED83D367BB60DF41CA6D4F0C* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StringBuilder_t_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	StringBuilder_t* V_0 = NULL;
+	{
+		// StringBuilder word = new StringBuilder();
+		StringBuilder_t* L_0 = (StringBuilder_t*)il2cpp_codegen_object_new(StringBuilder_t_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		StringBuilder__ctor_m1D99713357DE05DAFA296633639DB55F8C30587D(L_0, NULL);
+		V_0 = L_0;
+		goto IL_0023;
+	}
+
+IL_0008:
+	{
+		// word.Append(NextChar);
+		StringBuilder_t* L_1 = V_0;
+		Il2CppChar L_2;
+		L_2 = Parser_get_NextChar_mF482EB8B64E7794A7830FDD7F2BC2EA14C62038F(__this, NULL);
+		NullCheck(L_1);
+		StringBuilder_t* L_3;
+		L_3 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_1, L_2, NULL);
+		// if (json.Peek() == -1)
+		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_4 = __this->___json_0;
+		NullCheck(L_4);
+		int32_t L_5;
+		L_5 = VirtualFuncInvoker0< int32_t >::Invoke(9 /* System.Int32 System.IO.TextReader::Peek() */, L_4);
+		if ((((int32_t)L_5) == ((int32_t)(-1))))
+		{
+			goto IL_0030;
+		}
+	}
+
+IL_0023:
+	{
+		// while (!IsWordBreak(PeekChar))
+		Il2CppChar L_6;
+		L_6 = Parser_get_PeekChar_m3F14205935DD6F3A7DDCB7FB0977F559C4A5BCC5(__this, NULL);
+		bool L_7;
+		L_7 = Parser_IsWordBreak_m18E58094E66B7F98416A83DA59D330FADA3C49C9(L_6, NULL);
+		if (!L_7)
+		{
+			goto IL_0008;
+		}
+	}
+
+IL_0030:
+	{
+		// return word.ToString();
+		StringBuilder_t* L_8 = V_0;
+		NullCheck(L_8);
+		String_t* L_9;
+		L_9 = VirtualFuncInvoker0< String_t* >::Invoke(3 /* System.String System.Object::ToString() */, L_8);
+		return L_9;
+	}
+}
+// GameAnalyticsSDK.Utilities.GA_MiniJSON/Parser/TOKEN GameAnalyticsSDK.Utilities.GA_MiniJSON/Parser::get_NextToken()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Parser_get_NextToken_m98BD18BBED1BA96AAB709BE03981D9FFF09AFB56 (Parser_t8121E82FFE96A684ED83D367BB60DF41CA6D4F0C* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral5BEFD8CC60A79699B5BB00E37BAC5B62D371E174);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral77D38C0623F92B292B925F6E72CF5CF99A20D4EB);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB7C45DD316C68ABF3429C20058C2981C652192F2);
+		s_Il2CppMethodInitialized = true;
+	}
+	Il2CppChar V_0 = 0x0;
+	String_t* V_1 = NULL;
+	{
+		// EatWhitespace();
+		Parser_EatWhitespace_m47C6C0578A592691837B7A3617DAE829A473B70D(__this, NULL);
+		// if (json.Peek() == -1)
+		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_0 = __this->___json_0;
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = VirtualFuncInvoker0< int32_t >::Invoke(9 /* System.Int32 System.IO.TextReader::Peek() */, L_0);
+		if ((!(((uint32_t)L_1) == ((uint32_t)(-1)))))
+		{
+			goto IL_0016;
+		}
+	}
+	{
+		// return TOKEN.NONE;
+		return (int32_t)(0);
+	}
+
+IL_0016:
+	{
+		// switch (PeekChar)
+		Il2CppChar L_2;
+		L_2 = Parser_get_PeekChar_m3F14205935DD6F3A7DDCB7FB0977F559C4A5BCC5(__this, NULL);
+		V_0 = L_2;
+		Il2CppChar L_3 = V_0;
+		if ((!(((uint32_t)L_3) <= ((uint32_t)((int32_t)91)))))
+		{
+			goto IL_0096;
+		}
+	}
+	{
+		Il2CppChar L_4 = V_0;
+		switch (((int32_t)il2cpp_codegen_subtract((int32_t)L_4, ((int32_t)34))))
+		{
+			case 0:
+			{
+				goto IL_00d5;
+			}
+			case 1:
+			{
+				goto IL_00db;
+			}
+			case 2:
+			{
+				goto IL_00db;
+			}
+			case 3:
+			{
+				goto IL_00db;
+			}
+			case 4:
+			{
+				goto IL_00db;
+			}
+			case 5:
+			{
+				goto IL_00db;
+			}
+			case 6:
+			{
+				goto IL_00db;
+			}
+			case 7:
+			{
+				goto IL_00db;
+			}
+			case 8:
+			{
+				goto IL_00db;
+			}
+			case 9:
+			{
+				goto IL_00db;
+			}
+			case 10:
+			{
+				goto IL_00c7;
+			}
+			case 11:
+			{
+				goto IL_00d9;
+			}
+			case 12:
+			{
+				goto IL_00db;
+			}
+			case 13:
+			{
+				goto IL_00db;
+			}
+			case 14:
+			{
+				goto IL_00d9;
+			}
+			case 15:
+			{
+				goto IL_00d9;
+			}
+			case 16:
+			{
+				goto IL_00d9;
+			}
+			case 17:
+			{
+				goto IL_00d9;
+			}
+			case 18:
+			{
+				goto IL_00d9;
+			}
+			case 19:
+			{
+				goto IL_00d9;
+			}
+			case 20:
+			{
+				goto IL_00d9;
+			}
+			case 21:
+			{
+				goto IL_00d9;
+			}
+			case 22:
+			{
+				goto IL_00d9;
+			}
+			case 23:
+			{
+				goto IL_00d9;
+			}
+			case 24:
+			{
+				goto IL_00d7;
+			}
+		}
+	}
+	{
+		Il2CppChar L_5 = V_0;
+		if ((((int32_t)L_5) == ((int32_t)((int32_t)91))))
+		{
+			goto IL_00b7;
+		}
+	}
+	{
+		goto IL_00db;
+	}
+
+IL_0096:
+	{
+		Il2CppChar L_6 = V_0;
+		if ((((int32_t)L_6) == ((int32_t)((int32_t)93))))
+		{
+			goto IL_00b9;
+		}
+	}
+	{
+		Il2CppChar L_7 = V_0;
+		if ((((int32_t)L_7) == ((int32_t)((int32_t)123))))
+		{
+			goto IL_00a7;
+		}
+	}
+	{
+		Il2CppChar L_8 = V_0;
+		if ((((int32_t)L_8) == ((int32_t)((int32_t)125))))
+		{
+			goto IL_00a9;
+		}
+	}
+	{
+		goto IL_00db;
+	}
+
+IL_00a7:
+	{
+		// return TOKEN.CURLY_OPEN;
+		return (int32_t)(1);
+	}
+
+IL_00a9:
+	{
+		// json.Read();
+		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_9 = __this->___json_0;
+		NullCheck(L_9);
+		int32_t L_10;
+		L_10 = VirtualFuncInvoker0< int32_t >::Invoke(10 /* System.Int32 System.IO.TextReader::Read() */, L_9);
+		// return TOKEN.CURLY_CLOSE;
+		return (int32_t)(2);
+	}
+
+IL_00b7:
+	{
+		// return TOKEN.SQUARED_OPEN;
+		return (int32_t)(3);
+	}
+
+IL_00b9:
+	{
+		// json.Read();
+		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_11 = __this->___json_0;
+		NullCheck(L_11);
+		int32_t L_12;
+		L_12 = VirtualFuncInvoker0< int32_t >::Invoke(10 /* System.Int32 System.IO.TextReader::Read() */, L_11);
+		// return TOKEN.SQUARED_CLOSE;
+		return (int32_t)(4);
+	}
+
+IL_00c7:
+	{
+		// json.Read();
+		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_13 = __this->___json_0;
+		NullCheck(L_13);
+		int32_t L_14;
+		L_14 = VirtualFuncInvoker0< int32_t >::Invoke(10 /* System.Int32 System.IO.TextReader::Read() */, L_13);
+		// return TOKEN.COMMA;
+		return (int32_t)(6);
+	}
+
+IL_00d5:
+	{
+		// return TOKEN.STRING;
+		return (int32_t)(7);
+	}
+
+IL_00d7:
+	{
+		// return TOKEN.COLON;
+		return (int32_t)(5);
+	}
+
+IL_00d9:
+	{
+		// return TOKEN.NUMBER;
+		return (int32_t)(8);
+	}
+
+IL_00db:
+	{
+		// switch (NextWord)
+		String_t* L_15;
+		L_15 = Parser_get_NextWord_mF12C0589B4F3E3630E9D6CC608C321A75302F2F9(__this, NULL);
+		V_1 = L_15;
+		String_t* L_16 = V_1;
+		bool L_17;
+		L_17 = String_op_Equality_m0D685A924E5CD78078F248ED1726DA5A9D7D6AC0(L_16, _stringLiteral77D38C0623F92B292B925F6E72CF5CF99A20D4EB, NULL);
+		if (L_17)
+		{
+			goto IL_010b;
+		}
+	}
+	{
+		String_t* L_18 = V_1;
+		bool L_19;
+		L_19 = String_op_Equality_m0D685A924E5CD78078F248ED1726DA5A9D7D6AC0(L_18, _stringLiteralB7C45DD316C68ABF3429C20058C2981C652192F2, NULL);
+		if (L_19)
+		{
+			goto IL_010e;
+		}
+	}
+	{
+		String_t* L_20 = V_1;
+		bool L_21;
+		L_21 = String_op_Equality_m0D685A924E5CD78078F248ED1726DA5A9D7D6AC0(L_20, _stringLiteral5BEFD8CC60A79699B5BB00E37BAC5B62D371E174, NULL);
+		if (L_21)
+		{
+			goto IL_0111;
+		}
+	}
+	{
+		goto IL_0114;
+	}
+
+IL_010b:
+	{
+		// return TOKEN.FALSE;
+		return (int32_t)(((int32_t)10));
+	}
+
+IL_010e:
+	{
+		// return TOKEN.TRUE;
+		return (int32_t)(((int32_t)9));
+	}
+
+IL_0111:
+	{
+		// return TOKEN.NULL;
+		return (int32_t)(((int32_t)11));
+	}
+
+IL_0114:
+	{
+		// return TOKEN.NONE;
+		return (int32_t)(0);
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void GameAnalyticsSDK.Utilities.GA_MiniJSON/Serializer::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer__ctor_m2FC36A3F3F88435F3B624DB2F9FFD8FAC12384FD (Serializer_tEEB218DE75A3C00E79EA88B554C82F10A727676D* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StringBuilder_t_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Serializer()
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		// builder = new StringBuilder();
+		StringBuilder_t* L_0 = (StringBuilder_t*)il2cpp_codegen_object_new(StringBuilder_t_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		StringBuilder__ctor_m1D99713357DE05DAFA296633639DB55F8C30587D(L_0, NULL);
+		__this->___builder_0 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___builder_0), (void*)L_0);
+		// }
+		return;
+	}
+}
+// System.String GameAnalyticsSDK.Utilities.GA_MiniJSON/Serializer::Serialize(System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Serializer_Serialize_m2A1F2B59FAA6BA8E1C5A1EFACC9E03E2520B44B4 (RuntimeObject* ___obj0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Serializer_tEEB218DE75A3C00E79EA88B554C82F10A727676D_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// var instance = new Serializer();
+		Serializer_tEEB218DE75A3C00E79EA88B554C82F10A727676D* L_0 = (Serializer_tEEB218DE75A3C00E79EA88B554C82F10A727676D*)il2cpp_codegen_object_new(Serializer_tEEB218DE75A3C00E79EA88B554C82F10A727676D_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		Serializer__ctor_m2FC36A3F3F88435F3B624DB2F9FFD8FAC12384FD(L_0, NULL);
+		// instance.SerializeValue(obj);
+		Serializer_tEEB218DE75A3C00E79EA88B554C82F10A727676D* L_1 = L_0;
+		RuntimeObject* L_2 = ___obj0;
+		NullCheck(L_1);
+		Serializer_SerializeValue_mF36C1DDFD96D432E8DF9CF3450FFF7644AEE3709(L_1, L_2, NULL);
+		// return instance.builder.ToString();
+		NullCheck(L_1);
+		StringBuilder_t* L_3 = L_1->___builder_0;
+		NullCheck(L_3);
+		String_t* L_4;
+		L_4 = VirtualFuncInvoker0< String_t* >::Invoke(3 /* System.String System.Object::ToString() */, L_3);
+		return L_4;
+	}
+}
+// System.Void GameAnalyticsSDK.Utilities.GA_MiniJSON/Serializer::SerializeValue(System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeValue_mF36C1DDFD96D432E8DF9CF3450FFF7644AEE3709 (Serializer_tEEB218DE75A3C00E79EA88B554C82F10A727676D* __this, RuntimeObject* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IDictionary_t6D03155AF1FA9083817AA5B6AD7DEEACC26AB220_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IList_t1C522956D79B7DC92B5B01053DF1AC058C8B598D_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&String_t_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral5BEFD8CC60A79699B5BB00E37BAC5B62D371E174);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral77D38C0623F92B292B925F6E72CF5CF99A20D4EB);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB7C45DD316C68ABF3429C20058C2981C652192F2);
+		s_Il2CppMethodInitialized = true;
+	}
+	RuntimeObject* V_0 = NULL;
+	RuntimeObject* V_1 = NULL;
+	String_t* V_2 = NULL;
+	StringBuilder_t* G_B7_0 = NULL;
+	StringBuilder_t* G_B6_0 = NULL;
+	String_t* G_B8_0 = NULL;
+	StringBuilder_t* G_B8_1 = NULL;
+	{
+		// if (value == null)
+		RuntimeObject* L_0 = ___value0;
+		if (L_0)
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		// builder.Append("null");
+		StringBuilder_t* L_1 = __this->___builder_0;
+		NullCheck(L_1);
+		StringBuilder_t* L_2;
+		L_2 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_1, _stringLiteral5BEFD8CC60A79699B5BB00E37BAC5B62D371E174, NULL);
+		return;
+	}
+
+IL_0015:
+	{
+		// else if ((asStr = value as string) != null)
+		RuntimeObject* L_3 = ___value0;
+		String_t* L_4 = ((String_t*)IsInstSealed((RuntimeObject*)L_3, String_t_il2cpp_TypeInfo_var));
+		V_2 = L_4;
+		if (!L_4)
+		{
+			goto IL_0027;
+		}
+	}
+	{
+		// SerializeString(asStr);
+		String_t* L_5 = V_2;
+		Serializer_SerializeString_m9A805BE4442EFD9DBC868D91604695D16262FB53(__this, L_5, NULL);
+		return;
+	}
+
+IL_0027:
+	{
+		// else if (value is bool)
+		RuntimeObject* L_6 = ___value0;
+		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_6, Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var)))
+		{
+			goto IL_0050;
+		}
+	}
+	{
+		// builder.Append((bool)value ? "true" : "false");
+		StringBuilder_t* L_7 = __this->___builder_0;
+		RuntimeObject* L_8 = ___value0;
+		G_B6_0 = L_7;
+		if (((*(bool*)((bool*)(bool*)UnBox(L_8, Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var)))))
+		{
+			G_B7_0 = L_7;
+			goto IL_0044;
+		}
+	}
+	{
+		G_B8_0 = _stringLiteral77D38C0623F92B292B925F6E72CF5CF99A20D4EB;
+		G_B8_1 = G_B6_0;
+		goto IL_0049;
+	}
+
+IL_0044:
+	{
+		G_B8_0 = _stringLiteralB7C45DD316C68ABF3429C20058C2981C652192F2;
+		G_B8_1 = G_B7_0;
+	}
+
+IL_0049:
+	{
+		NullCheck(G_B8_1);
+		StringBuilder_t* L_9;
+		L_9 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(G_B8_1, G_B8_0, NULL);
+		return;
+	}
+
+IL_0050:
+	{
+		// else if ((asList = value as IList) != null)
+		RuntimeObject* L_10 = ___value0;
+		RuntimeObject* L_11 = ((RuntimeObject*)IsInst((RuntimeObject*)L_10, IList_t1C522956D79B7DC92B5B01053DF1AC058C8B598D_il2cpp_TypeInfo_var));
+		V_0 = L_11;
+		if (!L_11)
+		{
+			goto IL_0062;
+		}
+	}
+	{
+		// SerializeArray(asList);
+		RuntimeObject* L_12 = V_0;
+		Serializer_SerializeArray_m1352766DCEC04569671ED5C56A8A07AAA9EF5E8B(__this, L_12, NULL);
+		return;
+	}
+
+IL_0062:
+	{
+		// else if ((asDict = value as IDictionary) != null)
+		RuntimeObject* L_13 = ___value0;
+		RuntimeObject* L_14 = ((RuntimeObject*)IsInst((RuntimeObject*)L_13, IDictionary_t6D03155AF1FA9083817AA5B6AD7DEEACC26AB220_il2cpp_TypeInfo_var));
+		V_1 = L_14;
+		if (!L_14)
+		{
+			goto IL_0074;
+		}
+	}
+	{
+		// SerializeObject(asDict);
+		RuntimeObject* L_15 = V_1;
+		Serializer_SerializeObject_mFF690771A6F32AB65C98E9F7AB4EB276FC543FF3(__this, L_15, NULL);
+		return;
+	}
+
+IL_0074:
+	{
+		// else if (value is char)
+		RuntimeObject* L_16 = ___value0;
+		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_16, Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var)))
+		{
+			goto IL_008f;
+		}
+	}
+	{
+		// SerializeString(new string((char)value, 1));
+		RuntimeObject* L_17 = ___value0;
+		String_t* L_18;
+		L_18 = String_CreateString_mAA0705B41B390BDB42F67894B9B67C956814C71B(NULL, ((*(Il2CppChar*)((Il2CppChar*)(Il2CppChar*)UnBox(L_17, Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var)))), 1, NULL);
+		Serializer_SerializeString_m9A805BE4442EFD9DBC868D91604695D16262FB53(__this, L_18, NULL);
+		return;
+	}
+
+IL_008f:
+	{
+		// SerializeOther(value);
+		RuntimeObject* L_19 = ___value0;
+		Serializer_SerializeOther_m58516E20C344CEB560A168A7D764568505C44AB0(__this, L_19, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Utilities.GA_MiniJSON/Serializer::SerializeObject(System.Collections.IDictionary)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeObject_mFF690771A6F32AB65C98E9F7AB4EB276FC543FF3 (Serializer_tEEB218DE75A3C00E79EA88B554C82F10A727676D* __this, RuntimeObject* ___obj0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IDictionary_t6D03155AF1FA9083817AA5B6AD7DEEACC26AB220_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerable_t6331596D5DD37C462B1B8D49CF6B319B00AB7131_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	bool V_0 = false;
+	RuntimeObject* V_1 = NULL;
+	RuntimeObject* V_2 = NULL;
+	RuntimeObject* V_3 = NULL;
+	{
+		// bool first = true;
+		V_0 = (bool)1;
+		// builder.Append('{');
+		StringBuilder_t* L_0 = __this->___builder_0;
+		NullCheck(L_0);
+		StringBuilder_t* L_1;
+		L_1 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_0, ((int32_t)123), NULL);
+		// foreach (object e in obj.Keys)
+		RuntimeObject* L_2 = ___obj0;
+		NullCheck(L_2);
+		RuntimeObject* L_3;
+		L_3 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(2 /* System.Collections.ICollection System.Collections.IDictionary::get_Keys() */, IDictionary_t6D03155AF1FA9083817AA5B6AD7DEEACC26AB220_il2cpp_TypeInfo_var, L_2);
+		NullCheck(L_3);
+		RuntimeObject* L_4;
+		L_4 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0 /* System.Collections.IEnumerator System.Collections.IEnumerable::GetEnumerator() */, IEnumerable_t6331596D5DD37C462B1B8D49CF6B319B00AB7131_il2cpp_TypeInfo_var, L_3);
+		V_1 = L_4;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0069:
+			{// begin finally (depth: 1)
+				{
+					RuntimeObject* L_5 = V_1;
+					V_3 = ((RuntimeObject*)IsInst((RuntimeObject*)L_5, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var));
+					RuntimeObject* L_6 = V_3;
+					if (!L_6)
+					{
+						goto IL_0079;
+					}
+				}
+				{
+					RuntimeObject* L_7 = V_3;
+					NullCheck(L_7);
+					InterfaceActionInvoker0::Invoke(0 /* System.Void System.IDisposable::Dispose() */, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_7);
+				}
+
+IL_0079:
+				{
+					return;
+				}
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				goto IL_005f_1;
+			}
+
+IL_001e_1:
+			{
+				// foreach (object e in obj.Keys)
+				RuntimeObject* L_8 = V_1;
+				NullCheck(L_8);
+				RuntimeObject* L_9;
+				L_9 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(1 /* System.Object System.Collections.IEnumerator::get_Current() */, IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var, L_8);
+				V_2 = L_9;
+				// if (!first)
+				bool L_10 = V_0;
+				if (L_10)
+				{
+					goto IL_0036_1;
+				}
+			}
+			{
+				// builder.Append(',');
+				StringBuilder_t* L_11 = __this->___builder_0;
+				NullCheck(L_11);
+				StringBuilder_t* L_12;
+				L_12 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_11, ((int32_t)44), NULL);
+			}
+
+IL_0036_1:
+			{
+				// SerializeString(e.ToString());
+				RuntimeObject* L_13 = V_2;
+				NullCheck(L_13);
+				String_t* L_14;
+				L_14 = VirtualFuncInvoker0< String_t* >::Invoke(3 /* System.String System.Object::ToString() */, L_13);
+				Serializer_SerializeString_m9A805BE4442EFD9DBC868D91604695D16262FB53(__this, L_14, NULL);
+				// builder.Append(':');
+				StringBuilder_t* L_15 = __this->___builder_0;
+				NullCheck(L_15);
+				StringBuilder_t* L_16;
+				L_16 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_15, ((int32_t)58), NULL);
+				// SerializeValue(obj[e]);
+				RuntimeObject* L_17 = ___obj0;
+				RuntimeObject* L_18 = V_2;
+				NullCheck(L_17);
+				RuntimeObject* L_19;
+				L_19 = InterfaceFuncInvoker1< RuntimeObject*, RuntimeObject* >::Invoke(0 /* System.Object System.Collections.IDictionary::get_Item(System.Object) */, IDictionary_t6D03155AF1FA9083817AA5B6AD7DEEACC26AB220_il2cpp_TypeInfo_var, L_17, L_18);
+				Serializer_SerializeValue_mF36C1DDFD96D432E8DF9CF3450FFF7644AEE3709(__this, L_19, NULL);
+				// first = false;
+				V_0 = (bool)0;
+			}
+
+IL_005f_1:
+			{
+				// foreach (object e in obj.Keys)
+				RuntimeObject* L_20 = V_1;
+				NullCheck(L_20);
+				bool L_21;
+				L_21 = InterfaceFuncInvoker0< bool >::Invoke(0 /* System.Boolean System.Collections.IEnumerator::MoveNext() */, IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var, L_20);
+				if (L_21)
+				{
+					goto IL_001e_1;
+				}
+			}
+			{
+				goto IL_007a;
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_007a:
+	{
+		// builder.Append('}');
+		StringBuilder_t* L_22 = __this->___builder_0;
+		NullCheck(L_22);
+		StringBuilder_t* L_23;
+		L_23 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_22, ((int32_t)125), NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Utilities.GA_MiniJSON/Serializer::SerializeArray(System.Collections.IList)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeArray_m1352766DCEC04569671ED5C56A8A07AAA9EF5E8B (Serializer_tEEB218DE75A3C00E79EA88B554C82F10A727676D* __this, RuntimeObject* ___anArray0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerable_t6331596D5DD37C462B1B8D49CF6B319B00AB7131_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	bool V_0 = false;
+	RuntimeObject* V_1 = NULL;
+	RuntimeObject* V_2 = NULL;
+	RuntimeObject* V_3 = NULL;
+	{
+		// builder.Append('[');
+		StringBuilder_t* L_0 = __this->___builder_0;
+		NullCheck(L_0);
+		StringBuilder_t* L_1;
+		L_1 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_0, ((int32_t)91), NULL);
+		// bool first = true;
+		V_0 = (bool)1;
+		// foreach (object obj in anArray)
+		RuntimeObject* L_2 = ___anArray0;
+		NullCheck(L_2);
+		RuntimeObject* L_3;
+		L_3 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0 /* System.Collections.IEnumerator System.Collections.IEnumerable::GetEnumerator() */, IEnumerable_t6331596D5DD37C462B1B8D49CF6B319B00AB7131_il2cpp_TypeInfo_var, L_2);
+		V_1 = L_3;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0044:
+			{// begin finally (depth: 1)
+				{
+					RuntimeObject* L_4 = V_1;
+					V_3 = ((RuntimeObject*)IsInst((RuntimeObject*)L_4, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var));
+					RuntimeObject* L_5 = V_3;
+					if (!L_5)
+					{
+						goto IL_0054;
+					}
+				}
+				{
+					RuntimeObject* L_6 = V_3;
+					NullCheck(L_6);
+					InterfaceActionInvoker0::Invoke(0 /* System.Void System.IDisposable::Dispose() */, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_6);
+				}
+
+IL_0054:
+				{
+					return;
+				}
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				goto IL_003a_1;
+			}
+
+IL_0019_1:
+			{
+				// foreach (object obj in anArray)
+				RuntimeObject* L_7 = V_1;
+				NullCheck(L_7);
+				RuntimeObject* L_8;
+				L_8 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(1 /* System.Object System.Collections.IEnumerator::get_Current() */, IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var, L_7);
+				V_2 = L_8;
+				// if (!first)
+				bool L_9 = V_0;
+				if (L_9)
+				{
+					goto IL_0031_1;
+				}
+			}
+			{
+				// builder.Append(',');
+				StringBuilder_t* L_10 = __this->___builder_0;
+				NullCheck(L_10);
+				StringBuilder_t* L_11;
+				L_11 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_10, ((int32_t)44), NULL);
+			}
+
+IL_0031_1:
+			{
+				// SerializeValue(obj);
+				RuntimeObject* L_12 = V_2;
+				Serializer_SerializeValue_mF36C1DDFD96D432E8DF9CF3450FFF7644AEE3709(__this, L_12, NULL);
+				// first = false;
+				V_0 = (bool)0;
+			}
+
+IL_003a_1:
+			{
+				// foreach (object obj in anArray)
+				RuntimeObject* L_13 = V_1;
+				NullCheck(L_13);
+				bool L_14;
+				L_14 = InterfaceFuncInvoker0< bool >::Invoke(0 /* System.Boolean System.Collections.IEnumerator::MoveNext() */, IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var, L_13);
+				if (L_14)
+				{
+					goto IL_0019_1;
+				}
+			}
+			{
+				goto IL_0055;
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0055:
+	{
+		// builder.Append(']');
+		StringBuilder_t* L_15 = __this->___builder_0;
+		NullCheck(L_15);
+		StringBuilder_t* L_16;
+		L_16 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_15, ((int32_t)93), NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Utilities.GA_MiniJSON/Serializer::SerializeString(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeString_m9A805BE4442EFD9DBC868D91604695D16262FB53 (Serializer_tEEB218DE75A3C00E79EA88B554C82F10A727676D* __this, String_t* ___str0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral5962E944D7340CE47999BF097B4AFD70C1501FB9);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral785F17F45C331C415D0A7458E6AAC36966399C51);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral7F3238CD8C342B06FB9AB185C610175C84625462);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral848E5ED630B3142F565DD995C6E8D30187ED33CD);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA7C3FCA8C63E127B542B38A5CA5E3FEEDDD1B122);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB78F235D4291950A7D101307609C259F3E1F033F);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA666908BB15F4E1D2649752EC5DCBD0D5C64699);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE727BF366E3CC855B808D806440542BF7152AF19);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF18840F490E42D3CE48CDCBF47229C1C240F8ABE);
+		s_Il2CppMethodInitialized = true;
+	}
+	CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* V_0 = NULL;
+	int32_t V_1 = 0;
+	Il2CppChar V_2 = 0x0;
+	int32_t V_3 = 0;
+	{
+		// builder.Append('\"');
+		StringBuilder_t* L_0 = __this->___builder_0;
+		NullCheck(L_0);
+		StringBuilder_t* L_1;
+		L_1 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_0, ((int32_t)34), NULL);
+		// char[] charArray = str.ToCharArray();
+		String_t* L_2 = ___str0;
+		NullCheck(L_2);
+		CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_3;
+		L_3 = String_ToCharArray_m0699A92AA3E744229EF29CB9D943C47DF4FE5B46(L_2, NULL);
+		// foreach (var c in charArray)
+		V_0 = L_3;
+		V_1 = 0;
+		goto IL_0132;
+	}
+
+IL_001c:
+	{
+		// foreach (var c in charArray)
+		CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_4 = V_0;
+		int32_t L_5 = V_1;
+		NullCheck(L_4);
+		int32_t L_6 = L_5;
+		uint16_t L_7 = (uint16_t)(L_4)->GetAt(static_cast<il2cpp_array_size_t>(L_6));
+		V_2 = L_7;
+		Il2CppChar L_8 = V_2;
+		switch (((int32_t)il2cpp_codegen_subtract((int32_t)L_8, 8)))
+		{
+			case 0:
+			{
+				goto IL_007b;
+			}
+			case 1:
+			{
+				goto IL_00cd;
+			}
+			case 2:
+			{
+				goto IL_00a7;
+			}
+			case 3:
+			{
+				goto IL_00e0;
+			}
+			case 4:
+			{
+				goto IL_0091;
+			}
+			case 5:
+			{
+				goto IL_00ba;
+			}
+		}
+	}
+	{
+		Il2CppChar L_9 = V_2;
+		if ((((int32_t)L_9) == ((int32_t)((int32_t)34))))
+		{
+			goto IL_004f;
+		}
+	}
+	{
+		Il2CppChar L_10 = V_2;
+		if ((((int32_t)L_10) == ((int32_t)((int32_t)92))))
+		{
+			goto IL_0065;
+		}
+	}
+	{
+		goto IL_00e0;
+	}
+
+IL_004f:
+	{
+		// builder.Append("\\\"");
+		StringBuilder_t* L_11 = __this->___builder_0;
+		NullCheck(L_11);
+		StringBuilder_t* L_12;
+		L_12 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_11, _stringLiteral848E5ED630B3142F565DD995C6E8D30187ED33CD, NULL);
+		// break;
+		goto IL_012e;
+	}
+
+IL_0065:
+	{
+		// builder.Append("\\\\");
+		StringBuilder_t* L_13 = __this->___builder_0;
+		NullCheck(L_13);
+		StringBuilder_t* L_14;
+		L_14 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_13, _stringLiteralF18840F490E42D3CE48CDCBF47229C1C240F8ABE, NULL);
+		// break;
+		goto IL_012e;
+	}
+
+IL_007b:
+	{
+		// builder.Append("\\b");
+		StringBuilder_t* L_15 = __this->___builder_0;
+		NullCheck(L_15);
+		StringBuilder_t* L_16;
+		L_16 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_15, _stringLiteral5962E944D7340CE47999BF097B4AFD70C1501FB9, NULL);
+		// break;
+		goto IL_012e;
+	}
+
+IL_0091:
+	{
+		// builder.Append("\\f");
+		StringBuilder_t* L_17 = __this->___builder_0;
+		NullCheck(L_17);
+		StringBuilder_t* L_18;
+		L_18 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_17, _stringLiteralA7C3FCA8C63E127B542B38A5CA5E3FEEDDD1B122, NULL);
+		// break;
+		goto IL_012e;
+	}
+
+IL_00a7:
+	{
+		// builder.Append("\\n");
+		StringBuilder_t* L_19 = __this->___builder_0;
+		NullCheck(L_19);
+		StringBuilder_t* L_20;
+		L_20 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_19, _stringLiteral785F17F45C331C415D0A7458E6AAC36966399C51, NULL);
+		// break;
+		goto IL_012e;
+	}
+
+IL_00ba:
+	{
+		// builder.Append("\\r");
+		StringBuilder_t* L_21 = __this->___builder_0;
+		NullCheck(L_21);
+		StringBuilder_t* L_22;
+		L_22 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_21, _stringLiteralB78F235D4291950A7D101307609C259F3E1F033F, NULL);
+		// break;
+		goto IL_012e;
+	}
+
+IL_00cd:
+	{
+		// builder.Append("\\t");
+		StringBuilder_t* L_23 = __this->___builder_0;
+		NullCheck(L_23);
+		StringBuilder_t* L_24;
+		L_24 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_23, _stringLiteral7F3238CD8C342B06FB9AB185C610175C84625462, NULL);
+		// break;
+		goto IL_012e;
+	}
+
+IL_00e0:
+	{
+		// int codepoint = Convert.ToInt32(c);
+		Il2CppChar L_25 = V_2;
+		il2cpp_codegen_runtime_class_init_inline(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var);
+		int32_t L_26;
+		L_26 = Convert_ToInt32_m7B23BC2572EEB2B03EDAA26D2D9232C4A00DA00C(L_25, NULL);
+		V_3 = L_26;
+		// if ((codepoint >= 32) && (codepoint <= 126))
+		int32_t L_27 = V_3;
+		if ((((int32_t)L_27) < ((int32_t)((int32_t)32))))
+		{
+			goto IL_0100;
+		}
+	}
+	{
+		int32_t L_28 = V_3;
+		if ((((int32_t)L_28) > ((int32_t)((int32_t)126))))
+		{
+			goto IL_0100;
+		}
+	}
+	{
+		// builder.Append(c);
+		StringBuilder_t* L_29 = __this->___builder_0;
+		Il2CppChar L_30 = V_2;
+		NullCheck(L_29);
+		StringBuilder_t* L_31;
+		L_31 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_29, L_30, NULL);
+		goto IL_012e;
+	}
+
+IL_0100:
+	{
+		// builder.Append("\\u");
+		StringBuilder_t* L_32 = __this->___builder_0;
+		NullCheck(L_32);
+		StringBuilder_t* L_33;
+		L_33 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_32, _stringLiteralDA666908BB15F4E1D2649752EC5DCBD0D5C64699, NULL);
+		// builder.Append(codepoint.ToString("x4", CultureInfo.InvariantCulture));
+		StringBuilder_t* L_34 = __this->___builder_0;
+		il2cpp_codegen_runtime_class_init_inline(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var);
+		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_35;
+		L_35 = CultureInfo_get_InvariantCulture_m78DAB8CBE8766445310782B6E61FB7A9983AD425(NULL);
+		String_t* L_36;
+		L_36 = Int32_ToString_mE871810BC163EE4EF88E7C7682A6AD39911173B8((&V_3), _stringLiteralE727BF366E3CC855B808D806440542BF7152AF19, L_35, NULL);
+		NullCheck(L_34);
+		StringBuilder_t* L_37;
+		L_37 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_34, L_36, NULL);
+	}
+
+IL_012e:
+	{
+		int32_t L_38 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_38, 1));
+	}
+
+IL_0132:
+	{
+		// foreach (var c in charArray)
+		int32_t L_39 = V_1;
+		CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_40 = V_0;
+		NullCheck(L_40);
+		if ((((int32_t)L_39) < ((int32_t)((int32_t)(((RuntimeArray*)L_40)->max_length)))))
+		{
+			goto IL_001c;
+		}
+	}
+	{
+		// builder.Append('\"');
+		StringBuilder_t* L_41 = __this->___builder_0;
+		NullCheck(L_41);
+		StringBuilder_t* L_42;
+		L_42 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_41, ((int32_t)34), NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Utilities.GA_MiniJSON/Serializer::SerializeOther(System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeOther_m58516E20C344CEB560A168A7D764568505C44AB0 (Serializer_tEEB218DE75A3C00E79EA88B554C82F10A727676D* __this, RuntimeObject* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Int16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SByte_tFEFFEF5D2FEBF5207950AE6FAC150FC53B668DB5_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UInt16_tF4C148C876015C212FD72652D0B6ED8CC247A455_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UInt64_t8F12534CC8FC4B5860F2A2CD1EE79D322E7A41AF_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2C3D4826D5236B3C9A914C5CE2E3D8CEA48AC7CE);
+		s_Il2CppMethodInitialized = true;
+	}
+	float V_0 = 0.0f;
+	double V_1 = 0.0;
+	{
+		// if (value is float)
+		RuntimeObject* L_0 = ___value0;
+		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_0, Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_il2cpp_TypeInfo_var)))
+		{
+			goto IL_002d;
+		}
+	}
+	{
+		// builder.Append(((float)value).ToString("R", CultureInfo.InvariantCulture));
+		StringBuilder_t* L_1 = __this->___builder_0;
+		RuntimeObject* L_2 = ___value0;
+		V_0 = ((*(float*)((float*)(float*)UnBox(L_2, Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_il2cpp_TypeInfo_var))));
+		il2cpp_codegen_runtime_class_init_inline(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var);
+		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_3;
+		L_3 = CultureInfo_get_InvariantCulture_m78DAB8CBE8766445310782B6E61FB7A9983AD425(NULL);
+		String_t* L_4;
+		L_4 = Single_ToString_mF468A56B3A746EFD805E0604EE7A2873DA157ADE((&V_0), _stringLiteral2C3D4826D5236B3C9A914C5CE2E3D8CEA48AC7CE, L_3, NULL);
+		NullCheck(L_1);
+		StringBuilder_t* L_5;
+		L_5 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_1, L_4, NULL);
+		return;
+	}
+
+IL_002d:
+	{
+		// else if (value is int
+		//   || value is uint
+		//   || value is long
+		//   || value is sbyte
+		//   || value is byte
+		//   || value is short
+		//   || value is ushort
+		//   || value is ulong)
+		RuntimeObject* L_6 = ___value0;
+		if (((RuntimeObject*)IsInstSealed((RuntimeObject*)L_6, Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var)))
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		RuntimeObject* L_7 = ___value0;
+		if (((RuntimeObject*)IsInstSealed((RuntimeObject*)L_7, UInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B_il2cpp_TypeInfo_var)))
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		RuntimeObject* L_8 = ___value0;
+		if (((RuntimeObject*)IsInstSealed((RuntimeObject*)L_8, Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_il2cpp_TypeInfo_var)))
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		RuntimeObject* L_9 = ___value0;
+		if (((RuntimeObject*)IsInstSealed((RuntimeObject*)L_9, SByte_tFEFFEF5D2FEBF5207950AE6FAC150FC53B668DB5_il2cpp_TypeInfo_var)))
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		RuntimeObject* L_10 = ___value0;
+		if (((RuntimeObject*)IsInstSealed((RuntimeObject*)L_10, Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_il2cpp_TypeInfo_var)))
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		RuntimeObject* L_11 = ___value0;
+		if (((RuntimeObject*)IsInstSealed((RuntimeObject*)L_11, Int16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175_il2cpp_TypeInfo_var)))
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		RuntimeObject* L_12 = ___value0;
+		if (((RuntimeObject*)IsInstSealed((RuntimeObject*)L_12, UInt16_tF4C148C876015C212FD72652D0B6ED8CC247A455_il2cpp_TypeInfo_var)))
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		RuntimeObject* L_13 = ___value0;
+		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_13, UInt64_t8F12534CC8FC4B5860F2A2CD1EE79D322E7A41AF_il2cpp_TypeInfo_var)))
+		{
+			goto IL_007b;
+		}
+	}
+
+IL_006d:
+	{
+		// builder.Append(value);
+		StringBuilder_t* L_14 = __this->___builder_0;
+		RuntimeObject* L_15 = ___value0;
+		NullCheck(L_14);
+		StringBuilder_t* L_16;
+		L_16 = StringBuilder_Append_m3A7D629DAA5E0E36B8A617A911E34F79AF84AE63(L_14, L_15, NULL);
+		return;
+	}
+
+IL_007b:
+	{
+		// else if (value is double
+		//   || value is decimal)
+		RuntimeObject* L_17 = ___value0;
+		if (((RuntimeObject*)IsInstSealed((RuntimeObject*)L_17, Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_il2cpp_TypeInfo_var)))
+		{
+			goto IL_008b;
+		}
+	}
+	{
+		RuntimeObject* L_18 = ___value0;
+		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_18, Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F_il2cpp_TypeInfo_var)))
+		{
+			goto IL_00b0;
+		}
+	}
+
+IL_008b:
+	{
+		// builder.Append(Convert.ToDouble(value).ToString("R", CultureInfo.InvariantCulture));
+		StringBuilder_t* L_19 = __this->___builder_0;
+		RuntimeObject* L_20 = ___value0;
+		il2cpp_codegen_runtime_class_init_inline(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var);
+		double L_21;
+		L_21 = Convert_ToDouble_mE64ED1A9412EA3B16E4C7F1C74655F53DE71C71A(L_20, NULL);
+		V_1 = L_21;
+		il2cpp_codegen_runtime_class_init_inline(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var);
+		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_22;
+		L_22 = CultureInfo_get_InvariantCulture_m78DAB8CBE8766445310782B6E61FB7A9983AD425(NULL);
+		String_t* L_23;
+		L_23 = Double_ToString_m7E3930DDFB35B1919FE538A246A59C3FC62AF789((&V_1), _stringLiteral2C3D4826D5236B3C9A914C5CE2E3D8CEA48AC7CE, L_22, NULL);
+		NullCheck(L_19);
+		StringBuilder_t* L_24;
+		L_24 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_19, L_23, NULL);
+		return;
+	}
+
+IL_00b0:
+	{
+		// SerializeString(value.ToString());
+		RuntimeObject* L_25 = ___value0;
+		NullCheck(L_25);
+		String_t* L_26;
+		L_26 = VirtualFuncInvoker0< String_t* >::Invoke(3 /* System.String System.Object::ToString() */, L_25);
+		Serializer_SerializeString_m9A805BE4442EFD9DBC868D91604695D16262FB53(__this, L_26, NULL);
+		// }
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void GameAnalyticsSDK.State.GAState::Init()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GAState_Init_mC1FFC24825C3A32C49D77EAD58FF30BB240CCA93 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GAState_tCA0CD4F58C1BCD555866F12629F6A26D0CDC0CED_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Type_t_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral329F7057D30E1B8D7873CC3B0198F7FFA9C1E9DD);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* V_0 = NULL;
+	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
+	try
+	{// begin try (depth: 1)
+		// _settings = (GameAnalyticsSDK.Setup.Settings)Resources.Load ("GameAnalytics/Settings", typeof(GameAnalyticsSDK.Setup.Settings));
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_0 = { reinterpret_cast<intptr_t> (Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865_0_0_0_var) };
+		il2cpp_codegen_runtime_class_init_inline(Type_t_il2cpp_TypeInfo_var);
+		Type_t* L_1;
+		L_1 = Type_GetTypeFromHandle_m2570A2A5B32A5E9D9F0F38B37459DA18736C823E(L_0, NULL);
+		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_2;
+		L_2 = Resources_Load_mDCC8EBD3196F1CE1B86E74416AD90CF86320C401(_stringLiteral329F7057D30E1B8D7873CC3B0198F7FFA9C1E9DD, L_1, NULL);
+		((GAState_tCA0CD4F58C1BCD555866F12629F6A26D0CDC0CED_StaticFields*)il2cpp_codegen_static_fields_for(GAState_tCA0CD4F58C1BCD555866F12629F6A26D0CDC0CED_il2cpp_TypeInfo_var))->____settings_0 = ((Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865*)CastclassClass((RuntimeObject*)L_2, Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865_il2cpp_TypeInfo_var));
+		Il2CppCodeGenWriteBarrier((void**)(&((GAState_tCA0CD4F58C1BCD555866F12629F6A26D0CDC0CED_StaticFields*)il2cpp_codegen_static_fields_for(GAState_tCA0CD4F58C1BCD555866F12629F6A26D0CDC0CED_il2cpp_TypeInfo_var))->____settings_0), (void*)((Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865*)CastclassClass((RuntimeObject*)L_2, Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865_il2cpp_TypeInfo_var)));
+		// } catch (Exception ex) {
+		goto IL_0038;
+	}// end try (depth: 1)
+	catch(Il2CppExceptionWrapper& e)
+	{
+		if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
+		{
+			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
+			goto CATCH_0020;
+		}
+		throw e;
+	}
+
+CATCH_0020:
+	{// begin catch(System.Exception)
+		// } catch (Exception ex) {
+		V_0 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));
+		// Debug.Log ("Could not get Settings during event validation \n" + ex.ToString ());
+		Exception_t* L_3 = V_0;
+		NullCheck(L_3);
+		String_t* L_4;
+		L_4 = VirtualFuncInvoker0< String_t* >::Invoke(3 /* System.String System.Object::ToString() */, L_3);
+		String_t* L_5;
+		L_5 = String_Concat_mAF2CE02CC0CB7460753D0A1A91CCF2B1E9804C5D(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral1C560281800BCE83D6F5E9A389F2695EFB2B9C7B)), L_4, NULL);
+		il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var)));
+		Debug_Log_m86567BCF22BBE7809747817453CACA0E41E68219(L_5, NULL);
+		// }
+		IL2CPP_POP_ACTIVE_EXCEPTION();
+		goto IL_0038;
+	}// end catch (depth: 1)
+
+IL_0038:
+	{
+		// }
+		return;
+	}
+}
+// System.Boolean GameAnalyticsSDK.State.GAState::IsManualSessionHandlingEnabled()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GAState_IsManualSessionHandlingEnabled_mC5668A64BE36530FDDD6F98D26CF2CE4A246A1C0 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GAState_tCA0CD4F58C1BCD555866F12629F6A26D0CDC0CED_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// return _settings.UseManualSessionHandling;
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_0 = ((GAState_tCA0CD4F58C1BCD555866F12629F6A26D0CDC0CED_StaticFields*)il2cpp_codegen_static_fields_for(GAState_tCA0CD4F58C1BCD555866F12629F6A26D0CDC0CED_il2cpp_TypeInfo_var))->____settings_0;
+		NullCheck(L_0);
+		bool L_1 = L_0->___UseManualSessionHandling_48;
+		return L_1;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void GameAnalyticsSDK.Setup.Settings::SetCustomUserID(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Settings_SetCustomUserID_m947184D06DED9A99CBC1E238BDFF603ACDC65E0E (Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* __this, String_t* ___customID0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&String_t_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if (customID != string.Empty)
+		String_t* L_0 = ___customID0;
+		String_t* L_1 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty_6;
+		bool L_2;
+		L_2 = String_op_Inequality_m0FBE5AC4931D312E5B347BAA603755676E6DA2FE(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Setup.Settings::RemovePlatformAtIndex(System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Settings_RemovePlatformAtIndex_m27730E2AAF308AE36114F4722CB71419DC8F0BB1 (Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* __this, int32_t ___index0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_RemoveAt_m031D3A21689276A872FCA7566C8F2F79F9581F0D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_RemoveAt_m76C4CDACF47BA529BAFADFC8D5E13DB9587F4004_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_RemoveAt_mC0AFA3933492105E22A6F0D4A781BC4BD6C5A9F8_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_RemoveAt_mF67E14548D2EBEC72CAFF483D66E50C79DC4E074_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Count_m7EBA68835A29E1BD52A0CD20FD87A06DB0904AE5_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if (index >= 0 && index < this.Platforms.Count)
+		int32_t L_0 = ___index0;
+		if ((((int32_t)L_0) < ((int32_t)0)))
+		{
+			goto IL_00a8;
+		}
+	}
+	{
+		int32_t L_1 = ___index0;
+		List_1_tD25B27535A2152F2A5071985C3699F183881E0EA* L_2 = __this->___Platforms_64;
+		NullCheck(L_2);
+		int32_t L_3;
+		L_3 = List_1_get_Count_m7EBA68835A29E1BD52A0CD20FD87A06DB0904AE5_inline(L_2, List_1_get_Count_m7EBA68835A29E1BD52A0CD20FD87A06DB0904AE5_RuntimeMethod_var);
+		if ((((int32_t)L_1) >= ((int32_t)L_3)))
+		{
+			goto IL_00a8;
+		}
+	}
+	{
+		// this.gameKey.RemoveAt(index);
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_4 = __this->___gameKey_19;
+		int32_t L_5 = ___index0;
+		NullCheck(L_4);
+		List_1_RemoveAt_m031D3A21689276A872FCA7566C8F2F79F9581F0D(L_4, L_5, List_1_RemoveAt_m031D3A21689276A872FCA7566C8F2F79F9581F0D_RuntimeMethod_var);
+		// this.secretKey.RemoveAt(index);
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_6 = __this->___secretKey_20;
+		int32_t L_7 = ___index0;
+		NullCheck(L_6);
+		List_1_RemoveAt_m031D3A21689276A872FCA7566C8F2F79F9581F0D(L_6, L_7, List_1_RemoveAt_m031D3A21689276A872FCA7566C8F2F79F9581F0D_RuntimeMethod_var);
+		// this.Build.RemoveAt(index);
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_8 = __this->___Build_21;
+		int32_t L_9 = ___index0;
+		NullCheck(L_8);
+		List_1_RemoveAt_m031D3A21689276A872FCA7566C8F2F79F9581F0D(L_8, L_9, List_1_RemoveAt_m031D3A21689276A872FCA7566C8F2F79F9581F0D_RuntimeMethod_var);
+		// this.SelectedPlatformOrganization.RemoveAt(index);
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_10 = __this->___SelectedPlatformOrganization_22;
+		int32_t L_11 = ___index0;
+		NullCheck(L_10);
+		List_1_RemoveAt_m031D3A21689276A872FCA7566C8F2F79F9581F0D(L_10, L_11, List_1_RemoveAt_m031D3A21689276A872FCA7566C8F2F79F9581F0D_RuntimeMethod_var);
+		// this.SelectedPlatformStudio.RemoveAt(index);
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_12 = __this->___SelectedPlatformStudio_23;
+		int32_t L_13 = ___index0;
+		NullCheck(L_12);
+		List_1_RemoveAt_m031D3A21689276A872FCA7566C8F2F79F9581F0D(L_12, L_13, List_1_RemoveAt_m031D3A21689276A872FCA7566C8F2F79F9581F0D_RuntimeMethod_var);
+		// this.SelectedPlatformGame.RemoveAt(index);
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_14 = __this->___SelectedPlatformGame_24;
+		int32_t L_15 = ___index0;
+		NullCheck(L_14);
+		List_1_RemoveAt_m031D3A21689276A872FCA7566C8F2F79F9581F0D(L_14, L_15, List_1_RemoveAt_m031D3A21689276A872FCA7566C8F2F79F9581F0D_RuntimeMethod_var);
+		// this.SelectedPlatformGameID.RemoveAt(index);
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_16 = __this->___SelectedPlatformGameID_25;
+		int32_t L_17 = ___index0;
+		NullCheck(L_16);
+		List_1_RemoveAt_m76C4CDACF47BA529BAFADFC8D5E13DB9587F4004(L_16, L_17, List_1_RemoveAt_m76C4CDACF47BA529BAFADFC8D5E13DB9587F4004_RuntimeMethod_var);
+		// this.SelectedOrganization.RemoveAt(index);
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_18 = __this->___SelectedOrganization_26;
+		int32_t L_19 = ___index0;
+		NullCheck(L_18);
+		List_1_RemoveAt_m76C4CDACF47BA529BAFADFC8D5E13DB9587F4004(L_18, L_19, List_1_RemoveAt_m76C4CDACF47BA529BAFADFC8D5E13DB9587F4004_RuntimeMethod_var);
+		// this.SelectedStudio.RemoveAt(index);
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_20 = __this->___SelectedStudio_27;
+		int32_t L_21 = ___index0;
+		NullCheck(L_20);
+		List_1_RemoveAt_m76C4CDACF47BA529BAFADFC8D5E13DB9587F4004(L_20, L_21, List_1_RemoveAt_m76C4CDACF47BA529BAFADFC8D5E13DB9587F4004_RuntimeMethod_var);
+		// this.SelectedGame.RemoveAt(index);
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_22 = __this->___SelectedGame_28;
+		int32_t L_23 = ___index0;
+		NullCheck(L_22);
+		List_1_RemoveAt_m76C4CDACF47BA529BAFADFC8D5E13DB9587F4004(L_22, L_23, List_1_RemoveAt_m76C4CDACF47BA529BAFADFC8D5E13DB9587F4004_RuntimeMethod_var);
+		// this.PlatformFoldOut.RemoveAt(index);
+		List_1_t01207CE5982A7640E56B1F9F672A06F96B09367A* L_24 = __this->___PlatformFoldOut_93;
+		int32_t L_25 = ___index0;
+		NullCheck(L_24);
+		List_1_RemoveAt_mC0AFA3933492105E22A6F0D4A781BC4BD6C5A9F8(L_24, L_25, List_1_RemoveAt_mC0AFA3933492105E22A6F0D4A781BC4BD6C5A9F8_RuntimeMethod_var);
+		// this.Platforms.RemoveAt(index);
+		List_1_tD25B27535A2152F2A5071985C3699F183881E0EA* L_26 = __this->___Platforms_64;
+		int32_t L_27 = ___index0;
+		NullCheck(L_26);
+		List_1_RemoveAt_mF67E14548D2EBEC72CAFF483D66E50C79DC4E074(L_26, L_27, List_1_RemoveAt_mF67E14548D2EBEC72CAFF483D66E50C79DC4E074_RuntimeMethod_var);
+	}
+
+IL_00a8:
+	{
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Setup.Settings::AddPlatform(UnityEngine.RuntimePlatform)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Settings_AddPlatform_m2DBE21CDC6ADFB9319A7747724AD764991D9A2E8 (Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* __this, int32_t ___platform0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_m5AAB6DCB6C30EB5769B4E8DB8170E50319F0A9ED_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_m8D3A001B04748E316D277F1F7195E4A759B6261B_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral4B45CA1576D910692CC3B5D14C08CBCDFAD7B89E);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// this.gameKey.Add("");
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_0 = __this->___gameKey_19;
+		NullCheck(L_0);
+		List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_inline(L_0, _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709, List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_RuntimeMethod_var);
+		// this.secretKey.Add("");
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_1 = __this->___secretKey_20;
+		NullCheck(L_1);
+		List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_inline(L_1, _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709, List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_RuntimeMethod_var);
+		// this.Build.Add("0.1");
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_2 = __this->___Build_21;
+		NullCheck(L_2);
+		List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_inline(L_2, _stringLiteral4B45CA1576D910692CC3B5D14C08CBCDFAD7B89E, List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_RuntimeMethod_var);
+		// this.SelectedPlatformOrganization.Add("");
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_3 = __this->___SelectedPlatformOrganization_22;
+		NullCheck(L_3);
+		List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_inline(L_3, _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709, List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_RuntimeMethod_var);
+		// this.SelectedPlatformStudio.Add("");
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_4 = __this->___SelectedPlatformStudio_23;
+		NullCheck(L_4);
+		List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_inline(L_4, _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709, List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_RuntimeMethod_var);
+		// this.SelectedPlatformGame.Add("");
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_5 = __this->___SelectedPlatformGame_24;
+		NullCheck(L_5);
+		List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_inline(L_5, _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709, List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_RuntimeMethod_var);
+		// this.SelectedPlatformGameID.Add(-1);
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_6 = __this->___SelectedPlatformGameID_25;
+		NullCheck(L_6);
+		List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_inline(L_6, (-1), List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_RuntimeMethod_var);
+		// this.SelectedOrganization.Add(0);
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_7 = __this->___SelectedOrganization_26;
+		NullCheck(L_7);
+		List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_inline(L_7, 0, List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_RuntimeMethod_var);
+		// this.SelectedStudio.Add(0);
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_8 = __this->___SelectedStudio_27;
+		NullCheck(L_8);
+		List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_inline(L_8, 0, List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_RuntimeMethod_var);
+		// this.SelectedGame.Add(0);
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_9 = __this->___SelectedGame_28;
+		NullCheck(L_9);
+		List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_inline(L_9, 0, List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_RuntimeMethod_var);
+		// this.PlatformFoldOut.Add(true);
+		List_1_t01207CE5982A7640E56B1F9F672A06F96B09367A* L_10 = __this->___PlatformFoldOut_93;
+		NullCheck(L_10);
+		List_1_Add_m5AAB6DCB6C30EB5769B4E8DB8170E50319F0A9ED_inline(L_10, (bool)1, List_1_Add_m5AAB6DCB6C30EB5769B4E8DB8170E50319F0A9ED_RuntimeMethod_var);
+		// this.Platforms.Add(platform);
+		List_1_tD25B27535A2152F2A5071985C3699F183881E0EA* L_11 = __this->___Platforms_64;
+		int32_t L_12 = ___platform0;
+		NullCheck(L_11);
+		List_1_Add_m8D3A001B04748E316D277F1F7195E4A759B6261B_inline(L_11, L_12, List_1_Add_m8D3A001B04748E316D277F1F7195E4A759B6261B_RuntimeMethod_var);
+		// }
+		return;
+	}
+}
+// System.String[] GameAnalyticsSDK.Setup.Settings::GetAvailablePlatforms()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* Settings_GetAvailablePlatforms_m7DCB3343E44C782A3989460FA5A7CD6B25BDE467 (Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Contains_mCC1DF00335ECC0520B9FD7A9E551F6CE8D8CD02F_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_ToArray_m2C402D882AA60FC1D5C7C09A129BE7779F833B4A_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RuntimePlatform_t9A8AAF204603076FCAAECCCC05DA386AEE7BF66E_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral0A462C10575E94A91AEA6C0FC865628D08695C64);
+		s_Il2CppMethodInitialized = true;
+	}
+	List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* V_0 = NULL;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	{
+		// List<string> result = new List<string>();
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_0 = (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*)il2cpp_codegen_object_new(List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E(L_0, List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E_RuntimeMethod_var);
+		V_0 = L_0;
+		// for(int i = 0; i < AvailablePlatforms.Length; ++i)
+		V_1 = 0;
+		goto IL_0115;
+	}
+
+IL_000d:
+	{
+		// RuntimePlatform value = AvailablePlatforms[i];
+		il2cpp_codegen_runtime_class_init_inline(Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865_il2cpp_TypeInfo_var);
+		RuntimePlatformU5BU5D_t10C1DFF9151DB36AFB3F413BB55D41FC65355ADA* L_1 = ((Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865_StaticFields*)il2cpp_codegen_static_fields_for(Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865_il2cpp_TypeInfo_var))->___AvailablePlatforms_99;
+		int32_t L_2 = V_1;
+		NullCheck(L_1);
+		int32_t L_3 = L_2;
+		int32_t L_4 = (int32_t)(L_1)->GetAt(static_cast<il2cpp_array_size_t>(L_3));
+		V_2 = L_4;
+		// if(value == RuntimePlatform.IPhonePlayer)
+		int32_t L_5 = V_2;
+		if ((!(((uint32_t)L_5) == ((uint32_t)8))))
+		{
+			goto IL_0077;
+		}
+	}
+	{
+		// if(!this.Platforms.Contains(RuntimePlatform.tvOS) && !this.Platforms.Contains(value))
+		List_1_tD25B27535A2152F2A5071985C3699F183881E0EA* L_6 = __this->___Platforms_64;
+		NullCheck(L_6);
+		bool L_7;
+		L_7 = List_1_Contains_mCC1DF00335ECC0520B9FD7A9E551F6CE8D8CD02F(L_6, ((int32_t)31), List_1_Contains_mCC1DF00335ECC0520B9FD7A9E551F6CE8D8CD02F_RuntimeMethod_var);
+		if (L_7)
+		{
+			goto IL_004e;
+		}
+	}
+	{
+		List_1_tD25B27535A2152F2A5071985C3699F183881E0EA* L_8 = __this->___Platforms_64;
+		int32_t L_9 = V_2;
+		NullCheck(L_8);
+		bool L_10;
+		L_10 = List_1_Contains_mCC1DF00335ECC0520B9FD7A9E551F6CE8D8CD02F(L_8, L_9, List_1_Contains_mCC1DF00335ECC0520B9FD7A9E551F6CE8D8CD02F_RuntimeMethod_var);
+		if (L_10)
+		{
+			goto IL_004e;
+		}
+	}
+	{
+		// result.Add(value.ToString());
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_11 = V_0;
+		Il2CppFakeBox<int32_t> L_12(RuntimePlatform_t9A8AAF204603076FCAAECCCC05DA386AEE7BF66E_il2cpp_TypeInfo_var, (&V_2));
+		String_t* L_13;
+		L_13 = Enum_ToString_m946B0B83C4470457D0FF555D862022C72BB55741((Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2*)(&L_12), NULL);
+		NullCheck(L_11);
+		List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_inline(L_11, L_13, List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_RuntimeMethod_var);
+		goto IL_0111;
+	}
+
+IL_004e:
+	{
+		// if(!this.Platforms.Contains(value))
+		List_1_tD25B27535A2152F2A5071985C3699F183881E0EA* L_14 = __this->___Platforms_64;
+		int32_t L_15 = V_2;
+		NullCheck(L_14);
+		bool L_16;
+		L_16 = List_1_Contains_mCC1DF00335ECC0520B9FD7A9E551F6CE8D8CD02F(L_14, L_15, List_1_Contains_mCC1DF00335ECC0520B9FD7A9E551F6CE8D8CD02F_RuntimeMethod_var);
+		if (L_16)
+		{
+			goto IL_0111;
+		}
+	}
+	{
+		// result.Add(value.ToString());
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_17 = V_0;
+		Il2CppFakeBox<int32_t> L_18(RuntimePlatform_t9A8AAF204603076FCAAECCCC05DA386AEE7BF66E_il2cpp_TypeInfo_var, (&V_2));
+		String_t* L_19;
+		L_19 = Enum_ToString_m946B0B83C4470457D0FF555D862022C72BB55741((Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2*)(&L_18), NULL);
+		NullCheck(L_17);
+		List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_inline(L_17, L_19, List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_RuntimeMethod_var);
+		goto IL_0111;
+	}
+
+IL_0077:
+	{
+		// else if(value == RuntimePlatform.tvOS)
+		int32_t L_20 = V_2;
+		if ((!(((uint32_t)L_20) == ((uint32_t)((int32_t)31)))))
+		{
+			goto IL_00d0;
+		}
+	}
+	{
+		// if(!this.Platforms.Contains(RuntimePlatform.IPhonePlayer) && !this.Platforms.Contains(value))
+		List_1_tD25B27535A2152F2A5071985C3699F183881E0EA* L_21 = __this->___Platforms_64;
+		NullCheck(L_21);
+		bool L_22;
+		L_22 = List_1_Contains_mCC1DF00335ECC0520B9FD7A9E551F6CE8D8CD02F(L_21, 8, List_1_Contains_mCC1DF00335ECC0520B9FD7A9E551F6CE8D8CD02F_RuntimeMethod_var);
+		if (L_22)
+		{
+			goto IL_00ad;
+		}
+	}
+	{
+		List_1_tD25B27535A2152F2A5071985C3699F183881E0EA* L_23 = __this->___Platforms_64;
+		int32_t L_24 = V_2;
+		NullCheck(L_23);
+		bool L_25;
+		L_25 = List_1_Contains_mCC1DF00335ECC0520B9FD7A9E551F6CE8D8CD02F(L_23, L_24, List_1_Contains_mCC1DF00335ECC0520B9FD7A9E551F6CE8D8CD02F_RuntimeMethod_var);
+		if (L_25)
+		{
+			goto IL_00ad;
+		}
+	}
+	{
+		// result.Add(value.ToString());
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_26 = V_0;
+		Il2CppFakeBox<int32_t> L_27(RuntimePlatform_t9A8AAF204603076FCAAECCCC05DA386AEE7BF66E_il2cpp_TypeInfo_var, (&V_2));
+		String_t* L_28;
+		L_28 = Enum_ToString_m946B0B83C4470457D0FF555D862022C72BB55741((Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2*)(&L_27), NULL);
+		NullCheck(L_26);
+		List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_inline(L_26, L_28, List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_RuntimeMethod_var);
+		goto IL_0111;
+	}
+
+IL_00ad:
+	{
+		// if(!this.Platforms.Contains(value))
+		List_1_tD25B27535A2152F2A5071985C3699F183881E0EA* L_29 = __this->___Platforms_64;
+		int32_t L_30 = V_2;
+		NullCheck(L_29);
+		bool L_31;
+		L_31 = List_1_Contains_mCC1DF00335ECC0520B9FD7A9E551F6CE8D8CD02F(L_29, L_30, List_1_Contains_mCC1DF00335ECC0520B9FD7A9E551F6CE8D8CD02F_RuntimeMethod_var);
+		if (L_31)
+		{
+			goto IL_0111;
+		}
+	}
+	{
+		// result.Add(value.ToString());
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_32 = V_0;
+		Il2CppFakeBox<int32_t> L_33(RuntimePlatform_t9A8AAF204603076FCAAECCCC05DA386AEE7BF66E_il2cpp_TypeInfo_var, (&V_2));
+		String_t* L_34;
+		L_34 = Enum_ToString_m946B0B83C4470457D0FF555D862022C72BB55741((Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2*)(&L_33), NULL);
+		NullCheck(L_32);
+		List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_inline(L_32, L_34, List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_RuntimeMethod_var);
+		goto IL_0111;
+	}
+
+IL_00d0:
+	{
+		// else if(value == RuntimePlatform.WSAPlayerARM)
+		int32_t L_35 = V_2;
+		if ((!(((uint32_t)L_35) == ((uint32_t)((int32_t)20)))))
+		{
+			goto IL_00f0;
+		}
+	}
+	{
+		// if(!this.Platforms.Contains(value))
+		List_1_tD25B27535A2152F2A5071985C3699F183881E0EA* L_36 = __this->___Platforms_64;
+		int32_t L_37 = V_2;
+		NullCheck(L_36);
+		bool L_38;
+		L_38 = List_1_Contains_mCC1DF00335ECC0520B9FD7A9E551F6CE8D8CD02F(L_36, L_37, List_1_Contains_mCC1DF00335ECC0520B9FD7A9E551F6CE8D8CD02F_RuntimeMethod_var);
+		if (L_38)
+		{
+			goto IL_0111;
+		}
+	}
+	{
+		// result.Add("WSA");
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_39 = V_0;
+		NullCheck(L_39);
+		List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_inline(L_39, _stringLiteral0A462C10575E94A91AEA6C0FC865628D08695C64, List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_RuntimeMethod_var);
+		goto IL_0111;
+	}
+
+IL_00f0:
+	{
+		// if(!this.Platforms.Contains(value))
+		List_1_tD25B27535A2152F2A5071985C3699F183881E0EA* L_40 = __this->___Platforms_64;
+		int32_t L_41 = V_2;
+		NullCheck(L_40);
+		bool L_42;
+		L_42 = List_1_Contains_mCC1DF00335ECC0520B9FD7A9E551F6CE8D8CD02F(L_40, L_41, List_1_Contains_mCC1DF00335ECC0520B9FD7A9E551F6CE8D8CD02F_RuntimeMethod_var);
+		if (L_42)
+		{
+			goto IL_0111;
+		}
+	}
+	{
+		// result.Add(value.ToString());
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_43 = V_0;
+		Il2CppFakeBox<int32_t> L_44(RuntimePlatform_t9A8AAF204603076FCAAECCCC05DA386AEE7BF66E_il2cpp_TypeInfo_var, (&V_2));
+		String_t* L_45;
+		L_45 = Enum_ToString_m946B0B83C4470457D0FF555D862022C72BB55741((Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2*)(&L_44), NULL);
+		NullCheck(L_43);
+		List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_inline(L_43, L_45, List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_RuntimeMethod_var);
+	}
+
+IL_0111:
+	{
+		// for(int i = 0; i < AvailablePlatforms.Length; ++i)
+		int32_t L_46 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_46, 1));
+	}
+
+IL_0115:
+	{
+		// for(int i = 0; i < AvailablePlatforms.Length; ++i)
+		int32_t L_47 = V_1;
+		il2cpp_codegen_runtime_class_init_inline(Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865_il2cpp_TypeInfo_var);
+		RuntimePlatformU5BU5D_t10C1DFF9151DB36AFB3F413BB55D41FC65355ADA* L_48 = ((Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865_StaticFields*)il2cpp_codegen_static_fields_for(Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865_il2cpp_TypeInfo_var))->___AvailablePlatforms_99;
+		NullCheck(L_48);
+		if ((((int32_t)L_47) < ((int32_t)((int32_t)(((RuntimeArray*)L_48)->max_length)))))
+		{
+			goto IL_000d;
+		}
+	}
+	{
+		// return result.ToArray();
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_49 = V_0;
+		NullCheck(L_49);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_50;
+		L_50 = List_1_ToArray_m2C402D882AA60FC1D5C7C09A129BE7779F833B4A(L_49, List_1_ToArray_m2C402D882AA60FC1D5C7C09A129BE7779F833B4A_RuntimeMethod_var);
+		return L_50;
+	}
+}
+// System.Boolean GameAnalyticsSDK.Setup.Settings::IsGameKeyValid(System.Int32,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Settings_IsGameKeyValid_mB8966F9B93C88024AC3707751C02EF38F708E3E0 (Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* __this, int32_t ___index0, String_t* ___value1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Count_m7EBA68835A29E1BD52A0CD20FD87A06DB0904AE5_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	bool V_0 = false;
+	int32_t V_1 = 0;
+	{
+		// bool valid = true;
+		V_0 = (bool)1;
+		// for(int i = 0; i < this.Platforms.Count; ++i)
+		V_1 = 0;
+		goto IL_0026;
+	}
+
+IL_0006:
+	{
+		// if(index != i)
+		int32_t L_0 = ___index0;
+		int32_t L_1 = V_1;
+		if ((((int32_t)L_0) == ((int32_t)L_1)))
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		// if(value.Equals(this.gameKey[i]))
+		String_t* L_2 = ___value1;
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_3 = __this->___gameKey_19;
+		int32_t L_4 = V_1;
+		NullCheck(L_3);
+		String_t* L_5;
+		L_5 = List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8(L_3, L_4, List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8_RuntimeMethod_var);
+		NullCheck(L_2);
+		bool L_6;
+		L_6 = String_Equals_mCD5F35DEDCAFE51ACD4E033726FC2EF8DF7E9B4D(L_2, L_5, NULL);
+		if (!L_6)
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		// valid = false;
+		V_0 = (bool)0;
+		// break;
+		goto IL_0034;
+	}
+
+IL_0022:
+	{
+		// for(int i = 0; i < this.Platforms.Count; ++i)
+		int32_t L_7 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_7, 1));
+	}
+
+IL_0026:
+	{
+		// for(int i = 0; i < this.Platforms.Count; ++i)
+		int32_t L_8 = V_1;
+		List_1_tD25B27535A2152F2A5071985C3699F183881E0EA* L_9 = __this->___Platforms_64;
+		NullCheck(L_9);
+		int32_t L_10;
+		L_10 = List_1_get_Count_m7EBA68835A29E1BD52A0CD20FD87A06DB0904AE5_inline(L_9, List_1_get_Count_m7EBA68835A29E1BD52A0CD20FD87A06DB0904AE5_RuntimeMethod_var);
+		if ((((int32_t)L_8) < ((int32_t)L_10)))
+		{
+			goto IL_0006;
+		}
+	}
+
+IL_0034:
+	{
+		// return valid;
+		bool L_11 = V_0;
+		return L_11;
+	}
+}
+// System.Boolean GameAnalyticsSDK.Setup.Settings::IsSecretKeyValid(System.Int32,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Settings_IsSecretKeyValid_m030C7215615D884614AFAE10D1CDC1DCFEDCC590 (Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* __this, int32_t ___index0, String_t* ___value1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Count_m7EBA68835A29E1BD52A0CD20FD87A06DB0904AE5_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	bool V_0 = false;
+	int32_t V_1 = 0;
+	{
+		// bool valid = true;
+		V_0 = (bool)1;
+		// for(int i = 0; i < this.Platforms.Count; ++i)
+		V_1 = 0;
+		goto IL_0026;
+	}
+
+IL_0006:
+	{
+		// if(index != i)
+		int32_t L_0 = ___index0;
+		int32_t L_1 = V_1;
+		if ((((int32_t)L_0) == ((int32_t)L_1)))
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		// if(value.Equals(this.secretKey[i]))
+		String_t* L_2 = ___value1;
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_3 = __this->___secretKey_20;
+		int32_t L_4 = V_1;
+		NullCheck(L_3);
+		String_t* L_5;
+		L_5 = List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8(L_3, L_4, List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8_RuntimeMethod_var);
+		NullCheck(L_2);
+		bool L_6;
+		L_6 = String_Equals_mCD5F35DEDCAFE51ACD4E033726FC2EF8DF7E9B4D(L_2, L_5, NULL);
+		if (!L_6)
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		// valid = false;
+		V_0 = (bool)0;
+		// break;
+		goto IL_0034;
+	}
+
+IL_0022:
+	{
+		// for(int i = 0; i < this.Platforms.Count; ++i)
+		int32_t L_7 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_7, 1));
+	}
+
+IL_0026:
+	{
+		// for(int i = 0; i < this.Platforms.Count; ++i)
+		int32_t L_8 = V_1;
+		List_1_tD25B27535A2152F2A5071985C3699F183881E0EA* L_9 = __this->___Platforms_64;
+		NullCheck(L_9);
+		int32_t L_10;
+		L_10 = List_1_get_Count_m7EBA68835A29E1BD52A0CD20FD87A06DB0904AE5_inline(L_9, List_1_get_Count_m7EBA68835A29E1BD52A0CD20FD87A06DB0904AE5_RuntimeMethod_var);
+		if ((((int32_t)L_8) < ((int32_t)L_10)))
+		{
+			goto IL_0006;
+		}
+	}
+
+IL_0034:
+	{
+		// return valid;
+		bool L_11 = V_0;
+		return L_11;
+	}
+}
+// System.Void GameAnalyticsSDK.Setup.Settings::UpdateKeys(System.Int32,System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Settings_UpdateKeys_mA230415AFEC8198A419853E7EF189933C593FA49 (int32_t ___index0, String_t* ___gameKey1, String_t* ___secretKey2, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_set_Item_m6A72B7648178616800F05C13DB492E4EDB866B7C_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GameAnalytics.SettingsGA.gameKey[index] = gameKey;
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_0;
+		L_0 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_0);
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_1 = L_0->___gameKey_19;
+		int32_t L_2 = ___index0;
+		String_t* L_3 = ___gameKey1;
+		NullCheck(L_1);
+		List_1_set_Item_m6A72B7648178616800F05C13DB492E4EDB866B7C(L_1, L_2, L_3, List_1_set_Item_m6A72B7648178616800F05C13DB492E4EDB866B7C_RuntimeMethod_var);
+		// GameAnalytics.SettingsGA.secretKey[index] = secretKey;
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_4;
+		L_4 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_4);
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_5 = L_4->___secretKey_20;
+		int32_t L_6 = ___index0;
+		String_t* L_7 = ___secretKey2;
+		NullCheck(L_5);
+		List_1_set_Item_m6A72B7648178616800F05C13DB492E4EDB866B7C(L_5, L_6, L_7, List_1_set_Item_m6A72B7648178616800F05C13DB492E4EDB866B7C_RuntimeMethod_var);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Setup.Settings::UpdateGameKey(System.Int32,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Settings_UpdateGameKey_m87F6EB7AF8D57B16094EE394788AAB291DE64230 (Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* __this, int32_t ___index0, String_t* ___value1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_set_Item_m6A72B7648178616800F05C13DB492E4EDB866B7C_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if(!string.IsNullOrEmpty(value))
+		String_t* L_0 = ___value1;
+		bool L_1;
+		L_1 = String_IsNullOrEmpty_m54CF0907E7C4F3AFB2E796A13DC751ECBB8DB64A(L_0, NULL);
+		if (L_1)
+		{
+			goto IL_0046;
+		}
+	}
+	{
+		// bool valid = this.IsGameKeyValid(index, value);
+		int32_t L_2 = ___index0;
+		String_t* L_3 = ___value1;
+		bool L_4;
+		L_4 = Settings_IsGameKeyValid_mB8966F9B93C88024AC3707751C02EF38F708E3E0(__this, L_2, L_3, NULL);
+		// if(valid)
+		if (!L_4)
+		{
+			goto IL_0020;
+		}
+	}
+	{
+		// this.gameKey[index] = value;
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_5 = __this->___gameKey_19;
+		int32_t L_6 = ___index0;
+		String_t* L_7 = ___value1;
+		NullCheck(L_5);
+		List_1_set_Item_m6A72B7648178616800F05C13DB492E4EDB866B7C(L_5, L_6, L_7, List_1_set_Item_m6A72B7648178616800F05C13DB492E4EDB866B7C_RuntimeMethod_var);
+		return;
+	}
+
+IL_0020:
+	{
+		// else if(this.gameKey[index].Equals(value))
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_8 = __this->___gameKey_19;
+		int32_t L_9 = ___index0;
+		NullCheck(L_8);
+		String_t* L_10;
+		L_10 = List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8(L_8, L_9, List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8_RuntimeMethod_var);
+		String_t* L_11 = ___value1;
+		NullCheck(L_10);
+		bool L_12;
+		L_12 = String_Equals_mCD5F35DEDCAFE51ACD4E033726FC2EF8DF7E9B4D(L_10, L_11, NULL);
+		if (!L_12)
+		{
+			goto IL_0053;
+		}
+	}
+	{
+		// this.gameKey[index] = "";
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_13 = __this->___gameKey_19;
+		int32_t L_14 = ___index0;
+		NullCheck(L_13);
+		List_1_set_Item_m6A72B7648178616800F05C13DB492E4EDB866B7C(L_13, L_14, _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709, List_1_set_Item_m6A72B7648178616800F05C13DB492E4EDB866B7C_RuntimeMethod_var);
+		return;
+	}
+
+IL_0046:
+	{
+		// this.gameKey[index] = value;
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_15 = __this->___gameKey_19;
+		int32_t L_16 = ___index0;
+		String_t* L_17 = ___value1;
+		NullCheck(L_15);
+		List_1_set_Item_m6A72B7648178616800F05C13DB492E4EDB866B7C(L_15, L_16, L_17, List_1_set_Item_m6A72B7648178616800F05C13DB492E4EDB866B7C_RuntimeMethod_var);
+	}
+
+IL_0053:
+	{
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Setup.Settings::UpdateSecretKey(System.Int32,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Settings_UpdateSecretKey_m632BA2FB10D65F3EF4F8621360276B480BB5D133 (Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* __this, int32_t ___index0, String_t* ___value1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_set_Item_m6A72B7648178616800F05C13DB492E4EDB866B7C_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if(!string.IsNullOrEmpty(value))
+		String_t* L_0 = ___value1;
+		bool L_1;
+		L_1 = String_IsNullOrEmpty_m54CF0907E7C4F3AFB2E796A13DC751ECBB8DB64A(L_0, NULL);
+		if (L_1)
+		{
+			goto IL_0046;
+		}
+	}
+	{
+		// bool valid = this.IsSecretKeyValid(index, value);
+		int32_t L_2 = ___index0;
+		String_t* L_3 = ___value1;
+		bool L_4;
+		L_4 = Settings_IsSecretKeyValid_m030C7215615D884614AFAE10D1CDC1DCFEDCC590(__this, L_2, L_3, NULL);
+		// if(valid)
+		if (!L_4)
+		{
+			goto IL_0020;
+		}
+	}
+	{
+		// this.secretKey[index] = value;
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_5 = __this->___secretKey_20;
+		int32_t L_6 = ___index0;
+		String_t* L_7 = ___value1;
+		NullCheck(L_5);
+		List_1_set_Item_m6A72B7648178616800F05C13DB492E4EDB866B7C(L_5, L_6, L_7, List_1_set_Item_m6A72B7648178616800F05C13DB492E4EDB866B7C_RuntimeMethod_var);
+		return;
+	}
+
+IL_0020:
+	{
+		// else if(this.secretKey[index].Equals(value))
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_8 = __this->___secretKey_20;
+		int32_t L_9 = ___index0;
+		NullCheck(L_8);
+		String_t* L_10;
+		L_10 = List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8(L_8, L_9, List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8_RuntimeMethod_var);
+		String_t* L_11 = ___value1;
+		NullCheck(L_10);
+		bool L_12;
+		L_12 = String_Equals_mCD5F35DEDCAFE51ACD4E033726FC2EF8DF7E9B4D(L_10, L_11, NULL);
+		if (!L_12)
+		{
+			goto IL_0053;
+		}
+	}
+	{
+		// this.secretKey[index] = "";
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_13 = __this->___secretKey_20;
+		int32_t L_14 = ___index0;
+		NullCheck(L_13);
+		List_1_set_Item_m6A72B7648178616800F05C13DB492E4EDB866B7C(L_13, L_14, _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709, List_1_set_Item_m6A72B7648178616800F05C13DB492E4EDB866B7C_RuntimeMethod_var);
+		return;
+	}
+
+IL_0046:
+	{
+		// this.secretKey[index] = value;
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_15 = __this->___secretKey_20;
+		int32_t L_16 = ___index0;
+		String_t* L_17 = ___value1;
+		NullCheck(L_15);
+		List_1_set_Item_m6A72B7648178616800F05C13DB492E4EDB866B7C(L_15, L_16, L_17, List_1_set_Item_m6A72B7648178616800F05C13DB492E4EDB866B7C_RuntimeMethod_var);
+	}
+
+IL_0053:
+	{
+		// }
+		return;
+	}
+}
+// System.String GameAnalyticsSDK.Setup.Settings::GetGameKey(System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Settings_GetGameKey_m44F8716E038EC882CC7B2CF44121071A3E61D6B2 (Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* __this, int32_t ___index0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// return this.gameKey[index];
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_0 = __this->___gameKey_19;
+		int32_t L_1 = ___index0;
+		NullCheck(L_0);
+		String_t* L_2;
+		L_2 = List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8(L_0, L_1, List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8_RuntimeMethod_var);
+		return L_2;
+	}
+}
+// System.String GameAnalyticsSDK.Setup.Settings::GetSecretKey(System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Settings_GetSecretKey_m166001BA509BE52B2B7C48B6CA3CC8C3F63F7B94 (Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* __this, int32_t ___index0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// return this.secretKey[index];
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_0 = __this->___secretKey_20;
+		int32_t L_1 = ___index0;
+		NullCheck(L_0);
+		String_t* L_2;
+		L_2 = List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8(L_0, L_1, List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8_RuntimeMethod_var);
+		return L_2;
+	}
+}
+// System.Void GameAnalyticsSDK.Setup.Settings::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Settings__ctor_m6130BFC29F7CAEB0082F88F47831318BBCAB8E6A (Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_m23E8E13F33278C79EA56443792890F7731A0FDC3_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_m28B0FD0F2221E9A428AC7053440E7DCCED821913_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_m87539832B82A3453971F3BCC702C7346E8D3F953_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_t01207CE5982A7640E56B1F9F672A06F96B09367A_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tD25B27535A2152F2A5071985C3699F183881E0EA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tDC389D125411552AD2123B0E5B47D1FD5360FF30_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&String_t_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral41FCCEB611A169A16922575DCC014AA0A2CB6FAD);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// public string CustomArea = string.Empty;
+		String_t* L_0 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty_6;
+		__this->___CustomArea_18 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___CustomArea_18), (void*)L_0);
+		// private List<string> gameKey = new List<string>();
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_1 = (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*)il2cpp_codegen_object_new(List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var);
+		NullCheck(L_1);
+		List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E(L_1, List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E_RuntimeMethod_var);
+		__this->___gameKey_19 = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___gameKey_19), (void*)L_1);
+		// private List<string> secretKey = new List<string>();
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_2 = (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*)il2cpp_codegen_object_new(List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var);
+		NullCheck(L_2);
+		List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E(L_2, List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E_RuntimeMethod_var);
+		__this->___secretKey_20 = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___secretKey_20), (void*)L_2);
+		// public List<string> Build = new List<string>();
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_3 = (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*)il2cpp_codegen_object_new(List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var);
+		NullCheck(L_3);
+		List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E(L_3, List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E_RuntimeMethod_var);
+		__this->___Build_21 = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___Build_21), (void*)L_3);
+		// public List<string> SelectedPlatformOrganization = new List<string>();
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_4 = (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*)il2cpp_codegen_object_new(List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var);
+		NullCheck(L_4);
+		List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E(L_4, List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E_RuntimeMethod_var);
+		__this->___SelectedPlatformOrganization_22 = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___SelectedPlatformOrganization_22), (void*)L_4);
+		// public List<string> SelectedPlatformStudio = new List<string>();
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_5 = (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*)il2cpp_codegen_object_new(List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var);
+		NullCheck(L_5);
+		List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E(L_5, List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E_RuntimeMethod_var);
+		__this->___SelectedPlatformStudio_23 = L_5;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___SelectedPlatformStudio_23), (void*)L_5);
+		// public List<string> SelectedPlatformGame = new List<string>();
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_6 = (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*)il2cpp_codegen_object_new(List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var);
+		NullCheck(L_6);
+		List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E(L_6, List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E_RuntimeMethod_var);
+		__this->___SelectedPlatformGame_24 = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___SelectedPlatformGame_24), (void*)L_6);
+		// public List<int> SelectedPlatformGameID = new List<int>();
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_7 = (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73*)il2cpp_codegen_object_new(List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73_il2cpp_TypeInfo_var);
+		NullCheck(L_7);
+		List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8(L_7, List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8_RuntimeMethod_var);
+		__this->___SelectedPlatformGameID_25 = L_7;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___SelectedPlatformGameID_25), (void*)L_7);
+		// public List<int> SelectedOrganization = new List<int>();
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_8 = (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73*)il2cpp_codegen_object_new(List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73_il2cpp_TypeInfo_var);
+		NullCheck(L_8);
+		List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8(L_8, List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8_RuntimeMethod_var);
+		__this->___SelectedOrganization_26 = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___SelectedOrganization_26), (void*)L_8);
+		// public List<int> SelectedStudio = new List<int>();
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_9 = (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73*)il2cpp_codegen_object_new(List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73_il2cpp_TypeInfo_var);
+		NullCheck(L_9);
+		List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8(L_9, List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8_RuntimeMethod_var);
+		__this->___SelectedStudio_27 = L_9;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___SelectedStudio_27), (void*)L_9);
+		// public List<int> SelectedGame = new List<int>();
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_10 = (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73*)il2cpp_codegen_object_new(List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73_il2cpp_TypeInfo_var);
+		NullCheck(L_10);
+		List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8(L_10, List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8_RuntimeMethod_var);
+		__this->___SelectedGame_28 = L_10;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___SelectedGame_28), (void*)L_10);
+		// public string NewVersion = "";
+		__this->___NewVersion_29 = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___NewVersion_29), (void*)_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		// public string Changes = "";
+		__this->___Changes_30 = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___Changes_30), (void*)_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		// public bool SignUpOpen = true;
+		__this->___SignUpOpen_31 = (bool)1;
+		// public string StudioName = "";
+		__this->___StudioName_32 = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___StudioName_32), (void*)_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		// public string GameName = "";
+		__this->___GameName_33 = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___GameName_33), (void*)_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		// public string OrganizationName = "";
+		__this->___OrganizationName_34 = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___OrganizationName_34), (void*)_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		// public string OrganizationIdentifier = "";
+		__this->___OrganizationIdentifier_35 = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___OrganizationIdentifier_35), (void*)_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		// public string EmailGA = "";
+		__this->___EmailGA_36 = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___EmailGA_36), (void*)_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		// public string PasswordGA = "";
+		__this->___PasswordGA_37 = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___PasswordGA_37), (void*)_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		// public string TokenGA = "";
+		__this->___TokenGA_38 = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___TokenGA_38), (void*)_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		// public string ExpireTime = "";
+		__this->___ExpireTime_39 = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___ExpireTime_39), (void*)_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		// public string LoginStatus = "Not logged in.";
+		__this->___LoginStatus_40 = _stringLiteral41FCCEB611A169A16922575DCC014AA0A2CB6FAD;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___LoginStatus_40), (void*)_stringLiteral41FCCEB611A169A16922575DCC014AA0A2CB6FAD);
+		// public bool IntroScreen = true;
+		__this->___IntroScreen_43 = (bool)1;
+		// public bool InfoLogEditor = true;
+		__this->___InfoLogEditor_45 = (bool)1;
+		// public bool InfoLogBuild = true;
+		__this->___InfoLogBuild_46 = (bool)1;
+		// public List<string> CustomDimensions01 = new List<string>();
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_11 = (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*)il2cpp_codegen_object_new(List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var);
+		NullCheck(L_11);
+		List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E(L_11, List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E_RuntimeMethod_var);
+		__this->___CustomDimensions01_58 = L_11;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___CustomDimensions01_58), (void*)L_11);
+		// public List<string> CustomDimensions02 = new List<string>();
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_12 = (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*)il2cpp_codegen_object_new(List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var);
+		NullCheck(L_12);
+		List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E(L_12, List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E_RuntimeMethod_var);
+		__this->___CustomDimensions02_59 = L_12;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___CustomDimensions02_59), (void*)L_12);
+		// public List<string> CustomDimensions03 = new List<string>();
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_13 = (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*)il2cpp_codegen_object_new(List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var);
+		NullCheck(L_13);
+		List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E(L_13, List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E_RuntimeMethod_var);
+		__this->___CustomDimensions03_60 = L_13;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___CustomDimensions03_60), (void*)L_13);
+		// public List<string> ResourceItemTypes = new List<string>();
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_14 = (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*)il2cpp_codegen_object_new(List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var);
+		NullCheck(L_14);
+		List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E(L_14, List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E_RuntimeMethod_var);
+		__this->___ResourceItemTypes_61 = L_14;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___ResourceItemTypes_61), (void*)L_14);
+		// public List<string> ResourceCurrencies = new List<string>();
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_15 = (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*)il2cpp_codegen_object_new(List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var);
+		NullCheck(L_15);
+		List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E(L_15, List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E_RuntimeMethod_var);
+		__this->___ResourceCurrencies_62 = L_15;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___ResourceCurrencies_62), (void*)L_15);
+		// public List<RuntimePlatform> Platforms = new List<RuntimePlatform>();
+		List_1_tD25B27535A2152F2A5071985C3699F183881E0EA* L_16 = (List_1_tD25B27535A2152F2A5071985C3699F183881E0EA*)il2cpp_codegen_object_new(List_1_tD25B27535A2152F2A5071985C3699F183881E0EA_il2cpp_TypeInfo_var);
+		NullCheck(L_16);
+		List_1__ctor_m28B0FD0F2221E9A428AC7053440E7DCCED821913(L_16, List_1__ctor_m28B0FD0F2221E9A428AC7053440E7DCCED821913_RuntimeMethod_var);
+		__this->___Platforms_64 = L_16;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___Platforms_64), (void*)L_16);
+		// public List<HelpTypes> ClosedHints = new List<HelpTypes>();
+		List_1_tDC389D125411552AD2123B0E5B47D1FD5360FF30* L_17 = (List_1_tDC389D125411552AD2123B0E5B47D1FD5360FF30*)il2cpp_codegen_object_new(List_1_tDC389D125411552AD2123B0E5B47D1FD5360FF30_il2cpp_TypeInfo_var);
+		NullCheck(L_17);
+		List_1__ctor_m23E8E13F33278C79EA56443792890F7731A0FDC3(L_17, List_1__ctor_m23E8E13F33278C79EA56443792890F7731A0FDC3_RuntimeMethod_var);
+		__this->___ClosedHints_66 = L_17;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___ClosedHints_66), (void*)L_17);
+		// public bool SubmitErrors = true;
+		__this->___SubmitErrors_85 = (bool)1;
+		// public int MaxErrorCount = 10;
+		__this->___MaxErrorCount_87 = ((int32_t)10);
+		// public bool IncludeGooglePlay = true;
+		__this->___IncludeGooglePlay_90 = (bool)1;
+		// public int FpsCriticalThreshold = 20;
+		__this->___FpsCriticalThreshold_91 = ((int32_t)20);
+		// public int FpsCirticalSubmitInterval = 1;
+		__this->___FpsCirticalSubmitInterval_92 = 1;
+		// public List<bool> PlatformFoldOut = new List<bool>();
+		List_1_t01207CE5982A7640E56B1F9F672A06F96B09367A* L_18 = (List_1_t01207CE5982A7640E56B1F9F672A06F96B09367A*)il2cpp_codegen_object_new(List_1_t01207CE5982A7640E56B1F9F672A06F96B09367A_il2cpp_TypeInfo_var);
+		NullCheck(L_18);
+		List_1__ctor_m87539832B82A3453971F3BCC702C7346E8D3F953(L_18, List_1__ctor_m87539832B82A3453971F3BCC702C7346E8D3F953_RuntimeMethod_var);
+		__this->___PlatformFoldOut_93 = L_18;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___PlatformFoldOut_93), (void*)L_18);
+		ScriptableObject__ctor_mD037FDB0B487295EA47F79A4DB1BF1846C9087FF(__this, NULL);
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Setup.Settings::.cctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Settings__cctor_mBC006C4673F55DE79652CD4BC49D52C108599147 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RuntimePlatformU5BU5D_t10C1DFF9151DB36AFB3F413BB55D41FC65355ADA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____067EAF3F727B985767F95E6014895724A51BEC050B158CBF78429570BF08F888_0_FieldInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral93790A7F3C4154C2E3BBE6FD0B6DD1C63AEEAD13);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// public static string VERSION = "7.7.1";
+		((Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865_StaticFields*)il2cpp_codegen_static_fields_for(Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865_il2cpp_TypeInfo_var))->___VERSION_4 = _stringLiteral93790A7F3C4154C2E3BBE6FD0B6DD1C63AEEAD13;
+		Il2CppCodeGenWriteBarrier((void**)(&((Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865_StaticFields*)il2cpp_codegen_static_fields_for(Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865_il2cpp_TypeInfo_var))->___VERSION_4), (void*)_stringLiteral93790A7F3C4154C2E3BBE6FD0B6DD1C63AEEAD13);
+		// public static bool CheckingForUpdates = false;
+		((Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865_StaticFields*)il2cpp_codegen_static_fields_for(Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865_il2cpp_TypeInfo_var))->___CheckingForUpdates_5 = (bool)0;
+		//         public static readonly RuntimePlatform[] AvailablePlatforms = new RuntimePlatform[]
+		//         {
+		//             RuntimePlatform.Android,
+		//             RuntimePlatform.IPhonePlayer,
+		//             RuntimePlatform.LinuxPlayer,
+		//             RuntimePlatform.OSXPlayer,
+		//             RuntimePlatform.tvOS,
+		//             RuntimePlatform.WebGLPlayer,
+		//             RuntimePlatform.WindowsPlayer,
+		//             RuntimePlatform.WSAPlayerARM
+		// #if UNITY_2018_1_OR_NEWER
+		// 
+		// #else
+		//             ,RuntimePlatform.TizenPlayer
+		// #endif
+		//         };
+		RuntimePlatformU5BU5D_t10C1DFF9151DB36AFB3F413BB55D41FC65355ADA* L_0 = (RuntimePlatformU5BU5D_t10C1DFF9151DB36AFB3F413BB55D41FC65355ADA*)(RuntimePlatformU5BU5D_t10C1DFF9151DB36AFB3F413BB55D41FC65355ADA*)SZArrayNew(RuntimePlatformU5BU5D_t10C1DFF9151DB36AFB3F413BB55D41FC65355ADA_il2cpp_TypeInfo_var, (uint32_t)8);
+		RuntimePlatformU5BU5D_t10C1DFF9151DB36AFB3F413BB55D41FC65355ADA* L_1 = L_0;
+		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_2 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____067EAF3F727B985767F95E6014895724A51BEC050B158CBF78429570BF08F888_0_FieldInfo_var) };
+		RuntimeHelpers_InitializeArray_mE10C3436BA703E4D9D41B3F8F365E4C34F9926EF((RuntimeArray*)L_1, L_2, NULL);
+		((Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865_StaticFields*)il2cpp_codegen_static_fields_for(Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865_il2cpp_TypeInfo_var))->___AvailablePlatforms_99 = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&((Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865_StaticFields*)il2cpp_codegen_static_fields_for(Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865_il2cpp_TypeInfo_var))->___AvailablePlatforms_99), (void*)L_1);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void GameAnalyticsSDK.Events.GA_Ads::NewEvent(GameAnalyticsSDK.GAAdAction,GameAnalyticsSDK.GAAdType,System.String,System.String,System.Int64,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Ads_NewEvent_m0929EE313D36A51C476677930FFC84D97451AEEE (int32_t ___adAction0, int32_t ___adType1, String_t* ___adSdkName2, String_t* ___adPlacement3, int64_t ___duration4, RuntimeObject* ___fields5, bool ___mergeFields6, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA_Wrapper.AddAdEventWithDuration(adAction, adType, adSdkName, adPlacement, duration, fields, mergeFields);
+		int32_t L_0 = ___adAction0;
+		int32_t L_1 = ___adType1;
+		String_t* L_2 = ___adSdkName2;
+		String_t* L_3 = ___adPlacement3;
+		int64_t L_4 = ___duration4;
+		RuntimeObject* L_5 = ___fields5;
+		bool L_6 = ___mergeFields6;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_AddAdEventWithDuration_m6B0D34DDE0DE01D6EFDC04DDBF9EA6C8C5AC1DD0(L_0, L_1, L_2, L_3, L_4, L_5, L_6, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Events.GA_Ads::NewEvent(GameAnalyticsSDK.GAAdAction,GameAnalyticsSDK.GAAdType,System.String,System.String,GameAnalyticsSDK.GAAdError,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Ads_NewEvent_m34F285F7F743E79446423041C7C4014D98BB890F (int32_t ___adAction0, int32_t ___adType1, String_t* ___adSdkName2, String_t* ___adPlacement3, int32_t ___noAdReason4, RuntimeObject* ___fields5, bool ___mergeFields6, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA_Wrapper.AddAdEventWithReason(adAction, adType, adSdkName, adPlacement, noAdReason, fields, mergeFields);
+		int32_t L_0 = ___adAction0;
+		int32_t L_1 = ___adType1;
+		String_t* L_2 = ___adSdkName2;
+		String_t* L_3 = ___adPlacement3;
+		int32_t L_4 = ___noAdReason4;
+		RuntimeObject* L_5 = ___fields5;
+		bool L_6 = ___mergeFields6;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_AddAdEventWithReason_mF6C0D4719FDD1FF810255FFE409DC71BA3F8DEBA(L_0, L_1, L_2, L_3, L_4, L_5, L_6, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Events.GA_Ads::NewEvent(GameAnalyticsSDK.GAAdAction,GameAnalyticsSDK.GAAdType,System.String,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Ads_NewEvent_mFC6D3034B7C4CF71FFA7079EE8EDF2943BF515AD (int32_t ___adAction0, int32_t ___adType1, String_t* ___adSdkName2, String_t* ___adPlacement3, RuntimeObject* ___fields4, bool ___mergeFields5, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA_Wrapper.AddAdEvent(adAction, adType, adSdkName, adPlacement, fields, mergeFields);
+		int32_t L_0 = ___adAction0;
+		int32_t L_1 = ___adType1;
+		String_t* L_2 = ___adSdkName2;
+		String_t* L_3 = ___adPlacement3;
+		RuntimeObject* L_4 = ___fields4;
+		bool L_5 = ___mergeFields5;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_AddAdEvent_m7A771EEBE29810EE14567BEB1581EDFAB59F44CC(L_0, L_1, L_2, L_3, L_4, L_5, NULL);
+		// }
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void GameAnalyticsSDK.Events.GA_Business::NewEventGooglePlay(System.String,System.Int32,System.String,System.String,System.String,System.String,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Business_NewEventGooglePlay_m7380EC72317BE8961A577321AD4641A20A3A023C (String_t* ___currency0, int32_t ___amount1, String_t* ___itemType2, String_t* ___itemId3, String_t* ___cartType4, String_t* ___receipt5, String_t* ___signature6, RuntimeObject* ___fields7, bool ___mergeFields8, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral7DCB984224C8A742997A907401A7F14F883B8DAB);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA_Wrapper.AddBusinessEventWithReceipt(currency, amount, itemType, itemId, cartType, receipt, "google_play", signature, fields, mergeFields);
+		String_t* L_0 = ___currency0;
+		int32_t L_1 = ___amount1;
+		String_t* L_2 = ___itemType2;
+		String_t* L_3 = ___itemId3;
+		String_t* L_4 = ___cartType4;
+		String_t* L_5 = ___receipt5;
+		String_t* L_6 = ___signature6;
+		RuntimeObject* L_7 = ___fields7;
+		bool L_8 = ___mergeFields8;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_AddBusinessEventWithReceipt_m966A9004B995744575E045CD61EB152F78E6F3C1(L_0, L_1, L_2, L_3, L_4, L_5, _stringLiteral7DCB984224C8A742997A907401A7F14F883B8DAB, L_6, L_7, L_8, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Events.GA_Business::NewEvent(System.String,System.Int32,System.String,System.String,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Business_NewEvent_m17EBA335543795E528B0E370C5F973DF8769FBC3 (String_t* ___currency0, int32_t ___amount1, String_t* ___itemType2, String_t* ___itemId3, String_t* ___cartType4, RuntimeObject* ___fields5, bool ___mergeFields6, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA_Wrapper.AddBusinessEvent(currency, amount, itemType, itemId, cartType, fields, mergeFields);
+		String_t* L_0 = ___currency0;
+		int32_t L_1 = ___amount1;
+		String_t* L_2 = ___itemType2;
+		String_t* L_3 = ___itemId3;
+		String_t* L_4 = ___cartType4;
+		RuntimeObject* L_5 = ___fields5;
+		bool L_6 = ___mergeFields6;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_AddBusinessEvent_mEECF3BFA4B90A76B4B7A4388D9B7D224360E5514(L_0, L_1, L_2, L_3, L_4, L_5, L_6, NULL);
+		// }
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void GameAnalyticsSDK.Events.GA_Debug::HandleLog(System.String,System.String,UnityEngine.LogType)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Debug_HandleLog_m98FAC53ADA918F9C969A2DF8F90CDAADAC853632 (String_t* ___logString0, String_t* ___stackTrace1, int32_t ___type2, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Debug_tEAA37E6011E450FF397FBBA8A5D6E76B6DD79765_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2386E77CF610F786B06A91AF2C1B3FD2282D2745);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* V_0 = NULL;
+	String_t* V_1 = NULL;
+	{
+		// if (_showLogOnGUI)
+		il2cpp_codegen_runtime_class_init_inline(GA_Debug_tEAA37E6011E450FF397FBBA8A5D6E76B6DD79765_il2cpp_TypeInfo_var);
+		bool L_0 = ((GA_Debug_tEAA37E6011E450FF397FBBA8A5D6E76B6DD79765_StaticFields*)il2cpp_codegen_static_fields_for(GA_Debug_tEAA37E6011E450FF397FBBA8A5D6E76B6DD79765_il2cpp_TypeInfo_var))->____showLogOnGUI_2;
+		if (!L_0)
+		{
+			goto IL_0023;
+		}
+	}
+	{
+		// if (Messages == null)
+		il2cpp_codegen_runtime_class_init_inline(GA_Debug_tEAA37E6011E450FF397FBBA8A5D6E76B6DD79765_il2cpp_TypeInfo_var);
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_1 = ((GA_Debug_tEAA37E6011E450FF397FBBA8A5D6E76B6DD79765_StaticFields*)il2cpp_codegen_static_fields_for(GA_Debug_tEAA37E6011E450FF397FBBA8A5D6E76B6DD79765_il2cpp_TypeInfo_var))->___Messages_3;
+		if (L_1)
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		// Messages = new List<string>();
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_2 = (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*)il2cpp_codegen_object_new(List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var);
+		NullCheck(L_2);
+		List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E(L_2, List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E_RuntimeMethod_var);
+		il2cpp_codegen_runtime_class_init_inline(GA_Debug_tEAA37E6011E450FF397FBBA8A5D6E76B6DD79765_il2cpp_TypeInfo_var);
+		((GA_Debug_tEAA37E6011E450FF397FBBA8A5D6E76B6DD79765_StaticFields*)il2cpp_codegen_static_fields_for(GA_Debug_tEAA37E6011E450FF397FBBA8A5D6E76B6DD79765_il2cpp_TypeInfo_var))->___Messages_3 = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&((GA_Debug_tEAA37E6011E450FF397FBBA8A5D6E76B6DD79765_StaticFields*)il2cpp_codegen_static_fields_for(GA_Debug_tEAA37E6011E450FF397FBBA8A5D6E76B6DD79765_il2cpp_TypeInfo_var))->___Messages_3), (void*)L_2);
+	}
+
+IL_0018:
+	{
+		// Messages.Add(logString);
+		il2cpp_codegen_runtime_class_init_inline(GA_Debug_tEAA37E6011E450FF397FBBA8A5D6E76B6DD79765_il2cpp_TypeInfo_var);
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_3 = ((GA_Debug_tEAA37E6011E450FF397FBBA8A5D6E76B6DD79765_StaticFields*)il2cpp_codegen_static_fields_for(GA_Debug_tEAA37E6011E450FF397FBBA8A5D6E76B6DD79765_il2cpp_TypeInfo_var))->___Messages_3;
+		String_t* L_4 = ___logString0;
+		NullCheck(L_3);
+		List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_inline(L_3, L_4, List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_RuntimeMethod_var);
+	}
+
+IL_0023:
+	{
+		// if (GameAnalytics.SettingsGA != null && GameAnalytics.SettingsGA.SubmitErrors && _errorCount < MaxErrorCount && type != LogType.Log)
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_5;
+		L_5 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_6;
+		L_6 = Object_op_Inequality_m4D656395C27694A7F33F5AA8DE80A7AAF9E20BA7(L_5, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_6)
+		{
+			goto IL_00d9;
+		}
+	}
+	{
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_7;
+		L_7 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_7);
+		bool L_8 = L_7->___SubmitErrors_85;
+		if (!L_8)
+		{
+			goto IL_00d9;
+		}
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(GA_Debug_tEAA37E6011E450FF397FBBA8A5D6E76B6DD79765_il2cpp_TypeInfo_var);
+		int32_t L_9 = ((GA_Debug_tEAA37E6011E450FF397FBBA8A5D6E76B6DD79765_StaticFields*)il2cpp_codegen_static_fields_for(GA_Debug_tEAA37E6011E450FF397FBBA8A5D6E76B6DD79765_il2cpp_TypeInfo_var))->____errorCount_1;
+		int32_t L_10 = ((GA_Debug_tEAA37E6011E450FF397FBBA8A5D6E76B6DD79765_StaticFields*)il2cpp_codegen_static_fields_for(GA_Debug_tEAA37E6011E450FF397FBBA8A5D6E76B6DD79765_il2cpp_TypeInfo_var))->___MaxErrorCount_0;
+		if ((((int32_t)L_9) >= ((int32_t)L_10)))
+		{
+			goto IL_00d9;
+		}
+	}
+	{
+		int32_t L_11 = ___type2;
+		if ((((int32_t)L_11) == ((int32_t)3)))
+		{
+			goto IL_00d9;
+		}
+	}
+	{
+		// if (string.IsNullOrEmpty (stackTrace)) {
+		String_t* L_12 = ___stackTrace1;
+		bool L_13;
+		L_13 = String_IsNullOrEmpty_m54CF0907E7C4F3AFB2E796A13DC751ECBB8DB64A(L_12, NULL);
+		if (!L_13)
+		{
+			goto IL_0067;
+		}
+	}
+	{
+		// stackTrace = "";
+		___stackTrace1 = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+	}
+
+IL_0067:
+	{
+		// _errorCount++;
+		il2cpp_codegen_runtime_class_init_inline(GA_Debug_tEAA37E6011E450FF397FBBA8A5D6E76B6DD79765_il2cpp_TypeInfo_var);
+		int32_t L_14 = ((GA_Debug_tEAA37E6011E450FF397FBBA8A5D6E76B6DD79765_StaticFields*)il2cpp_codegen_static_fields_for(GA_Debug_tEAA37E6011E450FF397FBBA8A5D6E76B6DD79765_il2cpp_TypeInfo_var))->____errorCount_1;
+		((GA_Debug_tEAA37E6011E450FF397FBBA8A5D6E76B6DD79765_StaticFields*)il2cpp_codegen_static_fields_for(GA_Debug_tEAA37E6011E450FF397FBBA8A5D6E76B6DD79765_il2cpp_TypeInfo_var))->____errorCount_1 = ((int32_t)il2cpp_codegen_add(L_14, 1));
+		// string lString = logString.Replace('"', '\'').Replace('\n', ' ').Replace('\r', ' ');
+		String_t* L_15 = ___logString0;
+		NullCheck(L_15);
+		String_t* L_16;
+		L_16 = String_Replace_m86403DC5F422D8D5E1CFAAF255B103CB807EDAAF(L_15, ((int32_t)34), ((int32_t)39), NULL);
+		NullCheck(L_16);
+		String_t* L_17;
+		L_17 = String_Replace_m86403DC5F422D8D5E1CFAAF255B103CB807EDAAF(L_16, ((int32_t)10), ((int32_t)32), NULL);
+		NullCheck(L_17);
+		String_t* L_18;
+		L_18 = String_Replace_m86403DC5F422D8D5E1CFAAF255B103CB807EDAAF(L_17, ((int32_t)13), ((int32_t)32), NULL);
+		// string sTrace = stackTrace.Replace('"', '\'').Replace('\n', ' ').Replace('\r', ' ');
+		String_t* L_19 = ___stackTrace1;
+		NullCheck(L_19);
+		String_t* L_20;
+		L_20 = String_Replace_m86403DC5F422D8D5E1CFAAF255B103CB807EDAAF(L_19, ((int32_t)34), ((int32_t)39), NULL);
+		NullCheck(L_20);
+		String_t* L_21;
+		L_21 = String_Replace_m86403DC5F422D8D5E1CFAAF255B103CB807EDAAF(L_20, ((int32_t)10), ((int32_t)32), NULL);
+		NullCheck(L_21);
+		String_t* L_22;
+		L_22 = String_Replace_m86403DC5F422D8D5E1CFAAF255B103CB807EDAAF(L_21, ((int32_t)13), ((int32_t)32), NULL);
+		V_0 = L_22;
+		// string _message = lString + " " + sTrace;
+		String_t* L_23 = V_0;
+		String_t* L_24;
+		L_24 = String_Concat_m9B13B47FCB3DF61144D9647DDA05F527377251B0(L_18, _stringLiteral2386E77CF610F786B06A91AF2C1B3FD2282D2745, L_23, NULL);
+		V_1 = L_24;
+		// if (_message.Length > 8192) {
+		String_t* L_25 = V_1;
+		NullCheck(L_25);
+		int32_t L_26;
+		L_26 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_25, NULL);
+		if ((((int32_t)L_26) <= ((int32_t)((int32_t)8192))))
+		{
+			goto IL_00d2;
+		}
+	}
+	{
+		// _message = _message.Substring (0, 8191);
+		String_t* L_27 = V_1;
+		NullCheck(L_27);
+		String_t* L_28;
+		L_28 = String_Substring_mB1D94F47935D22E130FF2C01DBB6A4135FBB76CE(L_27, 0, ((int32_t)8191), NULL);
+		V_1 = L_28;
+	}
+
+IL_00d2:
+	{
+		// SubmitError(_message, type);
+		String_t* L_29 = V_1;
+		int32_t L_30 = ___type2;
+		il2cpp_codegen_runtime_class_init_inline(GA_Debug_tEAA37E6011E450FF397FBBA8A5D6E76B6DD79765_il2cpp_TypeInfo_var);
+		GA_Debug_SubmitError_m1EA10E626060283BB84AD757D23B0CCC240E2DF5(L_29, L_30, NULL);
+	}
+
+IL_00d9:
+	{
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Events.GA_Debug::SubmitError(System.String,UnityEngine.LogType)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Debug_SubmitError_m1EA10E626060283BB84AD757D23B0CCC240E2DF5 (String_t* ___message0, int32_t ___type1, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		// GAErrorSeverity severity = GAErrorSeverity.Info;
+		V_0 = 2;
+		int32_t L_0 = ___type1;
+		switch (L_0)
+		{
+			case 0:
+			{
+				goto IL_0022;
+			}
+			case 1:
+			{
+				goto IL_001e;
+			}
+			case 2:
+			{
+				goto IL_002e;
+			}
+			case 3:
+			{
+				goto IL_002a;
+			}
+			case 4:
+			{
+				goto IL_0026;
+			}
+		}
+	}
+	{
+		goto IL_0030;
+	}
+
+IL_001e:
+	{
+		// severity = GAErrorSeverity.Info;
+		V_0 = 2;
+		// break;
+		goto IL_0030;
+	}
+
+IL_0022:
+	{
+		// severity = GAErrorSeverity.Error;
+		V_0 = 4;
+		// break;
+		goto IL_0030;
+	}
+
+IL_0026:
+	{
+		// severity = GAErrorSeverity.Critical;
+		V_0 = 5;
+		// break;
+		goto IL_0030;
+	}
+
+IL_002a:
+	{
+		// severity = GAErrorSeverity.Debug;
+		V_0 = 1;
+		// break;
+		goto IL_0030;
+	}
+
+IL_002e:
+	{
+		// severity = GAErrorSeverity.Warning;
+		V_0 = 3;
+	}
+
+IL_0030:
+	{
+		// GA_Error.NewEvent(severity, message, null, false);
+		int32_t L_1 = V_0;
+		String_t* L_2 = ___message0;
+		GA_Error_NewEvent_m2380FC7E34668A91C3D75177E4F89A025CB82F35(L_1, L_2, (RuntimeObject*)NULL, (bool)0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Events.GA_Debug::.cctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Debug__cctor_mE827A57ED45162E714435BDB082B36A81A83843B (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Debug_tEAA37E6011E450FF397FBBA8A5D6E76B6DD79765_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// public static int MaxErrorCount = 10;
+		((GA_Debug_tEAA37E6011E450FF397FBBA8A5D6E76B6DD79765_StaticFields*)il2cpp_codegen_static_fields_for(GA_Debug_tEAA37E6011E450FF397FBBA8A5D6E76B6DD79765_il2cpp_TypeInfo_var))->___MaxErrorCount_0 = ((int32_t)10);
+		// private static int _errorCount = 0;
+		((GA_Debug_tEAA37E6011E450FF397FBBA8A5D6E76B6DD79765_StaticFields*)il2cpp_codegen_static_fields_for(GA_Debug_tEAA37E6011E450FF397FBBA8A5D6E76B6DD79765_il2cpp_TypeInfo_var))->____errorCount_1 = 0;
+		// private static bool _showLogOnGUI = false;
+		((GA_Debug_tEAA37E6011E450FF397FBBA8A5D6E76B6DD79765_StaticFields*)il2cpp_codegen_static_fields_for(GA_Debug_tEAA37E6011E450FF397FBBA8A5D6E76B6DD79765_il2cpp_TypeInfo_var))->____showLogOnGUI_2 = (bool)0;
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void GameAnalyticsSDK.Events.GA_Design::NewEvent(System.String,System.Single,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Design_NewEvent_mB8BC77008BA62892ACBDDD1586D7611366BCDC95 (String_t* ___eventName0, float ___eventValue1, RuntimeObject* ___fields2, bool ___mergeFields3, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1__ctor_mF3D65C30ACED71826A2F8078A5D10F3CC827E420_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// CreateNewEvent(eventName, eventValue, fields, mergeFields);
+		String_t* L_0 = ___eventName0;
+		float L_1 = ___eventValue1;
+		Nullable_1_t3D746CBB6123D4569FF4DEA60BC4240F32C6FE75 L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		Nullable_1__ctor_mF3D65C30ACED71826A2F8078A5D10F3CC827E420((&L_2), L_1, /*hidden argument*/Nullable_1__ctor_mF3D65C30ACED71826A2F8078A5D10F3CC827E420_RuntimeMethod_var);
+		RuntimeObject* L_3 = ___fields2;
+		bool L_4 = ___mergeFields3;
+		GA_Design_CreateNewEvent_m8F239310743E767D647275E538B29270290092C6(L_0, L_2, L_3, L_4, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Events.GA_Design::NewEvent(System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Design_NewEvent_m68CF4001CCBFB75E66A72002F037309EE1B54353 (String_t* ___eventName0, RuntimeObject* ___fields1, bool ___mergeFields2, const RuntimeMethod* method) 
+{
+	Nullable_1_t3D746CBB6123D4569FF4DEA60BC4240F32C6FE75 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		// CreateNewEvent(eventName, null, fields, mergeFields);
+		String_t* L_0 = ___eventName0;
+		il2cpp_codegen_initobj((&V_0), sizeof(Nullable_1_t3D746CBB6123D4569FF4DEA60BC4240F32C6FE75));
+		Nullable_1_t3D746CBB6123D4569FF4DEA60BC4240F32C6FE75 L_1 = V_0;
+		RuntimeObject* L_2 = ___fields1;
+		bool L_3 = ___mergeFields2;
+		GA_Design_CreateNewEvent_m8F239310743E767D647275E538B29270290092C6(L_0, L_1, L_2, L_3, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Events.GA_Design::CreateNewEvent(System.String,System.Nullable`1<System.Single>,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Design_CreateNewEvent_m8F239310743E767D647275E538B29270290092C6 (String_t* ___eventName0, Nullable_1_t3D746CBB6123D4569FF4DEA60BC4240F32C6FE75 ___eventValue1, RuntimeObject* ___fields2, bool ___mergeFields3, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1_get_HasValue_mC149B1C717AF506BBE8932F2C1DC86C378D17EA8_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1_get_Value_mE3B978271FFA8D9DEE17BFB34320A3C67BE148EA_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if(eventValue.HasValue)
+		bool L_0;
+		L_0 = Nullable_1_get_HasValue_mC149B1C717AF506BBE8932F2C1DC86C378D17EA8_inline((&___eventValue1), Nullable_1_get_HasValue_mC149B1C717AF506BBE8932F2C1DC86C378D17EA8_RuntimeMethod_var);
+		if (!L_0)
+		{
+			goto IL_0019;
+		}
+	}
+	{
+		// GA_Wrapper.AddDesignEvent(eventName, eventValue.Value, fields, mergeFields);
+		String_t* L_1 = ___eventName0;
+		float L_2;
+		L_2 = Nullable_1_get_Value_mE3B978271FFA8D9DEE17BFB34320A3C67BE148EA((&___eventValue1), Nullable_1_get_Value_mE3B978271FFA8D9DEE17BFB34320A3C67BE148EA_RuntimeMethod_var);
+		RuntimeObject* L_3 = ___fields2;
+		bool L_4 = ___mergeFields3;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_AddDesignEvent_m2BA36CF964549AA165B63BB45CC0AEC2B25025A2(L_1, L_2, L_3, L_4, NULL);
+		return;
+	}
+
+IL_0019:
+	{
+		// GA_Wrapper.AddDesignEvent(eventName, fields, mergeFields);
+		String_t* L_5 = ___eventName0;
+		RuntimeObject* L_6 = ___fields2;
+		bool L_7 = ___mergeFields3;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_AddDesignEvent_mEF6229E547E4E4759BB1735B7BCF97B1FD3B5237(L_5, L_6, L_7, NULL);
+		// }
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void GameAnalyticsSDK.Events.GA_Error::NewEvent(GameAnalyticsSDK.GAErrorSeverity,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Error_NewEvent_m2380FC7E34668A91C3D75177E4F89A025CB82F35 (int32_t ___severity0, String_t* ___message1, RuntimeObject* ___fields2, bool ___mergeFields3, const RuntimeMethod* method) 
+{
+	{
+		// CreateNewEvent(severity, message, fields, mergeFields);
+		int32_t L_0 = ___severity0;
+		String_t* L_1 = ___message1;
+		RuntimeObject* L_2 = ___fields2;
+		bool L_3 = ___mergeFields3;
+		GA_Error_CreateNewEvent_m6B3D48879DD5D0C4BC34AD26521B295292320996(L_0, L_1, L_2, L_3, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Events.GA_Error::CreateNewEvent(GameAnalyticsSDK.GAErrorSeverity,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Error_CreateNewEvent_m6B3D48879DD5D0C4BC34AD26521B295292320996 (int32_t ___severity0, String_t* ___message1, RuntimeObject* ___fields2, bool ___mergeFields3, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA_Wrapper.AddErrorEvent(severity, message, fields, mergeFields);
+		int32_t L_0 = ___severity0;
+		String_t* L_1 = ___message1;
+		RuntimeObject* L_2 = ___fields2;
+		bool L_3 = ___mergeFields3;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_AddErrorEvent_m797286E56336E23328302E032C503D2789F39120(L_0, L_1, L_2, L_3, NULL);
+		// }
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void GameAnalyticsSDK.Events.GA_Progression::NewEvent(GameAnalyticsSDK.GAProgressionStatus,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Progression_NewEvent_m05222480830500E489615CC8805A86E39CB9A16A (int32_t ___progressionStatus0, String_t* ___progression011, RuntimeObject* ___fields2, bool ___mergeFields3, const RuntimeMethod* method) 
+{
+	Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		// CreateEvent(progressionStatus, progression01, null, null, null, fields, mergeFields);
+		int32_t L_0 = ___progressionStatus0;
+		String_t* L_1 = ___progression011;
+		il2cpp_codegen_initobj((&V_0), sizeof(Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28));
+		Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28 L_2 = V_0;
+		RuntimeObject* L_3 = ___fields2;
+		bool L_4 = ___mergeFields3;
+		GA_Progression_CreateEvent_m54D1CB7766AF697B9979061C1FD8EF80DFC33BE6(L_0, L_1, (String_t*)NULL, (String_t*)NULL, L_2, L_3, L_4, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Events.GA_Progression::NewEvent(GameAnalyticsSDK.GAProgressionStatus,System.String,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Progression_NewEvent_m677BDA66DA0A2F552A445AB1B7175348508C11DF (int32_t ___progressionStatus0, String_t* ___progression011, String_t* ___progression022, RuntimeObject* ___fields3, bool ___mergeFields4, const RuntimeMethod* method) 
+{
+	Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		// CreateEvent(progressionStatus, progression01, progression02, null, null, fields, mergeFields);
+		int32_t L_0 = ___progressionStatus0;
+		String_t* L_1 = ___progression011;
+		String_t* L_2 = ___progression022;
+		il2cpp_codegen_initobj((&V_0), sizeof(Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28));
+		Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28 L_3 = V_0;
+		RuntimeObject* L_4 = ___fields3;
+		bool L_5 = ___mergeFields4;
+		GA_Progression_CreateEvent_m54D1CB7766AF697B9979061C1FD8EF80DFC33BE6(L_0, L_1, L_2, (String_t*)NULL, L_3, L_4, L_5, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Events.GA_Progression::NewEvent(GameAnalyticsSDK.GAProgressionStatus,System.String,System.String,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Progression_NewEvent_m34454CC19E3CD8CD66A30FF3554FB48F29190CEA (int32_t ___progressionStatus0, String_t* ___progression011, String_t* ___progression022, String_t* ___progression033, RuntimeObject* ___fields4, bool ___mergeFields5, const RuntimeMethod* method) 
+{
+	Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		// CreateEvent(progressionStatus, progression01, progression02, progression03, null, fields, mergeFields);
+		int32_t L_0 = ___progressionStatus0;
+		String_t* L_1 = ___progression011;
+		String_t* L_2 = ___progression022;
+		String_t* L_3 = ___progression033;
+		il2cpp_codegen_initobj((&V_0), sizeof(Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28));
+		Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28 L_4 = V_0;
+		RuntimeObject* L_5 = ___fields4;
+		bool L_6 = ___mergeFields5;
+		GA_Progression_CreateEvent_m54D1CB7766AF697B9979061C1FD8EF80DFC33BE6(L_0, L_1, L_2, L_3, L_4, L_5, L_6, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Events.GA_Progression::NewEvent(GameAnalyticsSDK.GAProgressionStatus,System.String,System.Int32,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Progression_NewEvent_m42EE44E39EDE3EF6252E3FF2DB39717B192D5177 (int32_t ___progressionStatus0, String_t* ___progression011, int32_t ___score2, RuntimeObject* ___fields3, bool ___mergeFields4, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1__ctor_m141FA88563AC0B5179132FB929EABD02C47FF703_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// CreateEvent(progressionStatus, progression01, null, null, score, fields, mergeFields);
+		int32_t L_0 = ___progressionStatus0;
+		String_t* L_1 = ___progression011;
+		int32_t L_2 = ___score2;
+		Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28 L_3;
+		memset((&L_3), 0, sizeof(L_3));
+		Nullable_1__ctor_m141FA88563AC0B5179132FB929EABD02C47FF703((&L_3), L_2, /*hidden argument*/Nullable_1__ctor_m141FA88563AC0B5179132FB929EABD02C47FF703_RuntimeMethod_var);
+		RuntimeObject* L_4 = ___fields3;
+		bool L_5 = ___mergeFields4;
+		GA_Progression_CreateEvent_m54D1CB7766AF697B9979061C1FD8EF80DFC33BE6(L_0, L_1, (String_t*)NULL, (String_t*)NULL, L_3, L_4, L_5, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Events.GA_Progression::NewEvent(GameAnalyticsSDK.GAProgressionStatus,System.String,System.String,System.Int32,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Progression_NewEvent_mBCF992E77D428E5ABB3031C3611C24C10048982B (int32_t ___progressionStatus0, String_t* ___progression011, String_t* ___progression022, int32_t ___score3, RuntimeObject* ___fields4, bool ___mergeFields5, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1__ctor_m141FA88563AC0B5179132FB929EABD02C47FF703_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// CreateEvent(progressionStatus, progression01, progression02, null, score, fields, mergeFields);
+		int32_t L_0 = ___progressionStatus0;
+		String_t* L_1 = ___progression011;
+		String_t* L_2 = ___progression022;
+		int32_t L_3 = ___score3;
+		Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28 L_4;
+		memset((&L_4), 0, sizeof(L_4));
+		Nullable_1__ctor_m141FA88563AC0B5179132FB929EABD02C47FF703((&L_4), L_3, /*hidden argument*/Nullable_1__ctor_m141FA88563AC0B5179132FB929EABD02C47FF703_RuntimeMethod_var);
+		RuntimeObject* L_5 = ___fields4;
+		bool L_6 = ___mergeFields5;
+		GA_Progression_CreateEvent_m54D1CB7766AF697B9979061C1FD8EF80DFC33BE6(L_0, L_1, L_2, (String_t*)NULL, L_4, L_5, L_6, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Events.GA_Progression::NewEvent(GameAnalyticsSDK.GAProgressionStatus,System.String,System.String,System.String,System.Int32,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Progression_NewEvent_mBC0B43D5AF81D541EAA19D98140E188CFBD2D7A1 (int32_t ___progressionStatus0, String_t* ___progression011, String_t* ___progression022, String_t* ___progression033, int32_t ___score4, RuntimeObject* ___fields5, bool ___mergeFields6, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1__ctor_m141FA88563AC0B5179132FB929EABD02C47FF703_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// CreateEvent(progressionStatus, progression01, progression02, progression03, score, fields, mergeFields);
+		int32_t L_0 = ___progressionStatus0;
+		String_t* L_1 = ___progression011;
+		String_t* L_2 = ___progression022;
+		String_t* L_3 = ___progression033;
+		int32_t L_4 = ___score4;
+		Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28 L_5;
+		memset((&L_5), 0, sizeof(L_5));
+		Nullable_1__ctor_m141FA88563AC0B5179132FB929EABD02C47FF703((&L_5), L_4, /*hidden argument*/Nullable_1__ctor_m141FA88563AC0B5179132FB929EABD02C47FF703_RuntimeMethod_var);
+		RuntimeObject* L_6 = ___fields5;
+		bool L_7 = ___mergeFields6;
+		GA_Progression_CreateEvent_m54D1CB7766AF697B9979061C1FD8EF80DFC33BE6(L_0, L_1, L_2, L_3, L_5, L_6, L_7, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Events.GA_Progression::CreateEvent(GameAnalyticsSDK.GAProgressionStatus,System.String,System.String,System.String,System.Nullable`1<System.Int32>,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Progression_CreateEvent_m54D1CB7766AF697B9979061C1FD8EF80DFC33BE6 (int32_t ___progressionStatus0, String_t* ___progression011, String_t* ___progression022, String_t* ___progression033, Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28 ___score4, RuntimeObject* ___fields5, bool ___mergeFields6, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1_get_HasValue_mCF2FD8B3055FA87FC9C504F2122B3B0FAEDE3EC9_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1_get_Value_m0DF3B826A745419D26A168689AEB4BE6F8698ECA_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if(score.HasValue)
+		bool L_0;
+		L_0 = Nullable_1_get_HasValue_mCF2FD8B3055FA87FC9C504F2122B3B0FAEDE3EC9_inline((&___score4), Nullable_1_get_HasValue_mCF2FD8B3055FA87FC9C504F2122B3B0FAEDE3EC9_RuntimeMethod_var);
+		if (!L_0)
+		{
+			goto IL_001e;
+		}
+	}
+	{
+		// GA_Wrapper.AddProgressionEventWithScore(progressionStatus, progression01, progression02, progression03, score.Value, fields, mergeFields);
+		int32_t L_1 = ___progressionStatus0;
+		String_t* L_2 = ___progression011;
+		String_t* L_3 = ___progression022;
+		String_t* L_4 = ___progression033;
+		int32_t L_5;
+		L_5 = Nullable_1_get_Value_m0DF3B826A745419D26A168689AEB4BE6F8698ECA((&___score4), Nullable_1_get_Value_m0DF3B826A745419D26A168689AEB4BE6F8698ECA_RuntimeMethod_var);
+		RuntimeObject* L_6 = ___fields5;
+		bool L_7 = ___mergeFields6;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_AddProgressionEventWithScore_m978AD2D2DB8ADCD2380F5B56ABDFEC93EDDBA955(L_1, L_2, L_3, L_4, L_5, L_6, L_7, NULL);
+		return;
+	}
+
+IL_001e:
+	{
+		// GA_Wrapper.AddProgressionEvent(progressionStatus, progression01, progression02, progression03, fields, mergeFields);
+		int32_t L_8 = ___progressionStatus0;
+		String_t* L_9 = ___progression011;
+		String_t* L_10 = ___progression022;
+		String_t* L_11 = ___progression033;
+		RuntimeObject* L_12 = ___fields5;
+		bool L_13 = ___mergeFields6;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_AddProgressionEvent_m6A5237FE20A430C747166B5556FB9858F170F1B6(L_8, L_9, L_10, L_11, L_12, L_13, NULL);
+		// }
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void GameAnalyticsSDK.Events.GA_Resource::NewEvent(GameAnalyticsSDK.GAResourceFlowType,System.String,System.Single,System.String,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Resource_NewEvent_m93298CE436EA6DD3E3671FB513EED3003638181A (int32_t ___flowType0, String_t* ___currency1, float ___amount2, String_t* ___itemType3, String_t* ___itemId4, RuntimeObject* ___fields5, bool ___mergeFields6, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA_Wrapper.AddResourceEvent(flowType, currency, amount, itemType, itemId, fields, mergeFields);
+		int32_t L_0 = ___flowType0;
+		String_t* L_1 = ___currency1;
+		float L_2 = ___amount2;
+		String_t* L_3 = ___itemType3;
+		String_t* L_4 = ___itemId4;
+		RuntimeObject* L_5 = ___fields5;
+		bool L_6 = ___mergeFields6;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_AddResourceEvent_m4D8A9BDEFC6CB53FFE63C09CB5786C51F6282C97(L_0, L_1, L_2, L_3, L_4, L_5, L_6, NULL);
+		// }
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void GameAnalyticsSDK.Events.GA_Setup::SetAvailableCustomDimensions01(System.Collections.Generic.List`1<System.String>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Setup_SetAvailableCustomDimensions01_m8D79A52D6BD37D804C7D40184E662DCD106C9EDD (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* ___customDimensions0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_ToArray_m2C402D882AA60FC1D5C7C09A129BE7779F833B4A_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if (GameAnalyticsSDK.Validators.GAValidator.ValidateCustomDimensions(customDimensions.ToArray()))
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_0 = ___customDimensions0;
+		NullCheck(L_0);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_1;
+		L_1 = List_1_ToArray_m2C402D882AA60FC1D5C7C09A129BE7779F833B4A(L_0, List_1_ToArray_m2C402D882AA60FC1D5C7C09A129BE7779F833B4A_RuntimeMethod_var);
+		bool L_2;
+		L_2 = GAValidator_ValidateCustomDimensions_mAF6F7678391CB15CD097EE9EDC7612C475A62066(L_1, NULL);
+		if (!L_2)
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		// string json = GA_MiniJSON.Serialize(customDimensions);
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_3 = ___customDimensions0;
+		String_t* L_4;
+		L_4 = GA_MiniJSON_Serialize_m80A3612080508AC452E5AEEC3FFC94D676480D6E(L_3, NULL);
+		// GA_Wrapper.SetAvailableCustomDimensions01(json);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_SetAvailableCustomDimensions01_mB2916A6C4C386D0CA0F6973239813CD2E6AEDC70(L_4, NULL);
+	}
+
+IL_0018:
+	{
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Events.GA_Setup::SetAvailableCustomDimensions02(System.Collections.Generic.List`1<System.String>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Setup_SetAvailableCustomDimensions02_mCBEE994E4321273EB2689027F2C0025C811DD181 (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* ___customDimensions0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_ToArray_m2C402D882AA60FC1D5C7C09A129BE7779F833B4A_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if (GameAnalyticsSDK.Validators.GAValidator.ValidateCustomDimensions (customDimensions.ToArray ())) {
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_0 = ___customDimensions0;
+		NullCheck(L_0);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_1;
+		L_1 = List_1_ToArray_m2C402D882AA60FC1D5C7C09A129BE7779F833B4A(L_0, List_1_ToArray_m2C402D882AA60FC1D5C7C09A129BE7779F833B4A_RuntimeMethod_var);
+		bool L_2;
+		L_2 = GAValidator_ValidateCustomDimensions_mAF6F7678391CB15CD097EE9EDC7612C475A62066(L_1, NULL);
+		if (!L_2)
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		// string json = GA_MiniJSON.Serialize(customDimensions);
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_3 = ___customDimensions0;
+		String_t* L_4;
+		L_4 = GA_MiniJSON_Serialize_m80A3612080508AC452E5AEEC3FFC94D676480D6E(L_3, NULL);
+		// GA_Wrapper.SetAvailableCustomDimensions02 (json);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_SetAvailableCustomDimensions02_m34839687B2D589C9EAB4450BC3D5996312A9BB50(L_4, NULL);
+	}
+
+IL_0018:
+	{
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Events.GA_Setup::SetAvailableCustomDimensions03(System.Collections.Generic.List`1<System.String>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Setup_SetAvailableCustomDimensions03_mF8A3983345E1B69D0302BBBBB3CAEB3B69E5CB7F (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* ___customDimensions0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_ToArray_m2C402D882AA60FC1D5C7C09A129BE7779F833B4A_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if (GameAnalyticsSDK.Validators.GAValidator.ValidateCustomDimensions (customDimensions.ToArray ())) {
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_0 = ___customDimensions0;
+		NullCheck(L_0);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_1;
+		L_1 = List_1_ToArray_m2C402D882AA60FC1D5C7C09A129BE7779F833B4A(L_0, List_1_ToArray_m2C402D882AA60FC1D5C7C09A129BE7779F833B4A_RuntimeMethod_var);
+		bool L_2;
+		L_2 = GAValidator_ValidateCustomDimensions_mAF6F7678391CB15CD097EE9EDC7612C475A62066(L_1, NULL);
+		if (!L_2)
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		// string json = GA_MiniJSON.Serialize(customDimensions);
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_3 = ___customDimensions0;
+		String_t* L_4;
+		L_4 = GA_MiniJSON_Serialize_m80A3612080508AC452E5AEEC3FFC94D676480D6E(L_3, NULL);
+		// GA_Wrapper.SetAvailableCustomDimensions03 (json);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_SetAvailableCustomDimensions03_m88F6C5FD2FBFA70009C476066B270114CE07C362(L_4, NULL);
+	}
+
+IL_0018:
+	{
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Events.GA_Setup::SetAvailableResourceCurrencies(System.Collections.Generic.List`1<System.String>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Setup_SetAvailableResourceCurrencies_m2C6C9CF7AF4A6CF6029787A0BB849CC575AC9418 (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* ___resourceCurrencies0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_ToArray_m2C402D882AA60FC1D5C7C09A129BE7779F833B4A_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if (GameAnalyticsSDK.Validators.GAValidator.ValidateResourceCurrencies (resourceCurrencies.ToArray ())) {
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_0 = ___resourceCurrencies0;
+		NullCheck(L_0);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_1;
+		L_1 = List_1_ToArray_m2C402D882AA60FC1D5C7C09A129BE7779F833B4A(L_0, List_1_ToArray_m2C402D882AA60FC1D5C7C09A129BE7779F833B4A_RuntimeMethod_var);
+		bool L_2;
+		L_2 = GAValidator_ValidateResourceCurrencies_m52B925DF1375F134BD6D7F23BACBF141F1998BCA(L_1, NULL);
+		if (!L_2)
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		// string json = GA_MiniJSON.Serialize(resourceCurrencies);
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_3 = ___resourceCurrencies0;
+		String_t* L_4;
+		L_4 = GA_MiniJSON_Serialize_m80A3612080508AC452E5AEEC3FFC94D676480D6E(L_3, NULL);
+		// GA_Wrapper.SetAvailableResourceCurrencies (json);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_SetAvailableResourceCurrencies_m0CCA57E42250ED4D7954DFE683FECAF2CBF5D8B0(L_4, NULL);
+	}
+
+IL_0018:
+	{
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Events.GA_Setup::SetAvailableResourceItemTypes(System.Collections.Generic.List`1<System.String>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Setup_SetAvailableResourceItemTypes_mD322B78F31694A6FDDD7A3D4DD275C3D36327C05 (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* ___resourceItemTypes0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_ToArray_m2C402D882AA60FC1D5C7C09A129BE7779F833B4A_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if (GameAnalyticsSDK.Validators.GAValidator.ValidateResourceItemTypes (resourceItemTypes.ToArray ())) {
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_0 = ___resourceItemTypes0;
+		NullCheck(L_0);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_1;
+		L_1 = List_1_ToArray_m2C402D882AA60FC1D5C7C09A129BE7779F833B4A(L_0, List_1_ToArray_m2C402D882AA60FC1D5C7C09A129BE7779F833B4A_RuntimeMethod_var);
+		bool L_2;
+		L_2 = GAValidator_ValidateResourceItemTypes_mBCD458CFC1E9CFAAA3E3A16D8FDCFDA79B610FF6(L_1, NULL);
+		if (!L_2)
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		// string json = GA_MiniJSON.Serialize(resourceItemTypes);
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_3 = ___resourceItemTypes0;
+		String_t* L_4;
+		L_4 = GA_MiniJSON_Serialize_m80A3612080508AC452E5AEEC3FFC94D676480D6E(L_3, NULL);
+		// GA_Wrapper.SetAvailableResourceItemTypes (json);
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_SetAvailableResourceItemTypes_m3A80294D38391DF4C2532E6A1C147A846ACB91CF(L_4, NULL);
+	}
+
+IL_0018:
+	{
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Events.GA_Setup::SetInfoLog(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Setup_SetInfoLog_mF24CDC3F39C5D0256278FF9E9C4DE9E4F9527497 (bool ___enabled0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA_Wrapper.SetInfoLog (enabled);
+		bool L_0 = ___enabled0;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_SetInfoLog_m04B638865548EF42F6EB4B2FF2A454BAAB3897D9(L_0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Events.GA_Setup::SetVerboseLog(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Setup_SetVerboseLog_m4BB646AAEEFAEB33A521EAD42638D3623EA232A2 (bool ___enabled0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA_Wrapper.SetVerboseLog (enabled);
+		bool L_0 = ___enabled0;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_SetVerboseLog_m55867B7CD7DD4E568CE9106B5AEFC778717B7FEC(L_0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Events.GA_Setup::SetCustomDimension01(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Setup_SetCustomDimension01_m92F5DB10952F8AF33FA965EE7A61C4BF9B239A09 (String_t* ___customDimension0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA_Wrapper.SetCustomDimension01 (customDimension);
+		String_t* L_0 = ___customDimension0;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_SetCustomDimension01_mDA83933451EC7C24E9BC50344BA9816BCB9F43F1(L_0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Events.GA_Setup::SetCustomDimension02(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Setup_SetCustomDimension02_mD50B85D4316F1107AEEDF877860D43D0CEC8E0AE (String_t* ___customDimension0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA_Wrapper.SetCustomDimension02 (customDimension);
+		String_t* L_0 = ___customDimension0;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_SetCustomDimension02_m623BBD4E7205D3727EADD3D18B14AD08F5505D27(L_0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Events.GA_Setup::SetCustomDimension03(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Setup_SetCustomDimension03_m71D7C5CADD302A872ECEB31649C681C650A9EEA2 (String_t* ___customDimension0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA_Wrapper.SetCustomDimension03(customDimension);
+		String_t* L_0 = ___customDimension0;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_SetCustomDimension03_m3B7628E47B27FF0407E694026B224A3D155F5A6F(L_0, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Events.GA_Setup::SetGlobalCustomEventFields(System.Collections.Generic.IDictionary`2<System.String,System.Object>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_Setup_SetGlobalCustomEventFields_mC48B9621B43761CDEA288446A9BA9BCA6AC519BF (RuntimeObject* ___customFields0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// GA_Wrapper.SetGlobalCustomEventFields(customFields);
+		RuntimeObject* L_0 = ___customFields0;
+		il2cpp_codegen_runtime_class_init_inline(GA_Wrapper_tE0ABD0726426184A3883DB3642B8661C17704FE8_il2cpp_TypeInfo_var);
+		GA_Wrapper_SetGlobalCustomEventFields_m238A0F0F4F661005B8F6934298172D3B2F0F1C94(L_0, NULL);
+		// }
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void GameAnalyticsSDK.Events.GA_SpecialEvents::Start()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_SpecialEvents_Start_m8EE0B368DD5EE4C28A336E813FFF3171852A5811 (GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC* __this, const RuntimeMethod* method) 
+{
+	{
+		// StartCoroutine(SubmitFPSRoutine());
+		RuntimeObject* L_0;
+		L_0 = GA_SpecialEvents_SubmitFPSRoutine_m9328CDDB36022EC514AE9947F856B1B6A23C50C1(__this, NULL);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_1;
+		L_1 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_0, NULL);
+		// StartCoroutine(CheckCriticalFPSRoutine());
+		RuntimeObject* L_2;
+		L_2 = GA_SpecialEvents_CheckCriticalFPSRoutine_m6D40CD1DD629985D63DA302CF897F11F767621C8(__this, NULL);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_3;
+		L_3 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_2, NULL);
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Events.GA_SpecialEvents::OnApplicationPause(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_SpecialEvents_OnApplicationPause_m95A72899D9E6D7EF76647D47B7022C91B63E15D5 (GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC* __this, bool ___pauseStatus0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if (GameAnalytics.SettingsGA == null
+		//     || !GameAnalytics.SettingsGA.SubmitFpsAverage && !GameAnalytics.SettingsGA.SubmitFpsCritical)
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_0;
+		L_0 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Equality_mD3DB0D72CE0250C84033DC2A90AEF9D59896E536(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_1)
+		{
+			goto IL_0025;
+		}
+	}
+	{
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_2;
+		L_2 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_2);
+		bool L_3 = L_2->___SubmitFpsAverage_88;
+		if (L_3)
+		{
+			goto IL_0026;
+		}
+	}
+	{
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_4;
+		L_4 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_4);
+		bool L_5 = L_4->___SubmitFpsCritical_89;
+		if (L_5)
+		{
+			goto IL_0026;
+		}
+	}
+
+IL_0025:
+	{
+		// return;
+		return;
+	}
+
+IL_0026:
+	{
+		// if (pauseStatus)
+		bool L_6 = ___pauseStatus0;
+		if (!L_6)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		// _lastPauseStartTime = Time.realtimeSinceStartup;
+		float L_7;
+		L_7 = Time_get_realtimeSinceStartup_mB49A5622E38FFE9589EB9B3E75573E443B8D63EC(NULL);
+		il2cpp_codegen_runtime_class_init_inline(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var);
+		((GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_StaticFields*)il2cpp_codegen_static_fields_for(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var))->____lastPauseStartTime_10 = L_7;
+		return;
+	}
+
+IL_0034:
+	{
+		// if (GameAnalytics.SettingsGA.SubmitFpsAverage)
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_8;
+		L_8 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_8);
+		bool L_9 = L_8->___SubmitFpsAverage_88;
+		if (!L_9)
+		{
+			goto IL_0056;
+		}
+	}
+	{
+		// _pauseDurationAvg += Time.realtimeSinceStartup - _lastPauseStartTime;
+		il2cpp_codegen_runtime_class_init_inline(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var);
+		float L_10 = ((GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_StaticFields*)il2cpp_codegen_static_fields_for(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var))->____pauseDurationAvg_11;
+		float L_11;
+		L_11 = Time_get_realtimeSinceStartup_mB49A5622E38FFE9589EB9B3E75573E443B8D63EC(NULL);
+		float L_12 = ((GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_StaticFields*)il2cpp_codegen_static_fields_for(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var))->____lastPauseStartTime_10;
+		((GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_StaticFields*)il2cpp_codegen_static_fields_for(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var))->____pauseDurationAvg_11 = ((float)il2cpp_codegen_add(L_10, ((float)il2cpp_codegen_subtract(L_11, L_12))));
+	}
+
+IL_0056:
+	{
+		// if (GameAnalytics.SettingsGA.SubmitFpsCritical)
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_13;
+		L_13 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_13);
+		bool L_14 = L_13->___SubmitFpsCritical_89;
+		if (!L_14)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		// _pauseDurationCrit += Time.realtimeSinceStartup - _lastPauseStartTime;
+		il2cpp_codegen_runtime_class_init_inline(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var);
+		float L_15 = ((GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_StaticFields*)il2cpp_codegen_static_fields_for(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var))->____pauseDurationCrit_12;
+		float L_16;
+		L_16 = Time_get_realtimeSinceStartup_mB49A5622E38FFE9589EB9B3E75573E443B8D63EC(NULL);
+		float L_17 = ((GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_StaticFields*)il2cpp_codegen_static_fields_for(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var))->____lastPauseStartTime_10;
+		((GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_StaticFields*)il2cpp_codegen_static_fields_for(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var))->____pauseDurationCrit_12 = ((float)il2cpp_codegen_add(L_15, ((float)il2cpp_codegen_subtract(L_16, L_17))));
+	}
+
+IL_0078:
+	{
+		// }
+		return;
+	}
+}
+// System.Collections.IEnumerator GameAnalyticsSDK.Events.GA_SpecialEvents::SubmitFPSRoutine()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GA_SpecialEvents_SubmitFPSRoutine_m9328CDDB36022EC514AE9947F856B1B6A23C50C1 (GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CSubmitFPSRoutineU3Ed__11_tF09126CEB492AC2BF6896AF0A006CFB6CB186503_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		U3CSubmitFPSRoutineU3Ed__11_tF09126CEB492AC2BF6896AF0A006CFB6CB186503* L_0 = (U3CSubmitFPSRoutineU3Ed__11_tF09126CEB492AC2BF6896AF0A006CFB6CB186503*)il2cpp_codegen_object_new(U3CSubmitFPSRoutineU3Ed__11_tF09126CEB492AC2BF6896AF0A006CFB6CB186503_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		U3CSubmitFPSRoutineU3Ed__11__ctor_mE11281813B4207F6D689766D5AC03266BE1E5E97(L_0, 0, NULL);
+		return L_0;
+	}
+}
+// System.Collections.IEnumerator GameAnalyticsSDK.Events.GA_SpecialEvents::CheckCriticalFPSRoutine()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GA_SpecialEvents_CheckCriticalFPSRoutine_m6D40CD1DD629985D63DA302CF897F11F767621C8 (GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CCheckCriticalFPSRoutineU3Ed__12_t603B768E10436F0D4152C735213DE9E80C50DB4C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		U3CCheckCriticalFPSRoutineU3Ed__12_t603B768E10436F0D4152C735213DE9E80C50DB4C* L_0 = (U3CCheckCriticalFPSRoutineU3Ed__12_t603B768E10436F0D4152C735213DE9E80C50DB4C*)il2cpp_codegen_object_new(U3CCheckCriticalFPSRoutineU3Ed__12_t603B768E10436F0D4152C735213DE9E80C50DB4C_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		U3CCheckCriticalFPSRoutineU3Ed__12__ctor_m7883D0191971058943F2521156E038F41B243885(L_0, 0, NULL);
+		U3CCheckCriticalFPSRoutineU3Ed__12_t603B768E10436F0D4152C735213DE9E80C50DB4C* L_1 = L_0;
+		NullCheck(L_1);
+		L_1->___U3CU3E4__this_2 = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&L_1->___U3CU3E4__this_2), (void*)__this);
+		return L_1;
+	}
+}
+// System.Void GameAnalyticsSDK.Events.GA_SpecialEvents::Update()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_SpecialEvents_Update_m863168A578C9A55669523F97613D8FF17A7AD36C (GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if (GameAnalytics.SettingsGA != null && GameAnalytics.SettingsGA.SubmitFpsAverage)
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_0;
+		L_0 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Inequality_m4D656395C27694A7F33F5AA8DE80A7AAF9E20BA7(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0025;
+		}
+	}
+	{
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_2;
+		L_2 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_2);
+		bool L_3 = L_2->___SubmitFpsAverage_88;
+		if (!L_3)
+		{
+			goto IL_0025;
+		}
+	}
+	{
+		// _frameCountAvg++;
+		il2cpp_codegen_runtime_class_init_inline(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var);
+		int32_t L_4 = ((GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_StaticFields*)il2cpp_codegen_static_fields_for(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var))->____frameCountAvg_4;
+		((GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_StaticFields*)il2cpp_codegen_static_fields_for(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var))->____frameCountAvg_4 = ((int32_t)il2cpp_codegen_add(L_4, 1));
+	}
+
+IL_0025:
+	{
+		// if (GameAnalytics.SettingsGA != null && GameAnalytics.SettingsGA.SubmitFpsCritical)
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_5;
+		L_5 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_6;
+		L_6 = Object_op_Inequality_m4D656395C27694A7F33F5AA8DE80A7AAF9E20BA7(L_5, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_6)
+		{
+			goto IL_004c;
+		}
+	}
+	{
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_7;
+		L_7 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_7);
+		bool L_8 = L_7->___SubmitFpsCritical_89;
+		if (!L_8)
+		{
+			goto IL_004c;
+		}
+	}
+	{
+		// _frameCountCrit++;
+		int32_t L_9 = __this->____frameCountCrit_6;
+		__this->____frameCountCrit_6 = ((int32_t)il2cpp_codegen_add(L_9, 1));
+	}
+
+IL_004c:
+	{
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Events.GA_SpecialEvents::SubmitFPS()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_SpecialEvents_SubmitFPS_mEF7101F053F947E70E8D1693C63B1C2055F352BC (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral561624F4A931DFB5D14D0557DD6FC62825C4A383);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral8B8BBCF14A08DBF85F0A8A038EEAADF769162543);
+		s_Il2CppMethodInitialized = true;
+	}
+	float V_0 = 0.0f;
+	float V_1 = 0.0f;
+	{
+		// if (GameAnalytics.SettingsGA != null && GameAnalytics.SettingsGA.SubmitFpsAverage)
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_0;
+		L_0 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Inequality_m4D656395C27694A7F33F5AA8DE80A7AAF9E20BA7(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_006b;
+		}
+	}
+	{
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_2;
+		L_2 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_2);
+		bool L_3 = L_2->___SubmitFpsAverage_88;
+		if (!L_3)
+		{
+			goto IL_006b;
+		}
+	}
+	{
+		// float timeSinceUpdate = Time.unscaledTime - _lastUpdateAvg - _pauseDurationAvg;
+		float L_4;
+		L_4 = Time_get_unscaledTime_m99A3C76AB74B5278B44A5E8B3498E51ABBF793CA(NULL);
+		il2cpp_codegen_runtime_class_init_inline(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var);
+		float L_5 = ((GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_StaticFields*)il2cpp_codegen_static_fields_for(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var))->____lastUpdateAvg_5;
+		float L_6 = ((GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_StaticFields*)il2cpp_codegen_static_fields_for(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var))->____pauseDurationAvg_11;
+		V_0 = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_subtract(L_4, L_5)), L_6));
+		// _pauseDurationAvg = 0f;
+		((GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_StaticFields*)il2cpp_codegen_static_fields_for(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var))->____pauseDurationAvg_11 = (0.0f);
+		// if (timeSinceUpdate > 1.0f)
+		float L_7 = V_0;
+		if ((!(((float)L_7) > ((float)(1.0f)))))
+		{
+			goto IL_006b;
+		}
+	}
+	{
+		// float fpsSinceUpdate = _frameCountAvg / timeSinceUpdate;
+		il2cpp_codegen_runtime_class_init_inline(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var);
+		int32_t L_8 = ((GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_StaticFields*)il2cpp_codegen_static_fields_for(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var))->____frameCountAvg_4;
+		float L_9 = V_0;
+		V_1 = ((float)(((float)L_8)/L_9));
+		// _lastUpdateAvg = Time.unscaledTime;
+		float L_10;
+		L_10 = Time_get_unscaledTime_m99A3C76AB74B5278B44A5E8B3498E51ABBF793CA(NULL);
+		((GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_StaticFields*)il2cpp_codegen_static_fields_for(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var))->____lastUpdateAvg_5 = L_10;
+		// _frameCountAvg = 0;
+		((GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_StaticFields*)il2cpp_codegen_static_fields_for(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var))->____frameCountAvg_4 = 0;
+		// if (fpsSinceUpdate > 0)
+		float L_11 = V_1;
+		if ((!(((float)L_11) > ((float)(0.0f)))))
+		{
+			goto IL_006b;
+		}
+	}
+	{
+		// GameAnalytics.NewDesignEvent("GA:AverageFPS", ((int)fpsSinceUpdate));
+		float L_12 = V_1;
+		GameAnalytics_NewDesignEvent_mA9CDF95675A5868924040D1785F9C8FD01371072(_stringLiteral561624F4A931DFB5D14D0557DD6FC62825C4A383, ((float)il2cpp_codegen_cast_double_to_int<int32_t>(L_12)), NULL);
+	}
+
+IL_006b:
+	{
+		// if (GameAnalytics.SettingsGA != null && GameAnalytics.SettingsGA.SubmitFpsCritical)
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_13;
+		L_13 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_14;
+		L_14 = Object_op_Inequality_m4D656395C27694A7F33F5AA8DE80A7AAF9E20BA7(L_13, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_14)
+		{
+			goto IL_00a2;
+		}
+	}
+	{
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_15;
+		L_15 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_15);
+		bool L_16 = L_15->___SubmitFpsCritical_89;
+		if (!L_16)
+		{
+			goto IL_00a2;
+		}
+	}
+	{
+		// if (_criticalFpsCount > 0)
+		il2cpp_codegen_runtime_class_init_inline(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var);
+		int32_t L_17 = ((GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_StaticFields*)il2cpp_codegen_static_fields_for(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var))->____criticalFpsCount_8;
+		if ((((int32_t)L_17) <= ((int32_t)0)))
+		{
+			goto IL_00a2;
+		}
+	}
+	{
+		// GameAnalytics.NewDesignEvent("GA:CriticalFPS", _criticalFpsCount);
+		il2cpp_codegen_runtime_class_init_inline(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var);
+		int32_t L_18 = ((GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_StaticFields*)il2cpp_codegen_static_fields_for(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var))->____criticalFpsCount_8;
+		GameAnalytics_NewDesignEvent_mA9CDF95675A5868924040D1785F9C8FD01371072(_stringLiteral8B8BBCF14A08DBF85F0A8A038EEAADF769162543, ((float)L_18), NULL);
+		// _criticalFpsCount = 0;
+		((GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_StaticFields*)il2cpp_codegen_static_fields_for(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var))->____criticalFpsCount_8 = 0;
+	}
+
+IL_00a2:
+	{
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Events.GA_SpecialEvents::CheckCriticalFPS()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_SpecialEvents_CheckCriticalFPS_m7DE662582A49664D43370CBE39B4C9B7D2BA2C64 (GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	float V_0 = 0.0f;
+	{
+		// if (GameAnalytics.SettingsGA != null && GameAnalytics.SettingsGA.SubmitFpsCritical)
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_0;
+		L_0 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Inequality_m4D656395C27694A7F33F5AA8DE80A7AAF9E20BA7(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0072;
+		}
+	}
+	{
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_2;
+		L_2 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_2);
+		bool L_3 = L_2->___SubmitFpsCritical_89;
+		if (!L_3)
+		{
+			goto IL_0072;
+		}
+	}
+	{
+		// float timeSinceUpdate = Time.unscaledTime - _lastUpdateCrit - _pauseDurationCrit;
+		float L_4;
+		L_4 = Time_get_unscaledTime_m99A3C76AB74B5278B44A5E8B3498E51ABBF793CA(NULL);
+		float L_5 = __this->____lastUpdateCrit_7;
+		il2cpp_codegen_runtime_class_init_inline(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var);
+		float L_6 = ((GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_StaticFields*)il2cpp_codegen_static_fields_for(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var))->____pauseDurationCrit_12;
+		V_0 = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_subtract(L_4, L_5)), L_6));
+		// _pauseDurationCrit = 0f;
+		((GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_StaticFields*)il2cpp_codegen_static_fields_for(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var))->____pauseDurationCrit_12 = (0.0f);
+		// if (timeSinceUpdate >= 1.0f)
+		float L_7 = V_0;
+		if ((!(((float)L_7) >= ((float)(1.0f)))))
+		{
+			goto IL_0072;
+		}
+	}
+	{
+		// float fpsSinceUpdate = _frameCountCrit / timeSinceUpdate;
+		int32_t L_8 = __this->____frameCountCrit_6;
+		float L_9 = V_0;
+		// _lastUpdateCrit = Time.unscaledTime;
+		float L_10;
+		L_10 = Time_get_unscaledTime_m99A3C76AB74B5278B44A5E8B3498E51ABBF793CA(NULL);
+		__this->____lastUpdateCrit_7 = L_10;
+		// _frameCountCrit = 0;
+		__this->____frameCountCrit_6 = 0;
+		// if (fpsSinceUpdate <= GameAnalytics.SettingsGA.FpsCriticalThreshold)
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_11;
+		L_11 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_11);
+		int32_t L_12 = L_11->___FpsCriticalThreshold_91;
+		if ((!(((float)((float)(((float)L_8)/L_9))) <= ((float)((float)L_12)))))
+		{
+			goto IL_0072;
+		}
+	}
+	{
+		// _criticalFpsCount++;
+		il2cpp_codegen_runtime_class_init_inline(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var);
+		int32_t L_13 = ((GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_StaticFields*)il2cpp_codegen_static_fields_for(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var))->____criticalFpsCount_8;
+		((GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_StaticFields*)il2cpp_codegen_static_fields_for(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var))->____criticalFpsCount_8 = ((int32_t)il2cpp_codegen_add(L_13, 1));
+	}
+
+IL_0072:
+	{
+		// }
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Events.GA_SpecialEvents::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_SpecialEvents__ctor_m1D9C22B37A08F78836640C1DA4038D593D781722 (GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC* __this, const RuntimeMethod* method) 
+{
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Events.GA_SpecialEvents::.cctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GA_SpecialEvents__cctor_m4F12EADC64149D5D628F4A28ED05716EE2C0E1B1 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// private static int _frameCountAvg = 0;
+		((GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_StaticFields*)il2cpp_codegen_static_fields_for(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var))->____frameCountAvg_4 = 0;
+		// private static float _lastUpdateAvg = 0f;
+		((GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_StaticFields*)il2cpp_codegen_static_fields_for(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var))->____lastUpdateAvg_5 = (0.0f);
+		// private static int _criticalFpsCount = 0;
+		((GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_StaticFields*)il2cpp_codegen_static_fields_for(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var))->____criticalFpsCount_8 = 0;
+		// private static int _fpsWaitTimeMultiplier = 1;
+		((GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_StaticFields*)il2cpp_codegen_static_fields_for(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var))->____fpsWaitTimeMultiplier_9 = 1;
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void GameAnalyticsSDK.Events.GA_SpecialEvents/<SubmitFPSRoutine>d__11::.ctor(System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSubmitFPSRoutineU3Ed__11__ctor_mE11281813B4207F6D689766D5AC03266BE1E5E97 (U3CSubmitFPSRoutineU3Ed__11_tF09126CEB492AC2BF6896AF0A006CFB6CB186503* __this, int32_t ___U3CU3E1__state0, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		int32_t L_0 = ___U3CU3E1__state0;
+		__this->___U3CU3E1__state_0 = L_0;
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Events.GA_SpecialEvents/<SubmitFPSRoutine>d__11::System.IDisposable.Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSubmitFPSRoutineU3Ed__11_System_IDisposable_Dispose_mECDD3250D6448CDBD674C2C2F6ABDF8A661E7128 (U3CSubmitFPSRoutineU3Ed__11_tF09126CEB492AC2BF6896AF0A006CFB6CB186503* __this, const RuntimeMethod* method) 
+{
+	{
+		return;
+	}
+}
+// System.Boolean GameAnalyticsSDK.Events.GA_SpecialEvents/<SubmitFPSRoutine>d__11::MoveNext()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CSubmitFPSRoutineU3Ed__11_MoveNext_m624491D6314AB3A42DEE43AE58346D67ECD79A4D (U3CSubmitFPSRoutineU3Ed__11_tF09126CEB492AC2BF6896AF0A006CFB6CB186503* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&WaitForSecondsRealtime_tA8CE0AAB4B0C872B843E7973637037D17682BA01_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	{
+		int32_t L_0 = __this->___U3CU3E1__state_0;
+		V_0 = L_0;
+		int32_t L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_0010;
+		}
+	}
+	{
+		int32_t L_2 = V_0;
+		if ((((int32_t)L_2) == ((int32_t)1)))
+		{
+			goto IL_0038;
+		}
+	}
+	{
+		return (bool)0;
+	}
+
+IL_0010:
+	{
+		__this->___U3CU3E1__state_0 = (-1);
+		goto IL_0050;
+	}
+
+IL_0019:
+	{
+		// int waitingTime = 30 * _fpsWaitTimeMultiplier;
+		il2cpp_codegen_runtime_class_init_inline(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var);
+		int32_t L_3 = ((GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_StaticFields*)il2cpp_codegen_static_fields_for(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var))->____fpsWaitTimeMultiplier_9;
+		V_1 = ((int32_t)il2cpp_codegen_multiply(((int32_t)30), L_3));
+		// yield return new WaitForSecondsRealtime(waitingTime);
+		int32_t L_4 = V_1;
+		WaitForSecondsRealtime_tA8CE0AAB4B0C872B843E7973637037D17682BA01* L_5 = (WaitForSecondsRealtime_tA8CE0AAB4B0C872B843E7973637037D17682BA01*)il2cpp_codegen_object_new(WaitForSecondsRealtime_tA8CE0AAB4B0C872B843E7973637037D17682BA01_il2cpp_TypeInfo_var);
+		NullCheck(L_5);
+		WaitForSecondsRealtime__ctor_mBFC1E4F0E042D5EC6E7EEB211A2FE5193A8F6D6F(L_5, ((float)L_4), NULL);
+		__this->___U3CU3E2__current_1 = L_5;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current_1), (void*)L_5);
+		__this->___U3CU3E1__state_0 = 1;
+		return (bool)1;
+	}
+
+IL_0038:
+	{
+		__this->___U3CU3E1__state_0 = (-1);
+		// _fpsWaitTimeMultiplier *= 2;
+		il2cpp_codegen_runtime_class_init_inline(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var);
+		int32_t L_6 = ((GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_StaticFields*)il2cpp_codegen_static_fields_for(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var))->____fpsWaitTimeMultiplier_9;
+		((GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_StaticFields*)il2cpp_codegen_static_fields_for(GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC_il2cpp_TypeInfo_var))->____fpsWaitTimeMultiplier_9 = ((int32_t)il2cpp_codegen_multiply(L_6, 2));
+		// SubmitFPS();
+		GA_SpecialEvents_SubmitFPS_mEF7101F053F947E70E8D1693C63B1C2055F352BC(NULL);
+	}
+
+IL_0050:
+	{
+		// while(Application.isPlaying && GameAnalytics.SettingsGA != null &&  GameAnalytics.SettingsGA.SubmitFpsAverage)
+		bool L_7;
+		L_7 = Application_get_isPlaying_m0B3B501E1093739F8887A0DAC5F61D9CB49CC337(NULL);
+		if (!L_7)
+		{
+			goto IL_0070;
+		}
+	}
+	{
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_8;
+		L_8 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_9;
+		L_9 = Object_op_Inequality_m4D656395C27694A7F33F5AA8DE80A7AAF9E20BA7(L_8, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_9)
+		{
+			goto IL_0070;
+		}
+	}
+	{
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_10;
+		L_10 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_10);
+		bool L_11 = L_10->___SubmitFpsAverage_88;
+		if (L_11)
+		{
+			goto IL_0019;
+		}
+	}
+
+IL_0070:
+	{
+		// }
+		return (bool)0;
+	}
+}
+// System.Object GameAnalyticsSDK.Events.GA_SpecialEvents/<SubmitFPSRoutine>d__11::System.Collections.Generic.IEnumerator<System.Object>.get_Current()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSubmitFPSRoutineU3Ed__11_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m196AB4B268651AF22EB59AEE9E7E1DD49045EAD2 (U3CSubmitFPSRoutineU3Ed__11_tF09126CEB492AC2BF6896AF0A006CFB6CB186503* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current_1;
+		return L_0;
+	}
+}
+// System.Void GameAnalyticsSDK.Events.GA_SpecialEvents/<SubmitFPSRoutine>d__11::System.Collections.IEnumerator.Reset()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSubmitFPSRoutineU3Ed__11_System_Collections_IEnumerator_Reset_m234C72BCA08F599DC46690550B3620ADD1804B9A (U3CSubmitFPSRoutineU3Ed__11_tF09126CEB492AC2BF6896AF0A006CFB6CB186503* __this, const RuntimeMethod* method) 
+{
+	{
+		NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* L_0 = (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A_il2cpp_TypeInfo_var)));
+		NullCheck(L_0);
+		NotSupportedException__ctor_m1398D0CDE19B36AA3DE9392879738C1EA2439CDF(L_0, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CSubmitFPSRoutineU3Ed__11_System_Collections_IEnumerator_Reset_m234C72BCA08F599DC46690550B3620ADD1804B9A_RuntimeMethod_var)));
+	}
+}
+// System.Object GameAnalyticsSDK.Events.GA_SpecialEvents/<SubmitFPSRoutine>d__11::System.Collections.IEnumerator.get_Current()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSubmitFPSRoutineU3Ed__11_System_Collections_IEnumerator_get_Current_m56A5D93DBA04FB383080B19D8B63C94107454DFB (U3CSubmitFPSRoutineU3Ed__11_tF09126CEB492AC2BF6896AF0A006CFB6CB186503* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current_1;
+		return L_0;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void GameAnalyticsSDK.Events.GA_SpecialEvents/<CheckCriticalFPSRoutine>d__12::.ctor(System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCheckCriticalFPSRoutineU3Ed__12__ctor_m7883D0191971058943F2521156E038F41B243885 (U3CCheckCriticalFPSRoutineU3Ed__12_t603B768E10436F0D4152C735213DE9E80C50DB4C* __this, int32_t ___U3CU3E1__state0, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		int32_t L_0 = ___U3CU3E1__state0;
+		__this->___U3CU3E1__state_0 = L_0;
+		return;
+	}
+}
+// System.Void GameAnalyticsSDK.Events.GA_SpecialEvents/<CheckCriticalFPSRoutine>d__12::System.IDisposable.Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCheckCriticalFPSRoutineU3Ed__12_System_IDisposable_Dispose_m97C2815C6FC9FB19DB72680267C39CD2A8449B6D (U3CCheckCriticalFPSRoutineU3Ed__12_t603B768E10436F0D4152C735213DE9E80C50DB4C* __this, const RuntimeMethod* method) 
+{
+	{
+		return;
+	}
+}
+// System.Boolean GameAnalyticsSDK.Events.GA_SpecialEvents/<CheckCriticalFPSRoutine>d__12::MoveNext()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CCheckCriticalFPSRoutineU3Ed__12_MoveNext_mD2153564884C7AB2AA7159A31E475C90AA232BD5 (U3CCheckCriticalFPSRoutineU3Ed__12_t603B768E10436F0D4152C735213DE9E80C50DB4C* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&WaitForSecondsRealtime_tA8CE0AAB4B0C872B843E7973637037D17682BA01_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC* V_1 = NULL;
+	{
+		int32_t L_0 = __this->___U3CU3E1__state_0;
+		V_0 = L_0;
+		GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC* L_1 = __this->___U3CU3E4__this_2;
+		V_1 = L_1;
+		int32_t L_2 = V_0;
+		if (!L_2)
+		{
+			goto IL_0017;
+		}
+	}
+	{
+		int32_t L_3 = V_0;
+		if ((((int32_t)L_3) == ((int32_t)1)))
+		{
+			goto IL_003f;
+		}
+	}
+	{
+		return (bool)0;
+	}
+
+IL_0017:
+	{
+		__this->___U3CU3E1__state_0 = (-1);
+		goto IL_004c;
+	}
+
+IL_0020:
+	{
+		// yield return new WaitForSecondsRealtime(GameAnalytics.SettingsGA.FpsCirticalSubmitInterval);
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_4;
+		L_4 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_4);
+		int32_t L_5 = L_4->___FpsCirticalSubmitInterval_92;
+		WaitForSecondsRealtime_tA8CE0AAB4B0C872B843E7973637037D17682BA01* L_6 = (WaitForSecondsRealtime_tA8CE0AAB4B0C872B843E7973637037D17682BA01*)il2cpp_codegen_object_new(WaitForSecondsRealtime_tA8CE0AAB4B0C872B843E7973637037D17682BA01_il2cpp_TypeInfo_var);
+		NullCheck(L_6);
+		WaitForSecondsRealtime__ctor_mBFC1E4F0E042D5EC6E7EEB211A2FE5193A8F6D6F(L_6, ((float)L_5), NULL);
+		__this->___U3CU3E2__current_1 = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current_1), (void*)L_6);
+		__this->___U3CU3E1__state_0 = 1;
+		return (bool)1;
+	}
+
+IL_003f:
+	{
+		__this->___U3CU3E1__state_0 = (-1);
+		// CheckCriticalFPS();
+		GA_SpecialEvents_t2C20425035FE34551C975B3DC0A34B542DE391BC* L_7 = V_1;
+		NullCheck(L_7);
+		GA_SpecialEvents_CheckCriticalFPS_m7DE662582A49664D43370CBE39B4C9B7D2BA2C64(L_7, NULL);
+	}
+
+IL_004c:
+	{
+		// while(Application.isPlaying && GameAnalytics.SettingsGA != null &&  GameAnalytics.SettingsGA.SubmitFpsCritical)
+		bool L_8;
+		L_8 = Application_get_isPlaying_m0B3B501E1093739F8887A0DAC5F61D9CB49CC337(NULL);
+		if (!L_8)
+		{
+			goto IL_006c;
+		}
+	}
+	{
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_9;
+		L_9 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_10;
+		L_10 = Object_op_Inequality_m4D656395C27694A7F33F5AA8DE80A7AAF9E20BA7(L_9, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_10)
+		{
+			goto IL_006c;
+		}
+	}
+	{
+		Settings_t40751B39A3F07949E1E0023B5A79AC6C66189865* L_11;
+		L_11 = GameAnalytics_get_SettingsGA_mDA81028D58DDBDEC11BB3929B62776AC1C5CA6CA(NULL);
+		NullCheck(L_11);
+		bool L_12 = L_11->___SubmitFpsCritical_89;
+		if (L_12)
+		{
+			goto IL_0020;
+		}
+	}
+
+IL_006c:
+	{
+		// }
+		return (bool)0;
+	}
+}
+// System.Object GameAnalyticsSDK.Events.GA_SpecialEvents/<CheckCriticalFPSRoutine>d__12::System.Collections.Generic.IEnumerator<System.Object>.get_Current()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CCheckCriticalFPSRoutineU3Ed__12_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_mCA9627ACCE213E91761D7D83D9106A3484F9E3B0 (U3CCheckCriticalFPSRoutineU3Ed__12_t603B768E10436F0D4152C735213DE9E80C50DB4C* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current_1;
+		return L_0;
+	}
+}
+// System.Void GameAnalyticsSDK.Events.GA_SpecialEvents/<CheckCriticalFPSRoutine>d__12::System.Collections.IEnumerator.Reset()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCheckCriticalFPSRoutineU3Ed__12_System_Collections_IEnumerator_Reset_m4A4EE276A60CD9D5B0262942F9BF84FD54BBB92F (U3CCheckCriticalFPSRoutineU3Ed__12_t603B768E10436F0D4152C735213DE9E80C50DB4C* __this, const RuntimeMethod* method) 
+{
+	{
+		NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* L_0 = (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A_il2cpp_TypeInfo_var)));
+		NullCheck(L_0);
+		NotSupportedException__ctor_m1398D0CDE19B36AA3DE9392879738C1EA2439CDF(L_0, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CCheckCriticalFPSRoutineU3Ed__12_System_Collections_IEnumerator_Reset_m4A4EE276A60CD9D5B0262942F9BF84FD54BBB92F_RuntimeMethod_var)));
+	}
+}
+// System.Object GameAnalyticsSDK.Events.GA_SpecialEvents/<CheckCriticalFPSRoutine>d__12::System.Collections.IEnumerator.get_Current()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CCheckCriticalFPSRoutineU3Ed__12_System_Collections_IEnumerator_get_Current_m69B3AD8B3E6C50E5ACB37328C942702B66DD31F9 (U3CCheckCriticalFPSRoutineU3Ed__12_t603B768E10436F0D4152C735213DE9E80C50DB4C* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current_1;
+		return L_0;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Boolean GameAnalyticsSDK.Validators.GAValidator::StringMatch(System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GAValidator_StringMatch_m8FC2B2BA345B0F9505ADD6417AFDA554C1DB2669 (String_t* ___s0, String_t* ___pattern1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Regex_tE773142C2BE45C5D362B0F815AFF831707A51772_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if(s == null || pattern == null)
+		String_t* L_0 = ___s0;
+		if (!L_0)
+		{
+			goto IL_0006;
+		}
+	}
+	{
+		String_t* L_1 = ___pattern1;
+		if (L_1)
+		{
+			goto IL_0008;
+		}
+	}
+
+IL_0006:
+	{
+		// return false;
+		return (bool)0;
+	}
+
+IL_0008:
+	{
+		// return Regex.IsMatch(s, pattern);
+		String_t* L_2 = ___s0;
+		String_t* L_3 = ___pattern1;
+		il2cpp_codegen_runtime_class_init_inline(Regex_tE773142C2BE45C5D362B0F815AFF831707A51772_il2cpp_TypeInfo_var);
+		bool L_4;
+		L_4 = Regex_IsMatch_m967E98137B140DFD845C5E1699D1BC8EF08CC76C(L_2, L_3, NULL);
+		return L_4;
+	}
+}
+// System.Boolean GameAnalyticsSDK.Validators.GAValidator::ValidateEventPartCharacters(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GAValidator_ValidateEventPartCharacters_m90630F6E78636407BC0D9756ECCF4A444FCD7B74 (String_t* ___eventPart0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral5B657089844EDD4894860EBA37B0F270728607A7);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if (!StringMatch(eventPart, "^[A-Za-z0-9\\s\\-_\\.\\(\\)\\!\\?]{1,64}$"))
+		String_t* L_0 = ___eventPart0;
+		bool L_1;
+		L_1 = GAValidator_StringMatch_m8FC2B2BA345B0F9505ADD6417AFDA554C1DB2669(L_0, _stringLiteral5B657089844EDD4894860EBA37B0F270728607A7, NULL);
+		if (L_1)
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		// return false;
+		return (bool)0;
+	}
+
+IL_000f:
+	{
+		// return true;
+		return (bool)1;
+	}
+}
+// System.Boolean GameAnalyticsSDK.Validators.GAValidator::ValidateCustomDimensions(System.String[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GAValidator_ValidateCustomDimensions_mAF6F7678391CB15CD097EE9EDC7612C475A62066 (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___customDimensions0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE7F211C3757E2B8B6F852C2DD6A4B8631EB058F5);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// return ValidateArrayOfStrings(20, 32, false, "custom dimensions", customDimensions);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_0 = ___customDimensions0;
+		bool L_1;
+		L_1 = GAValidator_ValidateArrayOfStrings_m3418FA3CD92902F67104095288D8CF1EFA01528E(((int64_t)((int32_t)20)), ((int64_t)((int32_t)32)), (bool)0, _stringLiteralE7F211C3757E2B8B6F852C2DD6A4B8631EB058F5, L_0, NULL);
+		return L_1;
+	}
+}
+// System.Boolean GameAnalyticsSDK.Validators.GAValidator::ValidateResourceCurrencies(System.String[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GAValidator_ValidateResourceCurrencies_m52B925DF1375F134BD6D7F23BACBF141F1998BCA (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___resourceCurrencies0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2F0805122321B2D0FF90F5321EEDD94C9397A1DD);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral55527D281E62168E19E8090603EE97C14378C471);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralAEF9F42AC59409659E6F4E5A1DEF7FFD18141DAC);
+		s_Il2CppMethodInitialized = true;
+	}
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* V_0 = NULL;
+	int32_t V_1 = 0;
+	String_t* V_2 = NULL;
+	{
+		// if (!ValidateArrayOfStrings(20, 64, false, "resource currencies", resourceCurrencies))
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_0 = ___resourceCurrencies0;
+		bool L_1;
+		L_1 = GAValidator_ValidateArrayOfStrings_m3418FA3CD92902F67104095288D8CF1EFA01528E(((int64_t)((int32_t)20)), ((int64_t)((int32_t)64)), (bool)0, _stringLiteral55527D281E62168E19E8090603EE97C14378C471, L_0, NULL);
+		if (L_1)
+		{
+			goto IL_0016;
+		}
+	}
+	{
+		// return false;
+		return (bool)0;
+	}
+
+IL_0016:
+	{
+		// foreach (string resourceCurrency in resourceCurrencies)
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_2 = ___resourceCurrencies0;
+		V_0 = L_2;
+		V_1 = 0;
+		goto IL_0043;
+	}
+
+IL_001c:
+	{
+		// foreach (string resourceCurrency in resourceCurrencies)
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_3 = V_0;
+		int32_t L_4 = V_1;
+		NullCheck(L_3);
+		int32_t L_5 = L_4;
+		String_t* L_6 = (L_3)->GetAt(static_cast<il2cpp_array_size_t>(L_5));
+		V_2 = L_6;
+		// if (!StringMatch(resourceCurrency, "^[A-Za-z]+$"))
+		String_t* L_7 = V_2;
+		bool L_8;
+		L_8 = GAValidator_StringMatch_m8FC2B2BA345B0F9505ADD6417AFDA554C1DB2669(L_7, _stringLiteralAEF9F42AC59409659E6F4E5A1DEF7FFD18141DAC, NULL);
+		if (L_8)
+		{
+			goto IL_003f;
+		}
+	}
+	{
+		// Debug.Log("resource currencies validation failed: a resource currency can only be A-Z, a-z. String was: " + resourceCurrency);
+		String_t* L_9 = V_2;
+		String_t* L_10;
+		L_10 = String_Concat_mAF2CE02CC0CB7460753D0A1A91CCF2B1E9804C5D(_stringLiteral2F0805122321B2D0FF90F5321EEDD94C9397A1DD, L_9, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m86567BCF22BBE7809747817453CACA0E41E68219(L_10, NULL);
+		// return false;
+		return (bool)0;
+	}
+
+IL_003f:
+	{
+		int32_t L_11 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_11, 1));
+	}
+
+IL_0043:
+	{
+		// foreach (string resourceCurrency in resourceCurrencies)
+		int32_t L_12 = V_1;
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_13 = V_0;
+		NullCheck(L_13);
+		if ((((int32_t)L_12) < ((int32_t)((int32_t)(((RuntimeArray*)L_13)->max_length)))))
+		{
+			goto IL_001c;
+		}
+	}
+	{
+		// return true;
+		return (bool)1;
+	}
+}
+// System.Boolean GameAnalyticsSDK.Validators.GAValidator::ValidateResourceItemTypes(System.String[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GAValidator_ValidateResourceItemTypes_mBCD458CFC1E9CFAAA3E3A16D8FDCFDA79B610FF6 (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___resourceItemTypes0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral0CCAB8D96E917E6FCCCF0E752332F0BC0B9205F5);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral54DFB7A229A94B36CC4908A532079DC3CF58AEEC);
+		s_Il2CppMethodInitialized = true;
+	}
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* V_0 = NULL;
+	int32_t V_1 = 0;
+	String_t* V_2 = NULL;
+	{
+		// if (!ValidateArrayOfStrings(20, 32, false, "resource item types", resourceItemTypes))
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_0 = ___resourceItemTypes0;
+		bool L_1;
+		L_1 = GAValidator_ValidateArrayOfStrings_m3418FA3CD92902F67104095288D8CF1EFA01528E(((int64_t)((int32_t)20)), ((int64_t)((int32_t)32)), (bool)0, _stringLiteral0CCAB8D96E917E6FCCCF0E752332F0BC0B9205F5, L_0, NULL);
+		if (L_1)
+		{
+			goto IL_0016;
+		}
+	}
+	{
+		// return false;
+		return (bool)0;
+	}
+
+IL_0016:
+	{
+		// foreach (string resourceItemType in resourceItemTypes)
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_2 = ___resourceItemTypes0;
+		V_0 = L_2;
+		V_1 = 0;
+		goto IL_003e;
+	}
+
+IL_001c:
+	{
+		// foreach (string resourceItemType in resourceItemTypes)
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_3 = V_0;
+		int32_t L_4 = V_1;
+		NullCheck(L_3);
+		int32_t L_5 = L_4;
+		String_t* L_6 = (L_3)->GetAt(static_cast<il2cpp_array_size_t>(L_5));
+		V_2 = L_6;
+		// if (!ValidateEventPartCharacters(resourceItemType))
+		String_t* L_7 = V_2;
+		bool L_8;
+		L_8 = GAValidator_ValidateEventPartCharacters_m90630F6E78636407BC0D9756ECCF4A444FCD7B74(L_7, NULL);
+		if (L_8)
+		{
+			goto IL_003a;
+		}
+	}
+	{
+		// Debug.Log("resource item types validation failed: a resource item type cannot contain other characters than A-z, 0-9, -_. ()!?. String was: " + resourceItemType);
+		String_t* L_9 = V_2;
+		String_t* L_10;
+		L_10 = String_Concat_mAF2CE02CC0CB7460753D0A1A91CCF2B1E9804C5D(_stringLiteral54DFB7A229A94B36CC4908A532079DC3CF58AEEC, L_9, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m86567BCF22BBE7809747817453CACA0E41E68219(L_10, NULL);
+		// return false;
+		return (bool)0;
+	}
+
+IL_003a:
+	{
+		int32_t L_11 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_11, 1));
+	}
+
+IL_003e:
+	{
+		// foreach (string resourceItemType in resourceItemTypes)
+		int32_t L_12 = V_1;
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_13 = V_0;
+		NullCheck(L_13);
+		if ((((int32_t)L_12) < ((int32_t)((int32_t)(((RuntimeArray*)L_13)->max_length)))))
+		{
+			goto IL_001c;
+		}
+	}
+	{
+		// return true;
+		return (bool)1;
+	}
+}
+// System.Boolean GameAnalyticsSDK.Validators.GAValidator::ValidateArrayOfStrings(System.Int64,System.Int64,System.Boolean,System.String,System.String[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GAValidator_ValidateArrayOfStrings_m3418FA3CD92902F67104095288D8CF1EFA01528E (int64_t ___maxCount0, int64_t ___maxStringLength1, bool ___allowNoValues2, String_t* ___logTag3, StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___arrayOfStrings4, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral40EE8299533C00FE39CCF4DEC9D0BA5A6A0ECA98);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral5E4D1382EAD688B952BCFB761718AF27C69D8E1D);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral695D3FC29EE18524EF9601C1642FDD7756259963);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral8192BA353E75D1C96DE22C6C9EEE485653C2B688);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralBD0A5952E9A808D8C1A76A00930110136B22CA64);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC1DC38208D139FFC746ECB0EB6841C56946B2C4B);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC3CA1105B0687AB04E8DB2CE95902C75EC2B661A);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE3E98306058A4C35C53FF1F4C1AF07E9DDA6D257);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE8057BED861804A96698D5C9A8368431A87A2BD9);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* V_0 = NULL;
+	int32_t V_1 = 0;
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* V_2 = NULL;
+	String_t* V_3 = NULL;
+	int32_t V_4 = 0;
+	int32_t G_B14_0 = 0;
+	{
+		// string arrayTag = logTag;
+		String_t* L_0 = ___logTag3;
+		V_0 = L_0;
+		// if (string.IsNullOrEmpty(arrayTag))
+		String_t* L_1 = V_0;
+		bool L_2;
+		L_2 = String_IsNullOrEmpty_m54CF0907E7C4F3AFB2E796A13DC751ECBB8DB64A(L_1, NULL);
+		if (!L_2)
+		{
+			goto IL_0010;
+		}
+	}
+	{
+		// arrayTag = "Array";
+		V_0 = _stringLiteralC3CA1105B0687AB04E8DB2CE95902C75EC2B661A;
+	}
+
+IL_0010:
+	{
+		// if(arrayOfStrings == null)
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_3 = ___arrayOfStrings4;
+		if (L_3)
+		{
+			goto IL_0026;
+		}
+	}
+	{
+		// Debug.Log(arrayTag + " validation failed: array cannot be null. ");
+		String_t* L_4 = V_0;
+		String_t* L_5;
+		L_5 = String_Concat_mAF2CE02CC0CB7460753D0A1A91CCF2B1E9804C5D(L_4, _stringLiteral5E4D1382EAD688B952BCFB761718AF27C69D8E1D, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m86567BCF22BBE7809747817453CACA0E41E68219(L_5, NULL);
+		// return false;
+		return (bool)0;
+	}
+
+IL_0026:
+	{
+		// if (allowNoValues == false && arrayOfStrings.Length == 0)
+		bool L_6 = ___allowNoValues2;
+		if (L_6)
+		{
+			goto IL_0040;
+		}
+	}
+	{
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_7 = ___arrayOfStrings4;
+		NullCheck(L_7);
+		if ((((RuntimeArray*)L_7)->max_length))
+		{
+			goto IL_0040;
+		}
+	}
+	{
+		// Debug.Log(arrayTag + " validation failed: array cannot be empty. ");
+		String_t* L_8 = V_0;
+		String_t* L_9;
+		L_9 = String_Concat_mAF2CE02CC0CB7460753D0A1A91CCF2B1E9804C5D(L_8, _stringLiteralBD0A5952E9A808D8C1A76A00930110136B22CA64, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m86567BCF22BBE7809747817453CACA0E41E68219(L_9, NULL);
+		// return false;
+		return (bool)0;
+	}
+
+IL_0040:
+	{
+		// if (maxCount > 0 && arrayOfStrings.Length > maxCount)
+		int64_t L_10 = ___maxCount0;
+		if ((((int64_t)L_10) <= ((int64_t)((int64_t)0))))
+		{
+			goto IL_0094;
+		}
+	}
+	{
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_11 = ___arrayOfStrings4;
+		NullCheck(L_11);
+		int64_t L_12 = ___maxCount0;
+		if ((((int64_t)((int64_t)((int32_t)(((RuntimeArray*)L_11)->max_length)))) <= ((int64_t)L_12)))
+		{
+			goto IL_0094;
+		}
+	}
+	{
+		// Debug.Log(arrayTag + " validation failed: array cannot exceed " + maxCount + " values. It has " + arrayOfStrings.Length + " values.");
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_13 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)6);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_14 = L_13;
+		String_t* L_15 = V_0;
+		NullCheck(L_14);
+		ArrayElementTypeCheck (L_14, L_15);
+		(L_14)->SetAt(static_cast<il2cpp_array_size_t>(0), (String_t*)L_15);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_16 = L_14;
+		NullCheck(L_16);
+		ArrayElementTypeCheck (L_16, _stringLiteral40EE8299533C00FE39CCF4DEC9D0BA5A6A0ECA98);
+		(L_16)->SetAt(static_cast<il2cpp_array_size_t>(1), (String_t*)_stringLiteral40EE8299533C00FE39CCF4DEC9D0BA5A6A0ECA98);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_17 = L_16;
+		String_t* L_18;
+		L_18 = Int64_ToString_m284E4E55662818E38654309A41C2B07CD436F36B((&___maxCount0), NULL);
+		NullCheck(L_17);
+		ArrayElementTypeCheck (L_17, L_18);
+		(L_17)->SetAt(static_cast<il2cpp_array_size_t>(2), (String_t*)L_18);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_19 = L_17;
+		NullCheck(L_19);
+		ArrayElementTypeCheck (L_19, _stringLiteral695D3FC29EE18524EF9601C1642FDD7756259963);
+		(L_19)->SetAt(static_cast<il2cpp_array_size_t>(3), (String_t*)_stringLiteral695D3FC29EE18524EF9601C1642FDD7756259963);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_20 = L_19;
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_21 = ___arrayOfStrings4;
+		NullCheck(L_21);
+		V_1 = ((int32_t)(((RuntimeArray*)L_21)->max_length));
+		String_t* L_22;
+		L_22 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_1), NULL);
+		NullCheck(L_20);
+		ArrayElementTypeCheck (L_20, L_22);
+		(L_20)->SetAt(static_cast<il2cpp_array_size_t>(4), (String_t*)L_22);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_23 = L_20;
+		NullCheck(L_23);
+		ArrayElementTypeCheck (L_23, _stringLiteralC1DC38208D139FFC746ECB0EB6841C56946B2C4B);
+		(L_23)->SetAt(static_cast<il2cpp_array_size_t>(5), (String_t*)_stringLiteralC1DC38208D139FFC746ECB0EB6841C56946B2C4B);
+		String_t* L_24;
+		L_24 = String_Concat_m6B0734B65813C8EA093D78E5C2D16534EB6FE8C0(L_23, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m86567BCF22BBE7809747817453CACA0E41E68219(L_24, NULL);
+		// return false;
+		return (bool)0;
+	}
+
+IL_0094:
+	{
+		// foreach (string arrayString in arrayOfStrings)
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_25 = ___arrayOfStrings4;
+		V_2 = L_25;
+		V_1 = 0;
+		goto IL_0106;
+	}
+
+IL_009b:
+	{
+		// foreach (string arrayString in arrayOfStrings)
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_26 = V_2;
+		int32_t L_27 = V_1;
+		NullCheck(L_26);
+		int32_t L_28 = L_27;
+		String_t* L_29 = (L_26)->GetAt(static_cast<il2cpp_array_size_t>(L_28));
+		V_3 = L_29;
+		// int stringLength = arrayString == null ? 0 : arrayString.Length;
+		String_t* L_30 = V_3;
+		if (!L_30)
+		{
+			goto IL_00aa;
+		}
+	}
+	{
+		String_t* L_31 = V_3;
+		NullCheck(L_31);
+		int32_t L_32;
+		L_32 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_31, NULL);
+		G_B14_0 = L_32;
+		goto IL_00ab;
+	}
+
+IL_00aa:
+	{
+		G_B14_0 = 0;
+	}
+
+IL_00ab:
+	{
+		V_4 = G_B14_0;
+		// if (stringLength == 0)
+		int32_t L_33 = V_4;
+		if (L_33)
+		{
+			goto IL_00c3;
+		}
+	}
+	{
+		// Debug.Log(arrayTag + " validation failed: contained an empty string.");
+		String_t* L_34 = V_0;
+		String_t* L_35;
+		L_35 = String_Concat_mAF2CE02CC0CB7460753D0A1A91CCF2B1E9804C5D(L_34, _stringLiteralE8057BED861804A96698D5C9A8368431A87A2BD9, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m86567BCF22BBE7809747817453CACA0E41E68219(L_35, NULL);
+		// return false;
+		return (bool)0;
+	}
+
+IL_00c3:
+	{
+		// if (maxStringLength > 0 && stringLength > maxStringLength)
+		int64_t L_36 = ___maxStringLength1;
+		if ((((int64_t)L_36) <= ((int64_t)((int64_t)0))))
+		{
+			goto IL_0102;
+		}
+	}
+	{
+		int32_t L_37 = V_4;
+		int64_t L_38 = ___maxStringLength1;
+		if ((((int64_t)((int64_t)L_37)) <= ((int64_t)L_38)))
+		{
+			goto IL_0102;
+		}
+	}
+	{
+		// Debug.Log(arrayTag + " validation failed: a string exceeded max allowed length (which is: " + maxStringLength + "). String was: " + arrayString);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_39 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)5);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_40 = L_39;
+		String_t* L_41 = V_0;
+		NullCheck(L_40);
+		ArrayElementTypeCheck (L_40, L_41);
+		(L_40)->SetAt(static_cast<il2cpp_array_size_t>(0), (String_t*)L_41);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_42 = L_40;
+		NullCheck(L_42);
+		ArrayElementTypeCheck (L_42, _stringLiteral8192BA353E75D1C96DE22C6C9EEE485653C2B688);
+		(L_42)->SetAt(static_cast<il2cpp_array_size_t>(1), (String_t*)_stringLiteral8192BA353E75D1C96DE22C6C9EEE485653C2B688);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_43 = L_42;
+		String_t* L_44;
+		L_44 = Int64_ToString_m284E4E55662818E38654309A41C2B07CD436F36B((&___maxStringLength1), NULL);
+		NullCheck(L_43);
+		ArrayElementTypeCheck (L_43, L_44);
+		(L_43)->SetAt(static_cast<il2cpp_array_size_t>(2), (String_t*)L_44);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_45 = L_43;
+		NullCheck(L_45);
+		ArrayElementTypeCheck (L_45, _stringLiteralE3E98306058A4C35C53FF1F4C1AF07E9DDA6D257);
+		(L_45)->SetAt(static_cast<il2cpp_array_size_t>(3), (String_t*)_stringLiteralE3E98306058A4C35C53FF1F4C1AF07E9DDA6D257);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_46 = L_45;
+		String_t* L_47 = V_3;
+		NullCheck(L_46);
+		ArrayElementTypeCheck (L_46, L_47);
+		(L_46)->SetAt(static_cast<il2cpp_array_size_t>(4), (String_t*)L_47);
+		String_t* L_48;
+		L_48 = String_Concat_m6B0734B65813C8EA093D78E5C2D16534EB6FE8C0(L_46, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m86567BCF22BBE7809747817453CACA0E41E68219(L_48, NULL);
+		// return false;
+		return (bool)0;
+	}
+
+IL_0102:
+	{
+		int32_t L_49 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_49, 1));
+	}
+
+IL_0106:
+	{
+		// foreach (string arrayString in arrayOfStrings)
+		int32_t L_50 = V_1;
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_51 = V_2;
+		NullCheck(L_51);
+		if ((((int32_t)L_50) < ((int32_t)((int32_t)(((RuntimeArray*)L_51)->max_length)))))
+		{
+			goto IL_009b;
+		}
+	}
+	{
+		// return true;
+		return (bool)1;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* __this, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl_1)((Il2CppObject*)__this->___method_code_6, reinterpret_cast<RuntimeMethod*>(__this->___method_3));
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline (String_t* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->____stringLength_4;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m9080410FAF175EB3313FCE9515BA3A9D8E11718F_gshared_inline (List_1_tDA4D291C60B1EFA9EA50BBA3367C657CC9410576* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = (int32_t)__this->____size_2;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = (int32_t)__this->____size_2;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EventHandler_1_Invoke_m680AF98DA8F16DD6E710334925D78952FEF469BA_gshared_inline (EventHandler_1_t5FF4AF02BFF267187720C3558C43D9CA91084A9E* __this, RuntimeObject* ___sender0, bool ___e1, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, RuntimeObject*, bool, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl_1)((Il2CppObject*)__this->___method_code_6, ___sender0, ___e1, reinterpret_cast<RuntimeMethod*>(__this->___method_3));
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* Array_Empty_TisRuntimeObject_m55011E8360A8199FB239A5787BA8631CDD6116FC_gshared_inline (const RuntimeMethod* method) 
+{
+	{
+		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->rgctx_data, 0));
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = ((EmptyArray_1_tDF0DD7256B115243AA6BD5558417387A734240EE_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_rgctx_data(method->rgctx_data, 0)))->___Value_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* KeyValuePair_2_get_Key_mBD8EA7557C27E6956F2AF29DA3F7499B2F51A282_gshared_inline (KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = (RuntimeObject*)__this->___key_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* KeyValuePair_2_get_Value_mC6BD8075F9C9DDEF7B4D731E5C38EC19103988E7_gshared_inline (KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = (RuntimeObject*)__this->___value_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___item0, const RuntimeMethod* method) 
+{
+	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* V_0 = NULL;
+	int32_t V_1 = 0;
+	{
+		int32_t L_0 = (int32_t)__this->____version_3;
+		__this->____version_3 = ((int32_t)il2cpp_codegen_add(L_0, 1));
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)__this->____items_1;
+		V_0 = L_1;
+		int32_t L_2 = (int32_t)__this->____size_2;
+		V_1 = L_2;
+		int32_t L_3 = V_1;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_4 = V_0;
+		NullCheck(L_4);
+		if ((!(((uint32_t)L_3) < ((uint32_t)((int32_t)(((RuntimeArray*)L_4)->max_length))))))
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		int32_t L_5 = V_1;
+		__this->____size_2 = ((int32_t)il2cpp_codegen_add(L_5, 1));
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_6 = V_0;
+		int32_t L_7 = V_1;
+		RuntimeObject* L_8 = ___item0;
+		NullCheck(L_6);
+		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(L_7), (RuntimeObject*)L_8);
+		return;
+	}
+
+IL_0034:
+	{
+		RuntimeObject* L_9 = ___item0;
+		((  void (*) (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*, RuntimeObject*, const RuntimeMethod*))il2cpp_codegen_get_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 11)))(__this, L_9, il2cpp_rgctx_method(method->klass->rgctx_data, 11));
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_gshared_inline (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* __this, int32_t ___item0, const RuntimeMethod* method) 
+{
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* V_0 = NULL;
+	int32_t V_1 = 0;
+	{
+		int32_t L_0 = (int32_t)__this->____version_3;
+		__this->____version_3 = ((int32_t)il2cpp_codegen_add(L_0, 1));
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_1 = (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)__this->____items_1;
+		V_0 = L_1;
+		int32_t L_2 = (int32_t)__this->____size_2;
+		V_1 = L_2;
+		int32_t L_3 = V_1;
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_4 = V_0;
+		NullCheck(L_4);
+		if ((!(((uint32_t)L_3) < ((uint32_t)((int32_t)(((RuntimeArray*)L_4)->max_length))))))
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		int32_t L_5 = V_1;
+		__this->____size_2 = ((int32_t)il2cpp_codegen_add(L_5, 1));
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_6 = V_0;
+		int32_t L_7 = V_1;
+		int32_t L_8 = ___item0;
+		NullCheck(L_6);
+		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(L_7), (int32_t)L_8);
+		return;
+	}
+
+IL_0034:
+	{
+		int32_t L_9 = ___item0;
+		((  void (*) (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73*, int32_t, const RuntimeMethod*))il2cpp_codegen_get_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 11)))(__this, L_9, il2cpp_rgctx_method(method->klass->rgctx_data, 11));
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m5AAB6DCB6C30EB5769B4E8DB8170E50319F0A9ED_gshared_inline (List_1_t01207CE5982A7640E56B1F9F672A06F96B09367A* __this, bool ___item0, const RuntimeMethod* method) 
+{
+	BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* V_0 = NULL;
+	int32_t V_1 = 0;
+	{
+		int32_t L_0 = (int32_t)__this->____version_3;
+		__this->____version_3 = ((int32_t)il2cpp_codegen_add(L_0, 1));
+		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_1 = (BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4*)__this->____items_1;
+		V_0 = L_1;
+		int32_t L_2 = (int32_t)__this->____size_2;
+		V_1 = L_2;
+		int32_t L_3 = V_1;
+		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_4 = V_0;
+		NullCheck(L_4);
+		if ((!(((uint32_t)L_3) < ((uint32_t)((int32_t)(((RuntimeArray*)L_4)->max_length))))))
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		int32_t L_5 = V_1;
+		__this->____size_2 = ((int32_t)il2cpp_codegen_add(L_5, 1));
+		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_6 = V_0;
+		int32_t L_7 = V_1;
+		bool L_8 = ___item0;
+		NullCheck(L_6);
+		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(L_7), (bool)L_8);
+		return;
+	}
+
+IL_0034:
+	{
+		bool L_9 = ___item0;
+		((  void (*) (List_1_t01207CE5982A7640E56B1F9F672A06F96B09367A*, bool, const RuntimeMethod*))il2cpp_codegen_get_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 11)))(__this, L_9, il2cpp_rgctx_method(method->klass->rgctx_data, 11));
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m809450298141D527D3A4FFAF77AE69D9B08CC17F_gshared_inline (List_1_tDA4D291C60B1EFA9EA50BBA3367C657CC9410576* __this, int32_t ___item0, const RuntimeMethod* method) 
+{
+	Int32EnumU5BU5D_t87B7DB802810C38016332669039EF42C487A081F* V_0 = NULL;
+	int32_t V_1 = 0;
+	{
+		int32_t L_0 = (int32_t)__this->____version_3;
+		__this->____version_3 = ((int32_t)il2cpp_codegen_add(L_0, 1));
+		Int32EnumU5BU5D_t87B7DB802810C38016332669039EF42C487A081F* L_1 = (Int32EnumU5BU5D_t87B7DB802810C38016332669039EF42C487A081F*)__this->____items_1;
+		V_0 = L_1;
+		int32_t L_2 = (int32_t)__this->____size_2;
+		V_1 = L_2;
+		int32_t L_3 = V_1;
+		Int32EnumU5BU5D_t87B7DB802810C38016332669039EF42C487A081F* L_4 = V_0;
+		NullCheck(L_4);
+		if ((!(((uint32_t)L_3) < ((uint32_t)((int32_t)(((RuntimeArray*)L_4)->max_length))))))
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		int32_t L_5 = V_1;
+		__this->____size_2 = ((int32_t)il2cpp_codegen_add(L_5, 1));
+		Int32EnumU5BU5D_t87B7DB802810C38016332669039EF42C487A081F* L_6 = V_0;
+		int32_t L_7 = V_1;
+		int32_t L_8 = ___item0;
+		NullCheck(L_6);
+		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(L_7), (int32_t)L_8);
+		return;
+	}
+
+IL_0034:
+	{
+		int32_t L_9 = ___item0;
+		((  void (*) (List_1_tDA4D291C60B1EFA9EA50BBA3367C657CC9410576*, int32_t, const RuntimeMethod*))il2cpp_codegen_get_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 11)))(__this, L_9, il2cpp_rgctx_method(method->klass->rgctx_data, 11));
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_mC149B1C717AF506BBE8932F2C1DC86C378D17EA8_gshared_inline (Nullable_1_t3D746CBB6123D4569FF4DEA60BC4240F32C6FE75* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = (bool)__this->___hasValue_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_mCF2FD8B3055FA87FC9C504F2122B3B0FAEDE3EC9_gshared_inline (Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = (bool)__this->___hasValue_0;
+		return L_0;
+	}
+}
